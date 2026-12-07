@@ -20,8 +20,8 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "Summer Camp 2027 in Hanoi: full days in English | HEC",
     vi: "Trại hè 2027 tại Hà Nội: cả ngày bằng tiếng Anh | HEC" },
   "sc.metaDesc": { draft: true,
-    en: "Full-day English summer camp in Đống Đa, Hanoi, 1 June to 31 July 2027. Projects, robotics, art and a rest after lunch, with 12 children to a class. Pre-register free.",
-    vi: "Trại hè tiếng Anh cả ngày tại Đống Đa, Hà Nội, từ 1/6 đến 31/7/2027. Dự án, robot, mỹ thuật và giờ nghỉ trưa, lớp tối đa 12 bạn. Đăng ký giữ chỗ miễn phí." },
+    en: "Full-day English summer camp in Đống Đa, Hanoi, 7 June to 31 July 2027. Projects, robotics, art and a rest after lunch, with 12 children to a class. Pre-register free.",
+    vi: "Trại hè tiếng Anh cả ngày tại Đống Đa, Hà Nội, từ 7/6 đến 31/7/2027. Dự án, robot, mỹ thuật và giờ nghỉ trưa, lớp tối đa 12 bạn. Đăng ký giữ chỗ miễn phí." },
 
   /* ─── Hero ─────────────────────────────────────────────── */
   "sc.eyebrow": { draft: true, en: "Summer Camp 2027 · Đống Đa, Hanoi", vi: "Trại hè 2027 · Đống Đa, Hà Nội" },
@@ -29,8 +29,8 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "A summer where your child speaks English all day",
     vi: "Một mùa hè con nói tiếng Anh cả ngày" },
   "sc.lead": { draft: true,
-    en: "From 1 June to 31 July 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 12 children.",
-    vi: "Từ 1/6 đến 31/7/2027, thứ Hai đến thứ Sáu, 08:00 đến 17:00. Các con lắp robot, tranh biện, vẽ và thuyết trình sản phẩm của mình, mọi tiết học đều bằng tiếng Anh. Mỗi lớp không quá 12 bạn." },
+    en: "From 7 June to 31 July 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 12 children.",
+    vi: "Từ 7/6 đến 31/7/2027, thứ Hai đến thứ Sáu, 08:00 đến 17:00. Các con lắp robot, tranh biện, vẽ và thuyết trình sản phẩm của mình, mọi tiết học đều bằng tiếng Anh. Mỗi lớp không quá 12 bạn." },
   "sc.ctaPrimary": { draft: true, en: "Pre-register free", vi: "Đăng ký giữ chỗ miễn phí" },
   "sc.ctaVideo": { draft: true, en: "Watch last summer", vi: "Xem mùa hè năm ngoái" },
   "sc.ctaNote": { draft: true,
@@ -40,8 +40,8 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "Dates",
     vi: "Thời gian" },
   "sc.f1v": { draft: true,
-    en: "1 June – 31 July 2027",
-    vi: "1/6 – 31/7/2027" },
+    en: "7 June – 31 July 2027",
+    vi: "7/6 – 31/7/2027" },
   "sc.f2k": { draft: true, en: "Hours", vi: "Thời gian" },
   "sc.f2v": { draft: true, en: "08:00–17:00, Mon–Fri", vi: "08:00–17:00, T2–T6" },
   "sc.f3k": { draft: true, en: "Class size", vi: "Sĩ số" },
@@ -141,8 +141,8 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.detH2": { draft: true, en: "The details", vi: "Thông tin chi tiết" },
   "sc.k.dates": { draft: true, en: "Dates", vi: "Thời gian" },
   "sc.v.dates": { draft: true,
-    en: "1 June to 31 July 2027",
-    vi: "Từ 1/6 đến 31/7/2027" },
+    en: "7 June to 31 July 2027",
+    vi: "Từ 7/6 đến 31/7/2027" },
   "sc.k.hours": { draft: true, en: "Hours", vi: "Giờ học" },
   "sc.v.hours": { draft: true, en: "08:00 to 17:00, Monday to Friday", vi: "08:00 đến 17:00, thứ Hai đến thứ Sáu" },
   "sc.k.who": { draft: true, en: "Who it's for", vi: "Dành cho" },
@@ -281,5 +281,5 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "Questions first? Message us on Zalo at 0975 679 889. We reply within 2 hours.",
     vi: "Bạn muốn hỏi trước? Nhắn Zalo số 0975 679 889. Chúng tôi trả lời trong vòng 2 giờ." },
   "sc.sticky": { draft: true, en: "Pre-register free", vi: "Giữ chỗ miễn phí" },
-  "sc.stickyNote": { draft: true, en: "Camp 2027 · from 1 June", vi: "Trại hè 2027 · từ 1/6" }
+  "sc.stickyNote": { draft: true, en: "Camp 2027 · from 7 June", vi: "Trại hè 2027 · từ 7/6" }
 });

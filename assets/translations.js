@@ -26,8 +26,8 @@ const HEC_TRANSLATIONS = {
   "proof.stat4":    { en: "student video interviews", vi: "video các con tự kể" },
   "proof.videoCaption": { en: "Ronaldo — our most improved camper — tells his own story. No script.",
                           vi: "Ronaldo — trại sinh tiến bộ nhất — tự kể câu chuyện của mình. Không kịch bản." },
-  "camp27.badge":   { en: "Summer Camp 2027 · opens June 1",
-                      vi: "Trại hè 2027 · khai mạc 1/6" },
+  "camp27.badge":   { en: "Summer Camp 2027 · opens June 7",
+                      vi: "Trại hè 2027 · khai mạc 7/6" },
   "camp27.title":   { en: "Next summer, that camper could be your child.",
                       vi: "Mùa hè tới, trại sinh ấy có thể là con của bạn." },
   "camp27.sub":     { en: "Full-English immersion, 08:00–17:00 · PBL English, engineering & robotics, creative arts, mindfulness — and a personal digital journal for every family at the end.",
@@ -43,7 +43,7 @@ const HEC_TRANSLATIONS = {
 
   /* ─── Summer Camp 2027 page ───────────────────────────────── */
   "c27.badgeNew":   { en: "Summer Camp 2027",        vi: "Trại hè 2027" },
-  "c27.badgeDates": { en: "Opens June 1, 2027",      vi: "Khai mạc 1/6/2027" },
+  "c27.badgeDates": { en: "Opens June 7, 2027",      vi: "Khai mạc 7/6/2027" },
   "c27.badgeTime":  { en: "08:00 – 17:00, Mon–Fri",  vi: "08:00 – 17:00, Thứ 2–6" },
   "c27.badgeGroups":{ en: "12 seats per class",      vi: "12 chỗ mỗi lớp" },
   "c27.heroTitle":  { en: "One Summer. A More Confident Child.",
@@ -93,8 +93,8 @@ const HEC_TRANSLATIONS = {
   "c27.jCta":       { en: "Browse real 2026 journals",  vi: "Xem nhật ký thật của 2026" },
   "c27.finalTitle": { en: "12 Seats Per Class. 2026 Families Re-enroll First.",
                       vi: "12 chỗ mỗi lớp. Gia đình 2026 được giữ chỗ trước." },
-  "c27.finalSub":   { en: "Pre-registration is free and carries no commitment — it simply holds your child's place in line for June 1, 2027. We'll contact you before public enrollment opens.",
-                      vi: "Giữ chỗ hoàn toàn miễn phí và không ràng buộc — chỉ để giữ vị trí của con cho ngày 1/6/2027. Chúng tôi sẽ liên hệ trước khi mở tuyển sinh chính thức." },
+  "c27.finalSub":   { en: "Pre-registration is free and carries no commitment — it simply holds your child's place in line for June 7, 2027. We'll contact you before public enrollment opens.",
+                      vi: "Giữ chỗ hoàn toàn miễn phí và không ràng buộc — chỉ để giữ vị trí của con cho ngày 7/6/2027. Chúng tôi sẽ liên hệ trước khi mở tuyển sinh chính thức." },
   "c27.finalCta":   { en: "Hold My Child's Place",   vi: "Giữ chỗ cho con tôi" },
   "c27.finalNote":  { en: "Questions? Message us on Zalo — we reply within 2 hours: 0975 679 889",
                       vi: "Có câu hỏi? Nhắn Zalo cho chúng tôi — phản hồi trong 2 giờ: 0975 679 889" },
@@ -442,8 +442,8 @@ const HEC_TRANSLATIONS = {
                          vi: "Hiện không thu phí giáo trình." },
 
   /* ─── Scarcity CTA ────────────────────────────────────────── */
-  "scar.headline":     { en: "Summer Camp 2027 Opens June 1",
-                         vi: "Trại hè 2027 khai mạc ngày 1/6" },
+  "scar.headline":     { en: "Summer Camp 2027 Opens June 7",
+                         vi: "Trại hè 2027 khai mạc ngày 7/6" },
   "scar.subline":      { en: "Classes are capped at 12, and 2026 families re-enroll first. Pre-register now — or join a term class today and don't wait for summer.",
                          vi: "Mỗi lớp chỉ 12 chỗ, và gia đình 2026 được giữ chỗ trước. Đăng ký giữ chỗ ngay — hoặc tham gia lớp học trong năm ngay hôm nay, không cần đợi đến hè." },
   "scar.cta":          { en: "Secure Your Seat Now",
