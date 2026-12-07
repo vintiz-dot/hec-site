@@ -3,227 +3,407 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Summer Camp 2027 | HEC – Happy English Club</title>
-  <meta name="description"
-    content="HEC Summer Camp 2027 opens June 1: full-day English immersion with PBL, engineering & robotics, creative arts and mindfulness. 12 seats per class.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="sc.metaTitle">Summer Camp 2027 in Hanoi: full days in English | HEC</title>
+  <meta name="description" data-i18n-content="sc.metaDesc"
+    content="Full-day English summer camp in Đống Đa, Hanoi, 1 June to 31 July 2027. Projects, robotics, art and a rest after lunch, with 12 children to a class. Pre-register free.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1628">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Summer Camp 2027 | HEC – Happy English Club">
-  <meta property="og:description" content="Opens June 1, 2027. Full-day English + STEAM immersion, 12 seats per class — with documented proof from Summer 2026.">
+  <meta property="og:title" content="Summer Camp 2027 in Hanoi: full days in English | HEC">
+  <meta property="og:description" content="1 June to 31 July 2027, 08:00 to 17:00. Projects, robotics, art and English all day, 12 children to a class. Pre-register free.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hanoienglish.com/summer-camp.html">
-  <meta property="og:image" content="https://hanoienglish.com/assets/og-image.jpg">
+  <meta property="og:image" content="https://hanoienglish.com/assets/pictures/camp27/build-1600.webp">
   <link rel="canonical" href="https://hanoienglish.com/summer-camp.html">
+  <link rel="preload" as="image" href="assets/pictures/camp27/build-1600.webp" imagesrcset="assets/pictures/camp27/build-900.webp 900w, assets/pictures/camp27/build-1600.webp 1600w" imagesizes="(min-width: 992px) 50vw, 100vw">
 
-  <!-- Bootstrap 5 CSS & Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
-  <!-- Custom Design System -->
   <link href="assets/styles.css" rel="stylesheet">
+  <link href="assets/camp27.css" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "HEC Summer Camp 2027",
+    "description": "Full-day English summer camp for Grades 1 to 8: project-based English, engineering and robotics, creative arts and mindfulness. 12 children per class.",
+    "startDate": "2027-06-01T08:00:00+07:00",
+    "endDate": "2027-07-31T17:00:00+07:00",
+    "offers": { "@type": "Offer", "price": "10000000", "priceCurrency": "VND", "description": "Per week, lunch included. Discounts for current HEC students and group registrations.", "url": "https://hanoienglish.com/summer-camp.html#register" },
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "image": "https://hanoienglish.com/assets/pictures/camp27/build-1600.webp",
+    "location": {
+      "@type": "Place",
+      "name": "Happy English Club",
+      "address": { "@type": "PostalAddress", "streetAddress": "No. 25, Alley 242 Láng Street", "addressLocality": "Đống Đa, Hanoi", "addressCountry": "VN" }
+    },
+    "organizer": { "@type": "EducationalOrganization", "name": "Happy English Club", "url": "https://hanoienglish.com", "telephone": "+84975679889" }
+  }
+  </script>
 </head>
 
-<body data-page="summer-camp">
+<body data-page="summer-camp" class="c27">
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     NAVBAR
-     ═══════════════════════════════════════════════════════════════ -->
+  <a class="c27-skip" href="#register" data-i18n="sc.ctaPrimary">Pre-register free</a>
   <div id="nav-placeholder"></div>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     HERO — SUMMER 2027
-     ═══════════════════════════════════════════════════════════════ -->
-  <header class="camp-hero">
-    <div class="container position-relative">
-      <div class="row align-items-center">
-        <div class="col-lg-9 mx-auto text-center">
-          <div class="tag-row justify-content-center mb-3">
-            <span class="badge-status badge-hot"><i class="bi bi-fire"></i> <span data-i18n="c27.badgeNew">Summer Camp 2027</span></span>
-            <span class="badge-status badge-open"><i class="bi bi-calendar-week"></i> <span data-i18n="c27.badgeDates">Opens June 1, 2027</span></span>
-            <span class="badge-status"
-              style="background:var(--hec-blue-soft);color:var(--hec-blue);border:1px solid rgba(37,99,235,0.2)">
-              <i class="bi bi-clock"></i> <span data-i18n="c27.badgeTime">08:00 – 17:00, Mon–Fri</span>
-            </span>
-            <span class="badge-status"
-              style="background:var(--hec-emerald-soft);color:var(--hec-emerald);border:1px solid rgba(16,185,129,0.2)">
-              <i class="bi bi-people-fill"></i> <span data-i18n="c27.badgeGroups">12 seats per class</span>
-            </span>
+  <main id="top">
+
+    <!-- ═══ HERO ═══════════════════════════════════════════════ -->
+    <header class="c27-hero">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6 c27-hero-copy">
+            <p class="c27-eyebrow" data-i18n="sc.eyebrow">Summer Camp 2027 · Đống Đa, Hanoi</p>
+            <h1 class="c27-display" data-i18n="sc.h1">A summer where your child speaks English all day</h1>
+            <p class="c27-lead" data-i18n="sc.lead">From 1 June to 31 July 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 12 children.</p>
+            <div class="c27-actions">
+              <a href="#register" class="c27-btn c27-btn-primary" data-i18n="sc.ctaPrimary">Pre-register free</a>
+              <a href="#proof" class="c27-btn c27-btn-quiet"><i class="bi bi-play-circle" aria-hidden="true"></i> <span data-i18n="sc.ctaVideo">Watch last summer</span></a>
+            </div>
+            <p class="c27-note" data-i18n="sc.ctaNote">Takes about a minute. No payment and no commitment. Families from the 2026 camp choose seats first.</p>
           </div>
-
-          <h1 class="display-4 mb-3" data-i18n="c27.heroTitle">One Summer. A More Confident Child.</h1>
-
-          <p class="lead mb-4" data-i18n="c27.heroSub">We don't ask you to imagine the results — we documented them.
-            Every camper from Summer 2026 has the proof online: real projects, real interviews, real growth.
-            2027 pre-registration is now open.</p>
-
-          <div class="countdown reveal is-visible mb-4" id="countdown" aria-label="Countdown to Summer Camp 2027">
-            <div class="countdown-unit"><div class="number" id="cd-days">00</div><div class="label" data-i18n="scar.days">Days</div></div>
-            <div class="countdown-unit"><div class="number" id="cd-hours">00</div><div class="label" data-i18n="scar.hours">Hours</div></div>
-            <div class="countdown-unit"><div class="number" id="cd-minutes">00</div><div class="label" data-i18n="scar.minutes">Minutes</div></div>
-            <div class="countdown-unit"><div class="number" id="cd-seconds">00</div><div class="label" data-i18n="scar.seconds">Seconds</div></div>
-          </div>
-
-          <div class="d-flex gap-3 flex-wrap justify-content-center">
-            <a href="index.html#contact" class="btn btn-gold btn-lg" data-i18n="c27.ctaPrimary">
-              Pre-register — Free, No Commitment
-            </a>
-            <a href="camp/" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg" data-i18n="c27.ctaProof">
-              See the 2026 Results
-            </a>
+          <div class="col-lg-6">
+            <figure class="c27-hero-media">
+              <img src="assets/pictures/camp27/build-1600.webp"
+                srcset="assets/pictures/camp27/build-900.webp 900w, assets/pictures/camp27/build-1600.webp 1600w"
+                sizes="(min-width: 992px) 50vw, 100vw" width="1600" height="1000" fetchpriority="high"
+                alt="Two HEC students at a table with a wooden machine they built and 3D-pen models">
+            </figure>
           </div>
         </div>
+
+        <dl class="c27-facts">
+          <div><dt data-i18n="sc.f1k">Dates</dt><dd data-i18n="sc.f1v">1 June – 31 July 2027</dd></div>
+          <div><dt data-i18n="sc.f2k">Hours</dt><dd data-i18n="sc.f2v">08:00–17:00, Mon–Fri</dd></div>
+          <div><dt data-i18n="sc.f3k">Class size</dt><dd data-i18n="sc.f3v">12 children at most</dd></div>
+          <div><dt data-i18n="sc.f4k">Ages</dt><dd data-i18n="sc.f4v">Grades 1–8, three groups</dd></div>
+        </dl>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     PROOF — SUMMER 2026, DOCUMENTED
-     ═══════════════════════════════════════════════════════════════ -->
-  <section class="py-5" id="proof">
-    <div class="container">
-      <div class="text-center mb-5 reveal">
-        <h2 class="section-title" data-i18n="c27.proofTitle">Last Summer, Documented Day by Day</h2>
-        <div class="section-divider mx-auto"></div>
-        <p class="section-subtitle mx-auto" data-i18n="c27.proofSub">Most camps show you a brochure. We show you what actually happened — 40 days, 08:00 to 17:00, captured in photos, film and the campers' own words.</p>
-      </div>
-
-      <div class="row g-3 text-center mb-5 reveal">
-        <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">21</div><div class="stat-label" data-i18n="proof.stat1">campers in 2026</div></div></div>
-        <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">360+</div><div class="stat-label" data-i18n="proof.stat2">hours of immersion each</div></div></div>
-        <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">1,400+</div><div class="stat-label" data-i18n="proof.stat3">moments captured</div></div></div>
-        <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">9</div><div class="stat-label" data-i18n="proof.stat4">student video interviews</div></div></div>
-      </div>
-
-      <div class="row g-4">
-        <div class="col-md-6 reveal reveal-delay-1">
-          <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="G3ZjYQe7gEw" aria-label="Play video: Ronaldo — HEC camper reflection"><img src="https://i.ytimg.com/vi/G3ZjYQe7gEw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-          <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="c27.v1">Ronaldo — from silence to full English sentences in one camp</div>
+    <!-- ═══ PROOF ══════════════════════════════════════════════ -->
+    <section class="c27-section" id="proof" aria-labelledby="proof-h">
+      <div class="container">
+        <div class="c27-head c27-reveal">
+          <p class="c27-eyebrow" data-i18n="sc.proofEyebrow">Summer 2026</p>
+          <h2 id="proof-h" class="c27-h2" data-i18n="sc.proofH2">What happened last summer</h2>
+          <p class="c27-sub" data-i18n="sc.proofP">In 2026, 21 children spent 40 days with us. We filmed and photographed the camp from start to finish, so parents could see every week for themselves.</p>
         </div>
-        <div class="col-md-6 reveal reveal-delay-2">
-          <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="usTj0gSyug0" aria-label="Play video: Rainbow — HEC camper reflection"><img src="https://i.ytimg.com/vi/usTj0gSyug0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-          <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="c27.v2">Rainbow — the youngest leader in the room</div>
-        </div>
-      </div>
 
-      <div class="text-center mt-4 reveal">
-        <a href="camp/" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="c27.proofCta">
-          Explore the full 2026 showcase — journals, films &amp; galleries
-        </a>
-      </div>
-    </div>
-  </section>
+        <ul class="c27-stats c27-reveal" role="list">
+          <li><span class="c27-stat" data-count="21">21</span><span data-i18n="sc.s1">children at camp</span></li>
+          <li><span class="c27-stat" data-count="360" data-suffix="+">360+</span><span data-i18n="sc.s2">hours of English each</span></li>
+          <li><span class="c27-stat" data-count="1400" data-suffix="+">1,400+</span><span data-i18n="sc.s3">photos and clips</span></li>
+          <li><span class="c27-stat" data-count="9">9</span><span data-i18n="sc.s4">children interviewed on film</span></li>
+        </ul>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     A DAY AT CAMP (from the real 2026 timetable)
-     ═══════════════════════════════════════════════════════════════ -->
-  <section class="py-5" style="background:#f8fafc;" id="day">
-    <div class="container">
-      <div class="text-center mb-5 reveal">
-        <h2 class="section-title" data-i18n="c27.dayTitle">A Day at HEC Camp</h2>
-        <div class="section-divider mx-auto"></div>
-        <p class="section-subtitle mx-auto" data-i18n="c27.daySub">The same rhythm that produced last summer's results — full-day, full-English, and built around how children actually learn.</p>
-      </div>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
-          <div class="authority-card h-100">
-            <div class="fw-bold text-primary mb-1">08:00 — 08:15</div>
-            <h5 class="fw-bold" data-i18n="c27.d1t">Mindfulness &amp; Check-in</h5>
-            <p class="mb-0 small" data-i18n="c27.d1b">A calm brain learns faster. Daily emotional check-ins build focus before the first lesson begins.</p>
+        <div class="row g-4 mt-1">
+          <div class="col-md-6 c27-reveal">
+            <div class="yt-lite c27-video"><button type="button" data-yt="G3ZjYQe7gEw" aria-label="Play video: Ronaldo, HEC camper"><img src="https://i.ytimg.com/vi/G3ZjYQe7gEw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
+            <p class="c27-caption" data-i18n="sc.v1">Ronaldo started camp without speaking English. By the end he answered in full sentences.</p>
+          </div>
+          <div class="col-md-6 c27-reveal">
+            <div class="yt-lite c27-video"><button type="button" data-yt="usTj0gSyug0" aria-label="Play video: Rainbow, HEC camper"><img src="https://i.ytimg.com/vi/usTj0gSyug0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
+            <p class="c27-caption" data-i18n="sc.v2">Rainbow was the youngest camper and became a group leader.</p>
           </div>
         </div>
-        <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
-          <div class="authority-card h-100">
-            <div class="fw-bold text-primary mb-1">08:15 — 10:00</div>
-            <h5 class="fw-bold" data-i18n="c27.d2t">Active English (PBL)</h5>
-            <p class="mb-0 small" data-i18n="c27.d2b">Project-based English: asking big questions, debating, reading and presenting — not memorising.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
-          <div class="authority-card h-100">
-            <div class="fw-bold text-primary mb-1">10:10 — 11:00</div>
-            <h5 class="fw-bold" data-i18n="c27.d3t">Engineering &amp; Robotics</h5>
-            <p class="mb-0 small" data-i18n="c27.d3b">Blueprinting, building and stress-testing real prototypes — knowledge that passes through the hands stays in the mind.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
-          <div class="authority-card h-100">
-            <div class="fw-bold text-primary mb-1">11:00 — 14:00</div>
-            <h5 class="fw-bold" data-i18n="c27.d4t">Lunch, Rest &amp; Recharge</h5>
-            <p class="mb-0 small" data-i18n="c27.d4b">Nutritious lunch, a proper nap for memory consolidation, and wake-up exercise.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
-          <div class="authority-card h-100">
-            <div class="fw-bold text-primary mb-1">14:00 — 16:00</div>
-            <h5 class="fw-bold" data-i18n="c27.d5t">Creative Arts, Coding &amp; Global Studies</h5>
-            <p class="mb-0 small" data-i18n="c27.d5b">Fine motor skills through art, logic through coding, empathy through world cultures — rotating through the week.</p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
-          <div class="authority-card h-100">
-            <div class="fw-bold text-primary mb-1">16:00 — 17:00</div>
-            <h5 class="fw-bold" data-i18n="c27.d6t">Inventor's Lab &amp; Showcase Prep</h5>
-            <p class="mb-0 small" data-i18n="c27.d6b">Taking things apart, testing ideas, and preparing for Friday's Grand Showcase — recorded for parents.</p>
-          </div>
-        </div>
-      </div>
-      <div class="text-center mt-4 reveal">
-        <a href="summer-camp-timetable.html" class="btn btn-outline-primary me-2" data-i18n="c27.ttLink">See a full weekly timetable</a>
-      </div>
-    </div>
-  </section>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     THE JOURNAL PROMISE
-     ═══════════════════════════════════════════════════════════════ -->
-  <section class="py-5" id="journal">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6 reveal">
-          <span class="badge-status badge-free mb-3"><i class="bi bi-journal-richtext"></i> <span data-i18n="c27.jBadge">Included for every family</span></span>
-          <h2 class="fw-bold mb-3" style="color:var(--hec-dark);font-size:2rem;" data-i18n="c27.jTitle">Your child graduates with a digital journal — not a certificate.</h2>
-          <p class="mb-4" data-i18n="c27.jBody">At the end of camp, every family receives a private journal page: a highlight film, a curated photo gallery from across the summer, your child's own video reflection, and a bilingual written assessment from the teacher — in the spirit of international-school reporting. This is how we hold ourselves accountable for every single child.</p>
-          <a href="camp/journals.html" target="_blank" rel="noopener" class="btn btn-gold" data-i18n="c27.jCta">Browse real 2026 journals</a>
-        </div>
-        <div class="col-lg-6 reveal reveal-delay-2">
-          <a href="camp/" target="_blank" rel="noopener" aria-label="HEC 2026 camp showcase">
-            <img src="assets/pictures/robotics/showcase.jpg" alt="HEC campers proudly showing their work" class="img-fluid rounded-4 shadow-lg" style="border:4px solid #fff;" loading="lazy" decoding="async">
+        <div class="c27-proof-links c27-reveal">
+          <a class="c27-rating" href="https://kiddihub.com/hanoihappyenglish" target="_blank" rel="noopener">
+            <span class="c27-stars" aria-hidden="true">★★★★★</span> <span data-i18n="sc.reviews">5.0 from 47 parent reviews on KiddiHub</span>
           </a>
+          <a class="c27-link" href="camp/" target="_blank" rel="noopener"><span data-i18n="sc.showcase">See the 2026 journals, films and photos</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     FINAL CTA
-     ═══════════════════════════════════════════════════════════════ -->
-  <section class="scarcity-section" aria-label="Summer camp 2027 pre-registration">
-    <div class="container position-relative">
-      <h2 class="mb-3 reveal" data-i18n="c27.finalTitle">12 Seats Per Class. 2026 Families Re-enroll First.</h2>
-      <p class="reveal" data-i18n="c27.finalSub">Pre-registration is free and carries no commitment — it simply holds your child's place in line for June 1, 2027. We'll contact you before public enrollment opens.</p>
-      <a href="index.html#contact" class="btn btn-gold btn-lg reveal" data-i18n="c27.finalCta">Hold My Child's Place</a>
-      <p class="small mt-3 reveal" style="opacity:0.8" data-i18n="c27.finalNote">Questions? Message us on Zalo — we reply within 2 hours: 0975 679 889</p>
-    </div>
-  </section>
+    <!-- ═══ WHY ════════════════════════════════════════════════ -->
+    <section class="c27-section c27-tint" id="why" aria-labelledby="why-h">
+      <div class="container">
+        <div class="c27-head c27-reveal">
+          <h2 id="why-h" class="c27-h2" data-i18n="sc.whyH2">Why parents choose HEC camp</h2>
+          <p class="c27-sub" data-i18n="sc.whyP">Our families come from two directions. Some speak English at home and want the summer to keep it strong. Others want their child to start using English with confidence. The camp is built for both.</p>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-lg-4 c27-reveal">
+            <article class="c27-card">
+              <span class="c27-card-icon" aria-hidden="true"><i class="bi bi-globe2"></i></span>
+              <h3 class="c27-h3" data-i18n="sc.wA.k">If your child already speaks English</h3>
+              <ul class="c27-ticks">
+                <li data-i18n="sc.wA.1">A US-licensed teacher, certified by the State of New Jersey, leads the programme.</li>
+                <li data-i18n="sc.wA.2">Project-based learning with big questions, debate and presentations, the way international schools teach.</li>
+                <li data-i18n="sc.wA.3">A written assessment from the teacher at the end, in English and Vietnamese.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-4 c27-reveal">
+            <article class="c27-card">
+              <span class="c27-card-icon" aria-hidden="true"><i class="bi bi-chat-heart"></i></span>
+              <h3 class="c27-h3" data-i18n="sc.wB.k">If your child is still learning English</h3>
+              <ul class="c27-ticks">
+                <li data-i18n="sc.wB.1">Eight hours a day of English, more in one week than most children hear in a month of evening classes.</li>
+                <li data-i18n="sc.wB.2">Trained Vietnamese and foreign teaching assistants help new speakers settle in.</li>
+                <li data-i18n="sc.wB.3">You see the progress yourself: every Friday's showcase is filmed for parents.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-4 c27-reveal">
+            <article class="c27-card">
+              <span class="c27-card-icon" aria-hidden="true"><i class="bi bi-tools"></i></span>
+              <h3 class="c27-h3" data-i18n="sc.wC.k">For every child</h3>
+              <ul class="c27-ticks">
+                <li data-i18n="sc.wC.1">Hands busy all day: robotics, building, art, coding and dance on Fridays.</li>
+                <li data-i18n="sc.wC.2">A calm start each morning and a proper rest after lunch.</li>
+                <li data-i18n="sc.wC.3">HEC is licensed by the Hanoi Department of Education and Training.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-     FOOTER
-     ═══════════════════════════════════════════════════════════════ -->
+    <!-- ═══ A DAY ══════════════════════════════════════════════ -->
+    <section class="c27-section" id="day" aria-labelledby="day-h">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-5 c27-reveal">
+            <div class="c27-sticky-col">
+              <h2 id="day-h" class="c27-h2" data-i18n="sc.dayH2">A day at camp</h2>
+              <p class="c27-sub" data-i18n="sc.dayP">This is the 2026 day for Grades 3 to 5. The younger and older groups have their own timetables.</p>
+              <img class="c27-side-img" src="assets/pictures/camp27/classroom-900.webp" width="900" height="675" loading="lazy" decoding="async"
+                alt="An HEC classroom: children drawing at tables while a teaching assistant helps">
+              <div class="c27-chips">
+                <a href="summer-camp-timetable-g12.html" data-i18n="sc.tt1">Grades 1–2 timetable</a>
+                <a href="summer-camp-timetable.html" data-i18n="sc.tt2">Grades 3–5 timetable</a>
+                <a href="summer-camp-timetable-g68.html" data-i18n="sc.tt3">Grades 6–8 timetable</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <ol class="c27-timeline">
+              <li class="c27-reveal"><time>08:00</time><div><h3 class="c27-h3" data-i18n="sc.d1t">Check-in and mindfulness</h3><p data-i18n="sc.d1b">Each child says how they feel before the first lesson.</p></div></li>
+              <li class="c27-reveal"><time>08:15</time><div><h3 class="c27-h3" data-i18n="sc.d2t">Active English</h3><p data-i18n="sc.d2b">A week-long project: questions, reading, role-play, debate and presenting.</p></div></li>
+              <li class="c27-reveal"><time>10:10</time><div><h3 class="c27-h3" data-i18n="sc.d3t">Engineering and robotics</h3><p data-i18n="sc.d3b">Draw a plan, build it, test it, fix it.</p></div></li>
+              <li class="c27-reveal"><time>11:00</time><div><h3 class="c27-h3" data-i18n="sc.d4t">Lunch, rest and a wake-up game</h3><p data-i18n="sc.d4b">A full lunch, then a nap or quiet rest.</p></div></li>
+              <li class="c27-reveal"><time>14:00</time><div><h3 class="c27-h3" data-i18n="sc.d5t">Art, coding and the wider world</h3><p data-i18n="sc.d5b">A different subject each day, with an afternoon snack.</p></div></li>
+              <li class="c27-reveal"><time>16:00</time><div><h3 class="c27-h3" data-i18n="sc.d6t">Inventor's lab</h3><p data-i18n="sc.d6b">Experiments and getting ready for Friday's showcase.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ JOURNAL ════════════════════════════════════════════ -->
+    <section class="c27-section c27-dark" id="journal" aria-labelledby="journal-h">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6 c27-reveal">
+            <p class="c27-eyebrow" data-i18n="sc.jEyebrow">What you take home</p>
+            <h2 id="journal-h" class="c27-h2" data-i18n="sc.jH2">A journal of your child's summer</h2>
+            <p class="c27-sub" data-i18n="sc.jP">At the end of camp, each family gets a private web page for their child, with four things on it:</p>
+            <a class="c27-btn c27-btn-light" href="camp/journals.html" target="_blank" rel="noopener" data-i18n="sc.jCta">Look at real 2026 journals</a>
+          </div>
+          <div class="col-lg-6">
+            <ol class="c27-journal">
+              <li class="c27-reveal"><i class="bi bi-film" aria-hidden="true"></i><span data-i18n="sc.j1">a highlight film</span></li>
+              <li class="c27-reveal"><i class="bi bi-images" aria-hidden="true"></i><span data-i18n="sc.j2">a gallery of photos from the summer</span></li>
+              <li class="c27-reveal"><i class="bi bi-camera-video" aria-hidden="true"></i><span data-i18n="sc.j3">your child's own video reflection</span></li>
+              <li class="c27-reveal"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><span data-i18n="sc.j4">the teacher's written assessment, in English and Vietnamese</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ DETAILS ════════════════════════════════════════════ -->
+    <section class="c27-section" id="details" aria-labelledby="details-h">
+      <div class="container c27-narrow">
+        <h2 id="details-h" class="c27-h2 c27-reveal" data-i18n="sc.detH2">The details</h2>
+        <dl class="c27-details c27-reveal">
+          <div><dt data-i18n="sc.k.dates">Dates</dt><dd data-i18n="sc.v.dates">1 June to 31 July 2027</dd></div>
+          <div><dt data-i18n="sc.k.hours">Hours</dt><dd data-i18n="sc.v.hours">08:00 to 17:00, Monday to Friday</dd></div>
+          <div><dt data-i18n="sc.k.who">Who it's for</dt><dd data-i18n="sc.v.who">Children in Grades 1 to 8, in three age groups. You don't need to be an HEC student.</dd></div>
+          <div><dt data-i18n="sc.k.size">Class size</dt><dd data-i18n="sc.v.size">12 children at most</dd></div>
+          <div><dt data-i18n="sc.k.care">Meals and rest</dt><dd data-i18n="sc.v.care">Lunch is included in the fee. A nap and an afternoon snack are part of every day.</dd></div>
+          <div><dt data-i18n="sc.k.teach">Teachers</dt><dd data-i18n="sc.v.teach">A US-licensed teacher with trained Vietnamese and foreign assistants.</dd></div>
+          <div><dt data-i18n="sc.k.fee">Fee</dt><dd data-i18n="sc.v.fee">10,000,000 VND per week, lunch included. Current HEC students and families who register as a group pay less; ask us for your price.</dd></div>
+          <div><dt data-i18n="sc.k.transport">Transport</dt><dd data-i18n="sc.v.transport">Private transport can be arranged if you need it, at extra cost.</dd></div>
+          <div><dt data-i18n="sc.k.where">Where</dt><dd><span data-i18n="sc.v.where">No. 25, Alley 242 Láng Street, Đống Đa, Hanoi</span><br><a class="c27-link" href="https://www.google.com/maps?q=21.0216,105.8000" target="_blank" rel="noopener" data-i18n="sc.map">Open in Google Maps</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ═══ REGISTER ═══════════════════════════════════════════ -->
+    <section class="c27-section c27-tint" id="register" aria-labelledby="register-h">
+      <div class="container c27-narrow">
+        <div class="c27-head">
+          <h2 id="register-h" class="c27-h2" data-i18n="sc.formH2">Pre-register for 2027</h2>
+          <p class="c27-sub" data-i18n="sc.formP">Free and with no commitment. We'll contact you within 24 hours.</p>
+        </div>
+
+        <div class="c27-form-card">
+          <form id="camp-form" novalidate>
+            <div id="cf-errors" class="c27-alert" role="alert" tabindex="-1" hidden></div>
+
+            <div class="c27-grid">
+              <div class="c27-field">
+                <label for="cf-parent" data-i18n="sc.l.parent">Your name</label>
+                <input id="cf-parent" name="parent_name" autocomplete="name" maxlength="120">
+              </div>
+              <div class="c27-field">
+                <label for="cf-phone"><span data-i18n="sc.l.phone">Phone or Zalo number</span> <span class="c27-req" aria-hidden="true">*</span></label>
+                <input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" required aria-describedby="cf-phone-help cf-phone-err">
+                <small id="cf-phone-help" class="c27-help" data-i18n="sc.h.phone">We use it only to talk to you about camp.</small>
+                <small id="cf-phone-err" class="c27-err" hidden></small>
+              </div>
+              <div class="c27-field">
+                <label for="cf-email" data-i18n="sc.l.email">Email (optional)</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" aria-describedby="cf-email-err">
+                <small id="cf-email-err" class="c27-err" hidden></small>
+              </div>
+              <fieldset class="c27-field">
+                <legend data-i18n="sc.l.contact">How should we contact you?</legend>
+                <div class="c27-segment">
+                  <label><input type="radio" name="contact_by" value="zalo" checked><span data-i18n="sc.c.zalo">Zalo</span></label>
+                  <label><input type="radio" name="contact_by" value="phone"><span data-i18n="sc.c.phone">Phone call</span></label>
+                  <label><input type="radio" name="contact_by" value="email"><span data-i18n="sc.c.email">Email</span></label>
+                  <label><input type="radio" name="contact_by" value="whatsapp"><span data-i18n="sc.c.whatsapp">WhatsApp</span></label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div id="cf-children"></div>
+
+            <template id="cf-child-tpl">
+              <fieldset class="c27-child">
+                <legend><span data-i18n="sc.childLegend">Child</span> <span class="c27-child-n"></span></legend>
+                <button type="button" class="c27-remove" hidden><i class="bi bi-x-lg" aria-hidden="true"></i> <span data-i18n="sc.removeChild">Remove</span></button>
+                <div class="c27-grid">
+                  <div class="c27-field">
+                    <label data-for="name"><span data-i18n="sc.l.childName">Child's name</span> <span class="c27-req" aria-hidden="true">*</span></label>
+                    <input data-k="name" maxlength="60" autocomplete="off" required>
+                    <small class="c27-err" data-err="name" hidden></small>
+                  </div>
+                  <div class="c27-field">
+                    <label data-for="grade"><span data-i18n="sc.l.grade">Grade this school year (2026–27)</span> <span class="c27-req" aria-hidden="true">*</span></label>
+                    <select data-k="grade" required>
+                      <option value="" data-i18n="sc.g.choose">Choose a grade</option>
+                      <option value="K" data-i18n="sc.g.k">Kindergarten</option>
+                      <option value="1" data-i18n="sc.g.1">Grade 1</option>
+                      <option value="2" data-i18n="sc.g.2">Grade 2</option>
+                      <option value="3" data-i18n="sc.g.3">Grade 3</option>
+                      <option value="4" data-i18n="sc.g.4">Grade 4</option>
+                      <option value="5" data-i18n="sc.g.5">Grade 5</option>
+                      <option value="6" data-i18n="sc.g.6">Grade 6</option>
+                      <option value="7" data-i18n="sc.g.7">Grade 7</option>
+                      <option value="8" data-i18n="sc.g.8">Grade 8</option>
+                      <option value="9+" data-i18n="sc.g.9">Grade 9 or older</option>
+                    </select>
+                    <small class="c27-err" data-err="grade" hidden></small>
+                  </div>
+                </div>
+                <div class="c27-field">
+                  <span class="c27-label" data-i18n="sc.l.english">Your child's English now (optional)</span>
+                  <div class="c27-segment c27-segment-wrap" role="radiogroup">
+                    <label><input type="radio" data-k="english" value="new"><span data-i18n="sc.e.new">Just starting</span></label>
+                    <label><input type="radio" data-k="english" value="some"><span data-i18n="sc.e.some">Short sentences</span></label>
+                    <label><input type="radio" data-k="english" value="confident"><span data-i18n="sc.e.confident">Speaks confidently</span></label>
+                    <label><input type="radio" data-k="english" value="unsure"><span data-i18n="sc.e.unsure">Not sure</span></label>
+                  </div>
+                </div>
+              </fieldset>
+            </template>
+
+            <button type="button" id="cf-add" class="c27-add"><i class="bi bi-plus-lg" aria-hidden="true"></i> <span data-i18n="sc.addChild">Add a brother or sister</span></button>
+
+            <label class="c27-check">
+              <input type="checkbox" name="returning_family">
+              <span data-i18n="sc.l.returning">My child came to HEC camp in 2026</span>
+            </label>
+
+            <div class="c27-field">
+              <label for="cf-message" data-i18n="sc.l.message">Anything we should know? (optional)</label>
+              <textarea id="cf-message" name="message" rows="3" maxlength="1500" aria-describedby="cf-message-help"></textarea>
+              <small id="cf-message-help" class="c27-help" data-i18n="sc.h.message">Which weeks you want, allergies, transport, a group or sibling registration.</small>
+            </div>
+
+            <!-- Left empty by people; a bot that fills every field is ignored. -->
+            <div class="c27-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+            <div class="c27-submit-row">
+              <button type="submit" id="cf-submit" class="c27-btn c27-btn-primary c27-btn-block"><span data-i18n="sc.submit">Send pre-registration</span></button>
+              <p class="c27-privacy"><i class="bi bi-lock" aria-hidden="true"></i> <span data-i18n="sc.privacy">Only HEC staff see your details. We never share them.</span></p>
+            </div>
+          </form>
+
+          <div id="cf-done" class="c27-done" tabindex="-1" role="status" hidden>
+            <div class="c27-done-mark" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>
+            <h3 class="c27-h3" data-i18n="sc.ok.title">Thank you. Your pre-registration is in.</h3>
+            <p class="c27-done-names" id="cf-done-names"></p>
+            <h4 class="c27-done-next" data-i18n="sc.ok.next">What happens next</h4>
+            <ol class="c27-steps">
+              <li data-i18n="sc.ok.1">We contact you within 24 hours to say hello and answer questions.</li>
+              <li data-i18n="sc.ok.2">Before public enrolment opens, we confirm your price, with any discount that applies.</li>
+              <li data-i18n="sc.ok.3">You decide then. Nothing is owed until you confirm a seat.</li>
+            </ol>
+            <div class="c27-actions c27-actions-center">
+              <a class="c27-btn c27-btn-primary" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="sc.ok.zalo">Message us on Zalo now</a>
+              <button type="button" id="cf-again" class="c27-btn c27-btn-quiet" data-i18n="sc.ok.another">Register another family</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FAQ ════════════════════════════════════════════════ -->
+    <section class="c27-section" id="faq" aria-labelledby="faq-h">
+      <div class="container c27-narrow">
+        <h2 id="faq-h" class="c27-h2 c27-reveal" data-i18n="sc.faqH2">Questions parents ask</h2>
+        <div class="c27-faq">
+          <details><summary data-i18n="sc.q1">My child's English is weak. Will they keep up?</summary><p data-i18n="sc.a1">Yes. Children are grouped by age, and the assistants help new speakers through the first days. Ronaldo, in the video above, started the 2026 camp without speaking English.</p></details>
+          <details><summary data-i18n="sc.q2">Does pre-registering cost anything?</summary><p data-i18n="sc.a2">No. It puts your child on the 2027 list. You confirm your place, and pay, only when enrolment opens.</p></details>
+          <details><summary data-i18n="sc.q3">What happens after I send the form?</summary><p data-i18n="sc.a3">We contact you within 24 hours, on Zalo unless you choose email or WhatsApp. Before public enrolment opens, we confirm your price with any discount, and you tell us if you want the seat.</p></details>
+          <details><summary data-i18n="sc.q4">We came in 2026. Do we still choose first?</summary><p data-i18n="sc.a4">Yes. Families from the 2026 camp choose seats first. Tick the box in the form so we know.</p></details>
+          <details><summary data-i18n="sc.q6">Are there discounts?</summary><p data-i18n="sc.a6">Yes, for current HEC students and for families who register as a group. Mention it in the form and we'll tell you your price.</p></details>
+          <details><summary data-i18n="sc.q7">Can my child be picked up and dropped off?</summary><p data-i18n="sc.a7">Yes. We can arrange private transport for your child at extra cost. Tell us your area in the form.</p></details>
+          <details><summary data-i18n="sc.q5">Can I visit before deciding?</summary><p data-i18n="sc.a5">Yes. Send us a message on Zalo at 0975 679 889 and we'll find a time.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CLOSING ════════════════════════════════════════════ -->
+    <section class="c27-end" aria-labelledby="end-h">
+      <div class="container c27-narrow">
+        <h2 id="end-h" class="c27-h2" data-i18n="sc.endH2">12 seats per class, and 2026 families choose first</h2>
+        <p data-i18n="sc.endP">Questions first? Message us on Zalo at 0975 679 889. We reply within 2 hours.</p>
+        <div class="c27-actions c27-actions-center">
+          <a href="#register" class="c27-btn c27-btn-primary" data-i18n="sc.ctaPrimary">Pre-register free</a>
+          <a href="https://zalo.me/0975679889" class="c27-btn c27-btn-light" target="_blank" rel="noopener"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i> Zalo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Phone: one button that follows the page until the form is on screen -->
+  <div class="c27-bar" id="c27-bar" aria-hidden="true">
+    <span class="c27-bar-note" data-i18n="sc.stickyNote">Camp 2027 · from 1 June</span>
+    <a href="#register" class="c27-btn c27-btn-primary" tabindex="-1" data-i18n="sc.sticky">Pre-register free</a>
+  </div>
+
   <div id="footer-placeholder"></div>
 
-  <!-- ── Back to top ──────────────────────────────────────────────── -->
-  <button id="back-to-top" aria-label="Back to top" title="Back to top">
-    <i class="bi bi-arrow-up" aria-hidden="true"></i>
-  </button>
-
-  <!-- ── Scripts ──────────────────────────────────────────────────── -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/translations.js"></script>
+  <script src="assets/translations-camp27.js"></script>
   <script src="assets/language.js"></script>
   <script src="assets/includes.js"></script>
-<script src="assets/yt-lite.js" defer></script>
-
+  <script src="assets/yt-lite.js" defer></script>
+  <script src="assets/signups.js" defer></script>
+  <script src="assets/camp-register.js" defer></script>
 </body>
 
 </html>
