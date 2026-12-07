@@ -5,10 +5,11 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <title data-i18n="meta.title">Trung tâm tiếng Anh chuẩn ELA Mỹ tại Đống Đa, Hà Nội | HEC</title>
+  <title data-i18n="meta.title">Trung tâm tiếng Anh cho trẻ em chuẩn Mỹ tại Đống Đa, Hà Nội | HEC</title>
   <meta name="description" data-i18n-content="meta.description" content="Học tiếng Anh như học sinh Mỹ: chương trình ELA chuẩn Common Core từ 4 tuổi đến lớp 12 và IELTS tại Đống Đa, Hà Nội. Giáo viên chứng chỉ Mỹ, tối đa 12 em/lớp.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f3b2c">
   <meta property="og:title" data-i18n-content="meta.ogTitle" content="HEC – Trung tâm tiếng Anh chuẩn ELA | Đống Đa, Hà Nội">
   <meta property="og:description" data-i18n-content="meta.ogDescription" content="Con dùng được tiếng Anh, không chỉ học thuộc. Chuẩn ELA Common Core, giáo viên chứng chỉ Mỹ, tối đa 12 em/lớp, học phí minh bạch.">
   <meta property="og:type" content="website">
@@ -22,16 +23,13 @@
   <link rel="alternate" hreflang="vi" href="https://hanoienglish.com/index-vn.html">
   <link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/">
 
-  <!-- Performance: connect early to CDN, preload the hero image -->
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preload" as="image" href="assets/pictures/ok/hero-1.webp" fetchpriority="high">
-
-  <!-- Bootstrap 5 CSS & Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
-  <!-- Custom Design System -->
-  <link href="assets/styles.css" rel="stylesheet">
+  <!-- Performance: the hero photo is the largest paint; fonts swap in -->
+  <link rel="preload" as="image" href="assets/pictures/home/hero.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://aswgmbefikhsnhogtryv.supabase.co" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/home.css" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <script type="application/ld+json">
 {
@@ -45,7 +43,8 @@
   "alternateName": [
     "HEC",
     "Hanoi Happy English",
-    "Trung tâm Ngoại ngữ Hanoi Happy English"
+    "Trung tâm Ngoại ngữ Hanoi Happy English",
+    "Hanoi Happy English Center"
   ],
   "url": "https://hanoienglish.com/",
   "logo": "https://hanoienglish.com/assets/img/logo.png",
@@ -70,1011 +69,360 @@
     "Cambridge English Qualifications",
     "IELTS"
   ],
+  "hasMap": "https://maps.app.goo.gl/SWCepNXPpitaHGkh9",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "17:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "13:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "17:00", "closes": "22:00" }
+  ],
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Đống Đa, Hà Nội" },
+    { "@type": "City", "name": "Hà Nội" }
+  ],
   "sameAs": [
     "https://www.facebook.com/happyenglishclubhanoi",
-    "https://www.youtube.com/@victormoronu"
+    "https://www.youtube.com/@victormoronu",
+    "https://kiddihub.com/hanoihappyenglish"
   ]
 }
   </script>
 </head>
 <body data-page="home">
 
-<a href="#home" class="skip-link" data-i18n="a11y.skip">Chuyển đến nội dung chính</a>
+<a href="#main" class="skip" data-i18n="a11y.skip">Chuyển đến nội dung chính</a>
+<div class="draft" role="note" data-i18n="h.draft">Bản tiếng Việt đang chờ nhà trường duyệt.</div>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     NAVBAR
-     ═══════════════════════════════════════════════════════════════ -->
-<div id="nav-placeholder"></div>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     HOLIDAY NOTICE BANNER (auto-expires after May 3, 2026)
-     ═══════════════════════════════════════════════════════════════ -->
-<div id="holiday-banner" style="display:none;">
-  <div style="background:linear-gradient(135deg, rgba(244,63,94,0.06), rgba(245,158,11,0.10)); border-bottom:1px solid rgba(245,158,11,0.18); padding:0.75rem 0;">
-    <div class="container d-flex align-items-center justify-content-center flex-wrap gap-2 text-center" style="font-size:0.92rem;">
-      <span style="font-size:1.1rem;">🏮</span>
-      <span class="fw-bold" style="color:var(--hec-navy);" data-i18n="holiday.bannerText">Thông báo nghỉ lễ: HEC tạm nghỉ các lớp từ 25/4 – 3/5 nhân dịp lễ Quốc gia.</span>
-      <a href="holiday.html" class="fw-bold text-decoration-none" style="color:var(--hec-blue);white-space:nowrap;" data-i18n="holiday.bannerLink">Xem lịch nghỉ →</a>
-      <button onclick="document.getElementById('holiday-banner').style.display='none'" style="background:none;border:none;cursor:pointer;padding:0.25rem;color:var(--hec-slate);font-size:1.1rem;line-height:1;" aria-label="Dismiss holiday notice">&times;</button>
-    </div>
-  </div>
-</div>
-<script>
-  // Show the holiday banner only until end of May 3, 2026 (Vietnam time)
-  (function() {
-    var expiry = new Date("2026-05-03T23:59:59+07:00");
-    if (new Date() <= expiry) {
-      var banner = document.getElementById("holiday-banner");
-      if (banner) banner.style.display = "";
-    }
-  })();
-</script>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     HERO
-     ═══════════════════════════════════════════════════════════════ -->
-<header id="home" class="hero">
-  <div class="container">
-    <div class="row align-items-center g-4 g-lg-5">
-      <!-- Left: Copy -->
-      <div class="col-lg-6">
-        <div class="tag-row mb-3">
-          <span class="badge-status badge-free"><i class="bi bi-patch-check-fill"></i> <span data-i18n="auth.badge1">Giáo viên được cấp phép Hoa Kỳ</span></span>
-          <span class="badge-status badge-open"><i class="bi bi-journal-check"></i> <span data-i18n="hero.badgeEla">ELA · chuẩn Common Core Mỹ</span></span>
-          <span class="badge-status badge-open"><i class="bi bi-book"></i> Cambridge & Oxford</span>
-        </div>
-
-        <h1 class="display-4 mb-3" data-i18n="hero.headline">Tiếng Anh chuẩn ELA:<br>con dùng được, không chỉ học thuộc</h1>
-
-        <p class="lead mb-4" data-i18n="hero.subheadline">Chuẩn ELA Common Core (Mỹ) • Giáo viên chứng chỉ Mỹ cùng trợ giảng nước ngoài & Việt Nam • Tối đa 12 em/lớp • Học phí minh bạch theo buổi</p>
-
-        <div class="d-flex gap-3 flex-wrap mb-4">
-          <a href="#contact" class="btn btn-gold btn-lg" data-i18n="hero.ctaPrimary">Đặt lịch học thử miễn phí</a>
-          <a href="#programs" class="btn btn-outline-primary btn-lg" data-i18n="hero.ctaSecondary">Xem chương trình</a>
-        </div>
-
-        <!-- Stat pills -->
-        <div class="row g-3">
-          <div class="col-4">
-            <div class="hero-stat">
-              <div class="stat-value" data-i18n="hero.stat1Value">≤12</div>
-              <div class="stat-label" data-i18n="hero.stat1Label">học sinh / lớp</div>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="hero-stat">
-              <div class="stat-value" data-i18n="hero.stat2Value">90′</div>
-              <div class="stat-label" data-i18n="hero.stat2Label">mỗi buổi học</div>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="hero-stat">
-              <div class="stat-value" data-i18n="hero.stat3Value">Miễn phí</div>
-              <div class="stat-label" data-i18n="hero.stat3Label">CLB đọc sách Thứ Bảy</div>
-            </div>
-          </div>
-        </div>
+<header class="nav" id="topnav">
+  <div class="wrap in">
+    <a class="brand" href="index-vn.html#home"><img src="assets/img/logo.png" alt="Happy English Club logo" width="42" height="37"><span>Happy English Club</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#programs" data-i18n="h.nav.classes">Các lớp</a>
+      <a href="#methodology" data-i18n="h.nav.how">Cách dạy</a>
+      <a href="#admissions" data-i18n="h.nav.fees">Học phí</a>
+      <a href="summer-camp.html" data-i18n="h.nav.camp">Trại hè</a>
+      <a href="robotics.html" data-i18n="h.nav.robotics">Robot</a>
+      <a href="blog/" data-i18n="h.nav.blog">Blog</a>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="sheet">
+        <a href="#programs" data-i18n="h.nav.classes">Các lớp</a>
+        <a href="#methodology" data-i18n="h.nav.how">Cách dạy</a>
+        <a href="#admissions" data-i18n="h.nav.fees">Học phí</a>
+        <a href="#reading-club" data-i18n="h.nav.club">CLB đọc sách</a>
+        <a href="summer-camp.html" data-i18n="h.nav.camp">Trại hè</a>
+        <a href="robotics.html" data-i18n="h.nav.robotics">Robot</a>
+        <a href="blog/" data-i18n="h.nav.blog">Blog</a>
+        <a href="https://user.hanoienglish.com/" data-i18n="nav.login">Đăng nhập</a>
+        <a href="#contact" data-i18n="h.cta.trial">Đăng ký học thử miễn phí</a>
       </div>
-
-      <!-- Right: Carousel -->
-      <div class="col-lg-6">
-        <div id="homeCarousel" class="carousel slide rounded-4 overflow-hidden shadow"
-             data-bs-ride="carousel" data-bs-interval="8000" aria-label="HEC highlights">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-1.webp" alt="HEC classroom learning" width="1600" height="800" fetchpriority="high" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide1Title">Học có mục tiêu</h5>
-                <p data-i18n="hero.slide1Text">Mục tiêu và mốc kiểm tra rõ ràng mỗi tuần.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-2.webp" alt="Student presentation" width="1600" height="800" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide2Title">Tự tin thuyết trình</h5>
-                <p data-i18n="hero.slide2Text">Luyện tập thường xuyên, nhận xét thân thiện.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-3.webp" alt="Students presenting crafts at the HEC English fair" width="1600" height="800" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide3Title">Dự án có ý nghĩa</h5>
-                <p data-i18n="hero.slide3Text">Chủ đề thật, người nghe thật, tiến bộ thật.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-4.webp" alt="Community events" width="1600" height="400" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide4Title">Cùng nhau tiến bộ</h5>
-                <p data-i18n="hero.slide4Text">Việc học phát triển mạnh trong một môi trường hỗ trợ.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-5.webp" alt="Back to school" width="1600" height="800" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide5Title">Chào mừng đến với HEC</h5>
-                <p data-i18n="hero.slide5Text">Nơi mỗi đứa trẻ tìm thấy tiếng nói của mình.</p>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev" aria-label="Previous">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next" aria-label="Next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          </button>
-        </div>
-      </div>
-    </div>
+    </details>
+    <a class="login" href="https://user.hanoienglish.com/" data-i18n="nav.login">Đăng nhập</a>
+    <a class="lang-toggle" href="index-vn.html" role="button" aria-label="Switch language">VN</a>
+    <a class="btn sun cta" href="#contact" data-i18n="h.nav.trial">Học thử miễn phí</a>
   </div>
 </header>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     ABOUT
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="about" class="py-5" style="background:#f8fafc;">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="about.title">Trung tâm ELA, không chỉ là một lớp tiếng Anh giao tiếp</h2>
-      <div class="section-divider mx-auto"></div>
-    </div>
-    <div class="row justify-content-center reveal">
-      <div class="col-lg-8" style="font-size: 1.1rem; line-height: 1.8;">
-        <p data-i18n="about.p1"><strong>HEC – Happy English Club</strong> là trung tâm Ngữ văn tiếng Anh (ELA) tại Đống Đa, Hà Nội. Phần lớn lớp tiếng Anh dạy con <em>về</em> tiếng Anh: danh sách từ, quy tắc ngữ pháp, mẫu câu. Chúng tôi dạy con <em>dùng</em> tiếng Anh — đọc sách thật, viết có lập luận, thảo luận, tranh biện và thuyết trình, như học sinh ở trường Mỹ.</p>
-        
-        <p data-i18n="about.p2">Chương trình bám <strong>chuẩn ELA Common Core</strong> của Mỹ và các cấp độ Cambridge English, trên nền giáo trình <strong>National Geographic Look và Reach Higher, Oxford Discover và Cambridge Math</strong>, với các cấp độ tương ứng khung CEFR — từ mẫu giáo (4 tuổi) đến lớp 12, cùng lớp IELTS cho các bạn lớn. Lớp do giáo viên được cấp phép giảng dạy tại Hoa Kỳ đứng lớp, cùng đội ngũ trợ giảng người nước ngoài và người Việt được đào tạo; tối đa 12 học sinh để buổi nào con cũng được lắng nghe.</p>
-        
-        <p data-i18n="about.p3">Ngoài giờ học, <strong>CLB đọc sách Thứ Bảy</strong> miễn phí chào đón mọi lứa tuổi, còn <strong>Trại hè</strong> giúp con hòa mình hoàn toàn trong tiếng Anh. Phụ huynh theo dõi việc học của con qua cổng thông tin học sinh của trung tâm — bài tập, điểm danh, điểm thưởng và tiến bộ, tất cả ở một nơi.</p>
-        
-        <p data-i18n="about.p4">Học phí minh bạch, tính theo buổi: <strong>210.000₫</strong> cho buổi học 90 phút, <strong>260.000₫</strong> cho buổi IELTS 120 phút. Phụ huynh chỉ đóng phí cho các buổi thực học, được giảm 5% cho anh/chị em ruột và không có phí ẩn.</p>
-        
-        <p class="text-center mt-4 p-3 rounded-3 shadow-sm" style="background: white; border: 1px solid #e5e7eb;">
-          <i class="bi bi-geo-alt-fill text-primary"></i> <span data-i18n="about.visit">Địa chỉ: Số 25, ngõ 242 Láng, Đống Đa, Hà Nội</span><br class="d-md-none">
-          <span class="d-none d-md-inline"> &middot; </span>
-          <i class="bi bi-telephone-fill text-primary ms-md-2 mt-2 mt-md-0"></i> <span data-i18n="about.call">Gọi hoặc nhắn Zalo: 0975 679 889</span>
-        </p>
+<main id="main">
+<section class="hero" id="home" aria-labelledby="hero-t">
+  <img src="assets/pictures/home/hero.webp" alt="Three HEC students presenting in English in front of the class whiteboard" width="1280" height="720" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-t" data-i18n="h.hero.title"><span class="eyebrow">Trung tâm tiếng Anh ELA cho trẻ em tại Đống Đa, Hà Nội</span>Tiếng Anh theo cách trường Mỹ dạy.</h1>
+      <p class="sub" data-i18n="h.hero.sub">Con đọc sách thật, viết có lập luận và mạnh dạn phát biểu, nhờ đó tiếng Anh ở trường cũng nhẹ nhàng hơn. Giáo viên có chứng chỉ giảng dạy của Mỹ, tối đa 12 bạn một lớp, báo cáo tiến bộ hằng tháng.</p>
+      <div class="ctas">
+        <a class="btn sun" href="#contact" data-i18n="h.cta.trial">Đăng ký học thử miễn phí</a>
+        <a class="btn ghost" href="https://zalo.me/0975679889" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.1A8.5 8.5 0 1121 12z"/></svg><span data-i18n="h.cta.zalo">Hỏi qua Zalo</span></a>
       </div>
+      <div class="assure"><span data-i18n="h.hero.a1">Học thử miễn phí</span><span data-i18n="h.hero.a2">Kiểm tra xếp lớp miễn phí</span><span data-i18n="h.hero.a3">Trả lời Zalo trong 2 giờ</span></div>
+    </div>
+    <div class="bubbles" aria-label="Key facts">
+      <div class="bub"><b>12</b><span data-i18n="h.bub1">học sinh tối đa mỗi lớp</span></div>
+      <a class="bub" href="#testimonials"><b>★ 5.0</b><span data-i18n="h.bub2">47 đánh giá của phụ huynh trên KiddiHub</span></a>
+      <div class="bub"><b>210,000₫</b><span data-i18n="h.bub3">một buổi 90 phút, tính theo buổi đã học</span></div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     ELA vs ESL — what makes HEC different (links to the ELA guide)
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="ela" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="ela-kicker" data-i18n="ela.kicker">Ngữ văn tiếng Anh</span>
-      <h2 class="section-title" data-i18n="ela.title">ELA và ESL: vì sao HEC dạy tiếng Anh khác biệt</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="ela.subtitle">Phần lớn lớp tiếng Anh dạy một danh sách từ và quy tắc (ESL). HEC dạy Ngữ văn tiếng Anh (ELA): tiếng Anh là ngôn ngữ để đọc, tư duy và trình bày, bám chuẩn Common Core của Mỹ.</p>
-    </div>
-    <div class="row g-4 reveal">
-      <div class="col-md-6">
-        <div class="ela-compare">
-          <h3 class="h5" data-i18n="ela.eslHead">Một lớp ESL điển hình</h3>
-          <ul class="check-list is-no mb-0">
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl1">Học thuộc danh sách từ theo chủ đề</span></li>
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl2">Học quy tắc ngữ pháp, làm bài tập điền</span></li>
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl3">Lặp lại hội thoại mẫu</span></li>
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl4">Kiểm tra từ vựng và ngữ pháp</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="ela-compare is-ela">
-          <h3 class="h5" data-i18n="ela.elaHead">Một lớp ELA tại HEC</h3>
-          <ul class="check-list mb-0">
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela1">Đọc truyện và văn bản khoa học thật</span></li>
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela2">Viết đoạn văn, bài văn theo nhiều thể loại</span></li>
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela3">Thảo luận, tranh biện, thuyết trình có dẫn chứng</span></li>
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela4">Chấm theo tiêu chí, mục tiêu đo được</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="row g-3 text-center mt-4 reveal">
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">5–7</div><div class="stat-label" data-i18n="ela.s1Label">năm để đạt tiếng Anh học thuật, so với 1–2 năm cho giao tiếp hằng ngày (Cummins)</div></div></div>
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">×2</div><div class="stat-label" data-i18n="ela.s2Label">tốc độ tiến bộ đọc hiểu khi trẻ được đọc thật nhiều truyện (Elley &amp; Mangubhai)</div></div></div>
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">38</div><div class="stat-label" data-i18n="ela.s3Label">nghiên cứu, 7.434 học sinh: học tiếng Anh qua nội dung vượt trội lớp thông thường (Lee và cộng sự, 2023)</div></div></div>
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">+6</div><div class="stat-label" data-i18n="ela.s4Label">tháng tiến bộ thêm nhờ hoạt động ngôn ngữ nói; trợ giảng được đào tạo hiệu quả như giáo viên (EEF)</div></div></div>
-    </div>
-    <p class="text-center mt-4 mb-0"><a class="btn btn-outline-primary" href="blog/ela-la-gi.html"><span data-i18n="ela.cta">Đọc cẩm nang: ELA là gì, vì sao hiệu quả?</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
+<section class="trust" id="authority" aria-label="Why parents trust HEC">
+  <div class="wrap">
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><strong data-i18n="h.trust1">Giáo viên có chứng chỉ Mỹ</strong><span data-i18n="h.trust1d">Do bang New Jersey cấp</span></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7a2 2 0 012 2v12a2 2 0 00-2-2H4zM20 5h-7a2 2 0 00-2 2v12a2 2 0 012-2h7z"/></svg><div><strong data-i18n="h.trust2">ELA theo Common Core Mỹ</strong><span data-i18n="h.trust2d">Cấp độ Cambridge, tương ứng CEFR</span></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c.6-3.4 3-5.4 6-5.4s5.4 2 6 5.4M15 14.6c2.8-.3 5 1.4 5.6 4.4"/></svg><div><strong data-i18n="h.trust3">Trợ giảng nước ngoài và Việt Nam</strong><span data-i18n="h.trust3d">Nhóm nhỏ nào cũng có người hỗ trợ</span></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><div><strong data-i18n="h.trust4">Được Sở GD&amp;ĐT Hà Nội cấp phép</strong><span data-i18n="h.trust4d">Trung tâm ngoại ngữ chính thức</span></div></div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     AUTHORITY — "Why Parents Trust HEC"
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="authority" class="authority-section">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="auth.title">Vì sao phụ huynh Hà Nội tin tưởng HEC</h2>
-      <div class="section-divider mx-auto"></div>
+<section class="band" id="about" aria-labelledby="path-t">
+  <span id="ela"></span>
+  <div class="wrap">
+    <div class="head">
+      <h2 id="path-t" class="rv" data-i18n="h.path.title">Lộ trình ELA của HEC, từ 4 tuổi đến lớp 12.</h2>
+      <p class="lead rv d1" data-i18n="h.path.lead">Con đã học từ vựng và ngữ pháp nhiều năm mà vẫn ngại nói, chưa viết được một đoạn văn? Ở HEC, con dùng tiếng Anh để đọc, viết và tranh luận, nhờ đó tiếng Anh ở trường nhẹ nhàng hơn và cánh cửa trường quốc tế hay du học vẫn rộng mở.</p>
     </div>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
-        <div class="authority-card">
-          <div class="authority-icon blue"><i class="bi bi-award"></i></div>
-          <h4 data-i18n="auth.badge1">Giáo viên được cấp phép Hoa Kỳ</h4>
-          <p data-i18n="auth.badge1Desc">Được chứng nhận bởi Bang New Jersey, Hoa Kỳ — mang phương pháp giảng dạy chuẩn quốc tế vào từng bài học.</p>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
-        <div class="authority-card">
-          <div class="authority-icon gold"><i class="bi bi-journal-check"></i></div>
-          <h4 data-i18n="auth.badge2">Chuẩn ELA Common Core (Mỹ)</h4>
-          <p data-i18n="auth.badge2Desc">Chương trình Ngữ văn tiếng Anh (ELA) bám chuẩn Common Core của Mỹ, theo các cấp độ Cambridge English (tương ứng khung CEFR), với giáo trình Oxford và National Geographic.</p>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
-        <div class="authority-card">
-          <div class="authority-icon green"><i class="bi bi-people"></i></div>
-          <h4 data-i18n="auth.badge3">Trợ giảng nước ngoài &amp; Việt Nam</h4>
-          <p data-i18n="auth.badge3Desc">Trợ giảng người nước ngoài và người Việt, tốt nghiệp chuyên ngành tiếng Anh hoặc sư phạm, hỗ trợ từng nhóm nhỏ để con nào cũng được nói, viết và được sửa.</p>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-4">
-        <div class="authority-card">
-          <div class="authority-icon rose"><i class="bi bi-bank"></i></div>
-          <h4 data-i18n="auth.badge4">Được Sở GD&amp;ĐT Hà Nội cấp phép</h4>
-          <p data-i18n="auth.badge4Desc">Trung tâm ngoại ngữ được Sở Giáo dục và Đào tạo Hà Nội cấp phép hoạt động, học phí minh bạch theo buổi.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     PROGRAMS
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="programs" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="prog.title">Chương trình học</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="prog.subtitle">Mọi cấp độ đều theo cách tiếp cận ELA — đọc, viết, nói và tư duy bằng tiếng Anh — với giáo trình quốc tế và mục tiêu đo được.</p>
-    </div>
-
-    <div class="grid-cards" id="programGrid">
-      <!-- Mars -->
-      <div class="program-card reveal reveal-delay-1">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Mars</h3>
-          <span class="badge-status badge-hot" data-i18n="prog.fillingFast">Sắp đầy</span>
-        </div>
-        <div class="curriculum mb-2">Nat Geo Look Starter</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.wed">Thứ Tư</span> &amp; <span data-i18n="day.fri">Thứ Sáu</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>19:30–21:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill hot" data-fill="92" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>11</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-danger fw-semibold">1 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/mars-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- Venus -->
-      <div class="program-card reveal reveal-delay-2">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Venus</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Mở đăng ký</span>
-        </div>
-        <div class="curriculum mb-2">Nat Geo Look 1</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.mon">Thứ Hai</span> &amp; <span data-i18n="day.thu">Thứ Năm</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>17:30–19:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="42" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>5</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-success fw-semibold">7 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/venus-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- Neptune -->
-      <div class="program-card reveal reveal-delay-3">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Neptune</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Mở đăng ký</span>
-        </div>
-        <div class="curriculum mb-2">Nat Geo Look 2</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.wed">Thứ Tư</span> &amp; <span data-i18n="day.fri">Thứ Sáu</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>17:30–19:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="42" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>5</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-success fw-semibold">7 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/neptune-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- Jupiter -->
-      <div class="program-card reveal reveal-delay-4">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Jupiter</h3>
-          <span class="badge-status badge-limited" data-i18n="prog.limited">Có hạn</span>
-        </div>
-        <div class="curriculum mb-2">Reach Higher · ELA</div>
-        <div class="meta mb-1"><i class="bi bi-mortarboard me-1"></i><span data-i18n="prog.jupiterLevel">Lớp 3–4 · nâng cao</span></div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.tue">Thứ Ba</span> &amp; <span data-i18n="day.thu">Thứ Năm</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>19:30–21:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill limited" data-fill="58" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>7</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-warning fw-semibold">5 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/jupiter-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- SKY 1 -->
-      <div class="program-card reveal reveal-delay-1">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>SKY 1</h3>
-          <span class="badge-status badge-hot" data-i18n="prog.fillingFast">Sắp đầy</span>
-        </div>
-        <div class="curriculum mb-2">Oxford Discover · ELA</div>
-        <div class="meta mb-1"><i class="bi bi-mortarboard me-1"></i><span data-i18n="prog.sky1Level">Lớp 5–6 · nâng cao</span></div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.tue">Thứ Ba</span> • <span data-i18n="day.sat">Thứ Bảy</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i><span data-i18n="day.tue">Thứ Ba</span> 17:30–19:00 • <span data-i18n="day.sat">Thứ Bảy</span> 16:15–17:45</div>
-        <div class="seat-bar"><div class="seat-bar-fill hot" data-fill="83" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>10</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-danger fw-semibold">2 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/sky1-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- Sanrio Grade 6 -->
-      <div class="program-card reveal reveal-delay-2">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Sanrio G6</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Mở đăng ký</span>
-        </div>
-        <div class="curriculum mb-2">Grammar &amp; Writing G6</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.mon">Thứ Hai</span> • <span data-i18n="day.thu">Thứ Năm</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i><span data-i18n="day.mon">Thứ Hai</span> 19:00–21:00 • <span data-i18n="day.thu">Thứ Năm</span> 19:30–21:00</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="50" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>6</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-success fw-semibold">6 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/sanrio-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- Mercury (Math) -->
-      <div class="program-card reveal reveal-delay-3">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Mercury</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Mở đăng ký</span>
-        </div>
-        <div class="curriculum mb-2">Cambridge Math</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.sunday">Chủ nhật</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>16:30–18:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="42" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>5</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-success fw-semibold">7 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/mercury-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-
-      <!-- Sun (IELTS) -->
-      <div class="program-card reveal reveal-delay-4">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Sun <span class="small text-muted">(IELTS)</span></h3>
-          <span class="badge-status badge-limited" data-i18n="prog.limited">Có hạn</span>
-        </div>
-        <div class="curriculum mb-2">Cambridge + British Council blend</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.sunday">Chủ nhật</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>19:15–21:15 • 120′</div>
-        <div class="seat-bar"><div class="seat-bar-fill limited" data-fill="67" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>8</strong>/12 <span data-i18n="prog.enrolled">đã đăng ký</span></span>
-          <span class="text-warning fw-semibold">4 <span data-i18n="prog.seatsLeft">chỗ còn</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.priceIelts">260.000₫</span><span class="small text-muted" data-i18n="prog.perSession">/buổi</span></div>
-          <a href="courses/sun-vn.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">Xem chi tiết</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     READING CLUB
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="reading-club" class="reading-club-section">
-  <div class="container">
-    <div class="row g-4 g-lg-5 align-items-center">
-      <div class="col-lg-7 reveal">
-        <div class="tag-row">
-          <span class="badge-status badge-free" data-i18n="rc.free">Miễn phí</span>
-          <span class="badge-status badge-open" data-i18n="rc.badge2">Phù hợp gia đình</span>
-          <span class="badge-status" style="background:var(--hec-blue-soft);color:var(--hec-blue);border:1px solid rgba(37,99,235,0.2)" data-i18n="rc.badge3">Tự do tham gia</span>
-        </div>
-        <h2 class="section-title mt-2" data-i18n="rc.title">CLB đọc sách Thứ Bảy</h2>
-        <div class="section-divider"></div>
-        <p class="section-subtitle mb-4" data-i18n="rc.subtitle">Thứ Bảy hằng tuần, 14:00–16:00 • Hoàn toàn miễn phí • Mọi lứa tuổi</p>
-
-        <div class="mb-2">
-          <div class="contact-info-item">
-            <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
-            <span data-i18n="rc.location">Số 25, ngõ 242 Láng, Đống Đa, Hà Nội</span>
-          </div>
-        </div>
-
-        <div class="rc-feature">
-          <div class="rc-feature-icon"><i class="bi bi-book-half"></i></div>
-          <div>
-            <h5 data-i18n="rc.point1Title">Hình thành thói quen đọc</h5>
-            <p data-i18n="rc.point1Desc">Tự chọn sách hoặc mang theo. Không khí nhẹ nhàng, khích lệ tích cực.</p>
-          </div>
-        </div>
-        <div class="rc-feature">
-          <div class="rc-feature-icon" style="background:var(--hec-gold-soft);color:var(--hec-gold)"><i class="bi bi-chat-square-text"></i></div>
-          <div>
-            <h5 data-i18n="rc.point2Title">Phát triển ngôn ngữ</h5>
-            <p data-i18n="rc.point2Desc">Trò chơi từ vựng, thảo luận nhóm và thuyết trình ngắn mỗi tuần.</p>
-          </div>
-        </div>
-        <div class="rc-feature">
-          <div class="rc-feature-icon" style="background:var(--hec-emerald-soft);color:var(--hec-emerald)"><i class="bi bi-people"></i></div>
-          <div>
-            <h5 data-i18n="rc.point3Title">Tự tin &amp; cộng đồng</h5>
-            <p data-i18n="rc.point3Desc">Chia sẻ thoải mái cùng bạn bè và giáo viên trong môi trường hỗ trợ.</p>
-          </div>
-        </div>
-
-        <div class="d-flex flex-wrap gap-2 mt-3">
-          <a class="btn btn-gold btn-lg" href="#contact" data-i18n="rc.cta">Giữ chỗ miễn phí</a>
-        </div>
-        <div class="small-muted mt-2" data-i18n="rc.note">Số chỗ có hạn — RSVP giúp chúng tôi chuẩn bị sách và nhóm phù hợp.</div>
-      </div>
-      <div class="col-lg-5 reveal reveal-delay-2">
-        <img class="img-fluid rounded-4 shadow" alt="Students reading together at HEC Reading Club"
-             src="assets/pictures/ok/book-club.webp" width="900" height="1125" loading="lazy" decoding="async">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     TESTIMONIALS
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="testimonials" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="test.title">Phụ huynh nói gì?</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="test.videoIntro">Và tuyệt hơn nữa — hãy nghe chính các con kể. Không kịch bản, bằng chính tiếng Anh của các con.</p>
-    </div>
-
-    <!-- Real student voices: strongest social proof we have -->
-    <div class="row g-4 mb-5">
-      <div class="col-md-4 reveal reveal-delay-1">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="WIzYsa_DkNk" aria-label="Play video: Jessica — HEC student reflection"><img src="https://i.ytimg.com/vi/WIzYsa_DkNk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="test.v1">Jessica — về niềm yêu thích thử thách</div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-2">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="XLKBOWDRHLA" aria-label="Play video: William — HEC student reflection"><img src="https://i.ytimg.com/vi/XLKBOWDRHLA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="test.v2">William — về việc học cách dừng lại để suy nghĩ</div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-3">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="HvydZGzI32k" aria-label="Play video: Pizza — HEC student reflection"><img src="https://i.ytimg.com/vi/HvydZGzI32k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="test.v3">Pizza — nhà kiến tạo dám thử điều không thể</div>
-      </div>
-    </div>
-
-    <!-- Real parent reviews, excerpted from HEC's KiddiHub listing (5.0, 47 verified reviews) -->
-    <div class="row g-4">
-      <div class="col-md-4 reveal reveal-delay-1">
-        <div class="testimonial-card">
-          <div class="stars" aria-label="5/5">
-            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-          </div>
-          <blockquote data-i18n="test.t1Quote">"Sau 2 tháng … học lớp thầy Victor con đã tiến bộ rất rõ rệt 1 cách bất ngờ. Chương trình trên lớp lại thành dễ dàng với con, bố mẹ về không phải kèm học."</blockquote>
-          <div class="author">
-            <span class="author-avatar author-initials" aria-hidden="true">T</span>
-            <div>
-              <div class="author-name" data-i18n="test.t1Name">Thai Td</div>
-              <div class="author-grade" data-i18n="test.t1Grade">Phụ huynh · đánh giá trên KiddiHub</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-2">
-        <div class="testimonial-card">
-          <div class="stars" aria-label="5/5">
-            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-          </div>
-          <blockquote data-i18n="test.t2Quote">"Con mình rất quý thầy cô ở đây, mỗi lần đi qua ngõ là lại gọi to ‘Teacher’"</blockquote>
-          <div class="author">
-            <span class="author-avatar author-initials" style="background:var(--hec-gold-soft);color:var(--hec-gold)" aria-hidden="true">N</span>
-            <div>
-              <div class="author-name" data-i18n="test.t2Name">Thu Nguyệt</div>
-              <div class="author-grade" data-i18n="test.t2Grade">Phụ huynh · đánh giá trên KiddiHub</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-3">
-        <div class="testimonial-card">
-          <div class="stars" aria-label="5/5">
-            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-          </div>
-          <blockquote data-i18n="test.t3Quote">"Rất hài lòng với đội ngũ Giáo viên và phương pháp giảng dạy, tuy Trung tâm bé nhưng chất lượng rất tốt"</blockquote>
-          <div class="author">
-            <span class="author-avatar author-initials" style="background:var(--hec-emerald-soft);color:var(--hec-emerald)" aria-hidden="true">U</span>
-            <div>
-              <div class="author-name" data-i18n="test.t3Name">Uyên</div>
-              <div class="author-grade" data-i18n="test.t3Grade">Phụ huynh · đánh giá trên KiddiHub</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <p class="text-center mt-4 mb-0">
-      <a href="https://kiddihub.com/hanoihappyenglish" target="_blank" rel="noopener" class="fw-semibold" data-i18n="test.kiddihub">★ 5.0 từ 47 đánh giá xác thực trên KiddiHub — xem tất cả</a>
-    </p>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     GALLERY — Life at HEC
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="gallery" class="py-5" style="background:#f8fafc;">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="gal.title">Khoảnh khắc tại HEC</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="gal.subtitle">Những khoảnh khắc thật từ lớp học — dự án, thuyết trình và thật nhiều nụ cười.</p>
-    </div>
-    <div class="gallery-grid reveal">
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-01.webp">
-        <img src="assets/pictures/gallery/gallery-01.webp" alt="Student proudly showing his finished artwork" width="675" height="900" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-02.webp">
-        <img src="assets/pictures/gallery/gallery-02.webp" alt="Student presenting her volcano art project" width="675" height="900" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-03.webp">
-        <img src="assets/pictures/gallery/gallery-03.webp" alt="Student presenting her craft stall to a teacher at the HEC English fair" width="675" height="900" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item gallery-item-wide" data-full="assets/pictures/gallery/gallery-04.webp">
-        <img src="assets/pictures/gallery/gallery-04.webp" alt="Teachers and students together at an HEC community event" width="900" height="352" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-05.webp">
-        <img src="assets/pictures/gallery/gallery-05.webp" alt="Students building a STEM project outdoors" width="900" height="675" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-06.webp">
-        <img src="assets/pictures/gallery/gallery-06.webp" alt="Model city built by students during STEM class" width="900" height="675" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-07.webp">
-        <img src="assets/pictures/gallery/gallery-07.webp" alt="Students celebrating together in the HEC classroom" width="900" height="674" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-08.webp">
-        <img src="assets/pictures/gallery/gallery-08.webp" alt="Happy student with balloons at a class celebration" width="900" height="675" loading="lazy" decoding="async">
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Gallery lightbox modal -->
-<div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content bg-transparent border-0 shadow-none">
-      <img id="galleryModalImg" src="" alt="Gallery photo enlarged" class="img-fluid rounded-4 shadow-lg" loading="lazy" decoding="async">
-    </div>
-  </div>
-</div>
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var modalEl = document.getElementById('galleryModal');
-    var modalImg = document.getElementById('galleryModalImg');
-    document.querySelectorAll('.gallery-item').forEach(function (item) {
-      item.addEventListener('click', function (e) {
-        e.preventDefault();
-        modalImg.src = item.getAttribute('data-full');
-        bootstrap.Modal.getOrCreateInstance(modalEl).show();
-      });
-    });
-  });
-</script>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     METHODOLOGY — "How We Teach"
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="methodology" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="method.title">Phương pháp giảng dạy</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="method.subtitle">ELA trong thực tế: con đọc, viết, thảo luận và thuyết trình — dùng ngôn ngữ, không học thuộc danh sách.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
-        <div class="method-card">
-          <div class="method-icon"><i class="bi bi-bullseye"></i></div>
-          <h4 data-i18n="method.m1Title">Mục tiêu rõ ràng</h4>
-          <p data-i18n="method.m1Desc">Mục tiêu hằng tuần với các mốc tiến bộ rõ ràng cho phụ huynh và học sinh.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
-        <div class="method-card">
-          <div class="method-icon" style="background:var(--hec-gold-soft);color:var(--hec-gold)"><i class="bi bi-megaphone"></i></div>
-          <h4 data-i18n="method.m2Title">Học chủ động</h4>
-          <p data-i18n="method.m2Desc">Thảo luận, tranh biện, thuyết trình và dự án — học sinh nói nhiều hơn giáo viên, có trợ giảng hỗ trợ từng nhóm.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
-        <div class="method-card">
-          <div class="method-icon" style="background:var(--hec-emerald-soft);color:var(--hec-emerald)"><i class="bi bi-clipboard-data"></i></div>
-          <h4 data-i18n="method.m3Title">Đánh giá quá trình</h4>
-          <p data-i18n="method.m3Desc">Phản hồi liên tục, không chỉ kiểm tra cuối kỳ. Chúng tôi phát hiện lỗ hổng sớm.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-4">
-        <div class="method-card">
-          <div class="method-icon" style="background:var(--hec-rose-soft);color:var(--hec-rose)"><i class="bi bi-person-hearts"></i></div>
-          <h4 data-i18n="method.m4Title">Đồng hành phụ huynh</h4>
-          <p data-i18n="method.m4Desc">Báo cáo tiến bộ hằng tháng, cập nhật qua Zalo và mời phụ huynh dự giờ.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Proof for the "Active Learning" claim above: a real, unscripted lesson -->
-    <div class="row g-4 align-items-center mt-4 pt-4 border-top">
-      <div class="col-lg-6 reveal reveal-delay-1">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="m5CjfPfaZRQ" aria-label="Play video: Grade 4 students debate — HEC classroom"><img src="https://i.ytimg.com/vi/m5CjfPfaZRQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="method.proofCap">Học sinh lớp 4 tranh biện — quay tại lớp, không kịch bản</div>
-      </div>
-      <div class="col-lg-6 reveal reveal-delay-2">
-        <h3 class="h4 fw-bold" style="color:var(--hec-navy)" data-i18n="method.proofTitle">Xem tận mắt: một buổi tranh biện lớp 4</h3>
-        <div class="section-divider"></div>
-        <p class="mb-0" data-i18n="method.proofDesc">Không phải màn trình diễn tập trước — chỉ là một buổi học bình thường. Học sinh lớp 4 tranh biện bằng tiếng Anh: nêu quan điểm, lắng nghe phía bên kia và phản biện lại. Đây chính là hình hài thật của việc "học sinh nói nhiều hơn giáo viên".</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     ADMISSIONS & FEES
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="admissions" class="py-5">
-  <div class="container">
-    <div class="text-center mb-4 reveal">
-      <h2 class="section-title" data-i18n="adm.title">Quy trình đăng ký đơn giản</h2>
-      <div class="section-divider mx-auto"></div>
-    </div>
-
-    <!-- Timeline -->
-    <div class="admission-timeline reveal">
-      <div class="timeline-step">
-        <div class="step-number">1</div>
-        <h5 data-i18n="adm.step1">Gửi đăng ký</h5>
-        <p data-i18n="adm.step1Desc">Điền thông tin cơ bản dưới đây — chỉ mất 30 giây.</p>
-      </div>
-      <div class="timeline-step">
-        <div class="step-number">2</div>
-        <h5 data-i18n="adm.step2">Xếp lớp miễn phí</h5>
-        <p data-i18n="adm.step2Desc">Bài kiểm tra ngắn để tìm lớp phù hợp nhất.</p>
-      </div>
-      <div class="timeline-step">
-        <div class="step-number">3</div>
-        <h5 data-i18n="adm.step3">Bắt đầu học</h5>
-        <p data-i18n="adm.step3Desc">Vào lớp với buổi kiểm tra tuần đầu từ giáo viên.</p>
-      </div>
-    </div>
-
-    <!-- Pricing -->
-    <div class="row g-4 reveal">
-      <div class="col-lg-6">
-        <div class="pricing-card">
-          <h5><i class="bi bi-tag me-2" style="color:var(--hec-blue)"></i> <span data-i18n="adm.pricingTitle">Học phí minh bạch</span></h5>
-          <div class="pricing-item">
-            <span class="label" data-i18n="adm.price1">Lớp tiêu chuẩn</span>
-            <span class="amount" data-i18n="adm.price1Detail">210.000₫ / buổi (90 phút)</span>
-          </div>
-          <div class="pricing-item">
-            <span class="label" data-i18n="adm.price2">Lớp IELTS Sun</span>
-            <span class="amount" data-i18n="adm.price2Detail">260.000₫ / buổi (120 phút)</span>
-          </div>
-          <div class="mt-3 small-muted">
-            <i class="bi bi-check-circle me-1 text-success"></i> <span data-i18n="adm.price3">Thu phí theo số buổi thực tế. Không phí ẩn.</span><br>
-            <i class="bi bi-check-circle me-1 text-success"></i> <span data-i18n="adm.noBookFee">Hiện không thu phí giáo trình.</span>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-6">
-        <div class="pricing-card">
-          <h5><i class="bi bi-gift me-2" style="color:var(--hec-gold)"></i> <span data-i18n="adm.discountTitle">Ưu đãi</span></h5>
-          <div class="d-flex align-items-start gap-2 mb-3">
-            <i class="bi bi-people-fill text-primary mt-1"></i>
-            <span data-i18n="adm.discount1">Giảm 5% cho anh/chị em ruột.</span>
-          </div>
-          <div class="d-flex align-items-start gap-2">
-            <i class="bi bi-megaphone-fill text-primary mt-1"></i>
-            <span data-i18n="adm.discount2">Thưởng giới thiệu: Tích lũy đến 95% khi gia đình được giới thiệu đăng ký.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     SUMMER CAMP — 2026 PROOF + 2027 PRE-REGISTRATION
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="summer-camp-spotlight" class="py-5" style="background: linear-gradient(to bottom, #ffffff, #f8fafc);">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="badge-status badge-free mb-3"><i class="bi bi-patch-check-fill"></i> <span data-i18n="proof.badge">Trại hè 2026 — được ghi lại, không chỉ hứa hẹn</span></span>
-      <h2 class="section-title" data-i18n="proof.title">Kết quả nằm ở chính các con</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="proof.subtitle">Chúng tôi ghi lại từng ngày của Trại hè 2026. Dự án thật, phỏng vấn thật, và một cuốn nhật ký số riêng cho mỗi con — hãy tự mình xem 40 ngày tại HEC làm được điều gì.</p>
-    </div>
-
-    <div class="row g-3 text-center mb-5 reveal">
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">21</div><div class="stat-label" data-i18n="proof.stat1">trại sinh 2026</div></div></div>
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">360+</div><div class="stat-label" data-i18n="proof.stat2">giờ hòa mình mỗi con</div></div></div>
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">1,400+</div><div class="stat-label" data-i18n="proof.stat3">khoảnh khắc ghi lại</div></div></div>
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">9</div><div class="stat-label" data-i18n="proof.stat4">video các con tự kể</div></div></div>
-    </div>
-
-    <div class="row align-items-center g-5">
-      <div class="col-lg-6 reveal">
-        <div class="yt-lite rounded-4 overflow-hidden shadow-lg" style="border:4px solid #fff;"><button type="button" data-yt="G3ZjYQe7gEw" aria-label="Play video: HEC camper reflection"><img src="https://i.ytimg.com/vi/G3ZjYQe7gEw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <p class="small text-muted mt-2 mb-0" data-i18n="proof.videoCaption">Ronaldo — trại sinh tiến bộ nhất — tự kể câu chuyện của mình. Không kịch bản.</p>
-      </div>
-      <div class="col-lg-6 reveal reveal-delay-2">
-        <span class="badge-status badge-hot mb-3"><i class="bi bi-fire"></i> <span data-i18n="camp27.badge">Trại hè 2027 · khai mạc 7/6</span></span>
-        <h3 class="fw-bold mb-3" style="color:var(--hec-dark);font-size:1.9rem;" data-i18n="camp27.title">Mùa hè tới, trại sinh ấy có thể là con của bạn.</h3>
-        <p class="mb-4" style="color:var(--hec-text)" data-i18n="camp27.sub">Hòa mình toàn tiếng Anh, 08:00–17:00 · Tiếng Anh dự án, kỹ thuật & robot, nghệ thuật sáng tạo, chánh niệm — và một cuốn nhật ký số riêng cho mỗi gia đình khi kết thúc.</p>
-        <ul class="list-unstyled mb-4">
-          <li class="mb-2"><i class="bi bi-people-fill text-primary me-2"></i> <strong data-i18n="camp27.point1">15 chỗ mỗi lớp — hết là hết</strong></li>
-          <li class="mb-2"><i class="bi bi-journal-richtext text-success me-2"></i> <strong data-i18n="camp27.point2">Mỗi con tốt nghiệp với một nhật ký số song ngữ</strong></li>
-          <li class="mb-2"><i class="bi bi-cash-coin text-warning me-2"></i> <strong data-i18n="camp27.point3">Học phí minh bạch — biết trước từng đồng</strong></li>
+    <article class="path rv">
+      <img src="assets/pictures/home/team.webp" alt="A model city built by HEC students on project day" width="900" height="675" loading="lazy" decoding="async">
+      <div class="bd">
+        <ul class="ticks">
+          <li data-i18n="h.path.l1">ELA theo Common Core Mỹ, cấp độ Cambridge tương ứng CEFR</li>
+          <li data-i18n="h.path.l2">Đoạn văn và bài luận đủ mọi thể loại, chấm theo tiêu chí rõ ràng</li>
+          <li data-i18n="h.path.l3">Sách National Geographic, Oxford Discover và Cambridge</li>
+          <li data-i18n="h.path.l4">Lộ trình IELTS cho học sinh lớn</li>
+          <li data-i18n="h.path.l5">Báo cáo tiến bộ hằng tháng và cập nhật qua Zalo</li>
+          <li data-i18n="h.path.l6">Cổng phụ huynh: bài tập, điểm danh, điểm thưởng, tiến bộ</li>
         </ul>
-        <div class="d-flex gap-3 flex-wrap">
-          <a href="summer-camp.html" class="btn btn-gold" data-i18n="camp27.ctaPrimary">Giữ chỗ trại hè 2027</a>
-          <a href="camp/" target="_blank" rel="noopener" class="btn btn-outline-primary" data-i18n="camp27.ctaSecondary">Xem thành quả 2026</a>
-        </div>
+        <blockquote class="quote"><p data-i18n="h.path.q">“Sau 2 tháng học lớp thầy Victor, con tiến bộ rõ rệt. Bài vở ở trường trở nên dễ dàng, bố mẹ không còn phải kèm con ở nhà nữa.”</p><cite data-i18n="h.path.qc">Thai Td, phụ huynh · đánh giá trên KiddiHub</cite></blockquote>
+        <a class="tlink" href="blog/ela-la-gi.html" data-i18n="h.path.more">ELA là gì, khác gì với lớp tiếng Anh thông thường?</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="methodology" aria-labelledby="how-t">
+  <div class="wrap story">
+    <div class="pin" id="pin" aria-hidden="true">
+      <img src="assets/pictures/home/write.webp" alt="" class="on" width="1400" height="788" decoding="async"><img src="assets/pictures/home/reading.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><img src="assets/pictures/home/write.webp" alt="" width="1400" height="788" loading="lazy" decoding="async"><img src="assets/pictures/home/debate.webp" alt="" width="1400" height="933" loading="lazy" decoding="async"><img src="assets/pictures/home/teen.webp" alt="" width="1280" height="853" loading="lazy" decoding="async">
+      <span class="lab" id="lab" data-i18n="h.nav.how">Cách dạy</span>
+    </div>
+    <div>
+      <div class="st" data-i="0"><span class="kicker" data-i18n="h.nav.how">Cách dạy</span><h2 id="how-t" data-i18n="h.how.title">Ngữ văn Anh (ELA): con dùng tiếng Anh để học.</h2><p data-i18n="h.how.lead">Phần lớn lớp tiếng Anh dạy con về tiếng Anh: danh sách từ, quy tắc ngữ pháp, mẫu câu. HEC dạy như trường Mỹ, theo chuẩn Common Core.</p></div>
+      <div class="st" data-i="1"><img class="ph" src="assets/pictures/home/reading.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><h3 data-i18n="h.how.s1">Đọc</h3><p data-i18n="h.how.s1d">Truyện thật và văn bản khoa học, với sách National Geographic và Oxford, thay cho những đoạn hội thoại mẫu.</p></div>
+      <div class="st" data-i="2"><img class="ph" src="assets/pictures/home/write.webp" alt="" width="1400" height="788" loading="lazy" decoding="async"><h3 data-i18n="h.how.s2">Viết</h3><p data-i18n="h.how.s2d">Đoạn văn và bài luận đủ mọi thể loại, chấm theo tiêu chí rõ ràng.</p></div>
+      <div class="st" data-i="3"><img class="ph" src="assets/pictures/home/debate.webp" alt="" width="1400" height="933" loading="lazy" decoding="async"><h3 data-i18n="h.how.s3">Thảo luận, tranh biện, thuyết trình</h3><p data-i18n="h.how.s3d">Học sinh nói nhiều hơn giáo viên, biết đưa lý lẽ và dẫn chứng, có trợ giảng hỗ trợ từng nhóm.</p></div>
+      <div class="st" data-i="4"><img class="ph" src="assets/pictures/home/teen.webp" alt="" width="1280" height="853" loading="lazy" decoding="async"><h3 data-i18n="h.how.s4">Thấy rõ tiến bộ</h3><p data-i18n="h.how.s4d">Mục tiêu hằng tuần, báo cáo hằng tháng, cập nhật qua Zalo, cổng phụ huynh xem bài tập, điểm danh và điểm thưởng, và phụ huynh luôn được mời đến dự lớp.</p></div>
+    </div>
+  </div>
+  <div class="wrap stats4">
+    <div class="stat rv"><b data-n="5" data-suf="–7">5–7</b><span data-i18n="h.st1">năm để đạt tiếng Anh học thuật, so với 1–2 năm cho giao tiếp hằng ngày (Cummins)</span></div>
+    <div class="stat rv d1"><b data-n="2" data-pre="×">×2</b><span data-i18n="h.st2">tiến bộ đọc khi trẻ được đọc nhiều truyện (Elley và Mangubhai)</span></div>
+    <div class="stat rv d2"><b data-n="38">38</b><span data-i18n="h.st3">nghiên cứu, 7.434 học sinh: học tiếng Anh qua nội dung môn học hiệu quả hơn lớp thông thường (Lee và cộng sự, 2023)</span></div>
+    <div class="stat rv d3"><b data-n="6" data-pre="+">+6</b><span data-i18n="h.st4">tháng tiến bộ thêm nhờ luyện nói, trợ giảng được đào tạo hiệu quả như giáo viên (EEF)</span></div>
+  </div>
+</section>
+
+<section class="band tint" id="testimonials" aria-labelledby="proof-t">
+  <span id="gallery"></span>
+  <div class="wrap">
+    <div class="head">
+      <h2 id="proof-t" class="rv" data-i18n="h.proof.title">Đừng chỉ nghe chúng tôi nói. Hãy xem các con.</h2>
+      <p class="lead rv d1" data-i18n="h.proof.lead">Quay trong giờ học bình thường, không có kịch bản.</p>
+    </div>
+    <div class="vids">
+      <figure class="v rv">
+        <div class="yt-lite"><button type="button" data-yt="m5CjfPfaZRQ" aria-label="Play video: Grade 4 students debate"><img src="https://i.ytimg.com/vi/m5CjfPfaZRQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
+        <figcaption><span data-i18n="h.v0">Học sinh lớp 4 tranh biện</span><small data-i18n="h.v0d">Nêu quan điểm, lắng nghe, phản biện</small></figcaption>
+      </figure>
+      <div class="side">
+        <figure class="v rv d1"><div class="yt-lite"><button type="button" data-yt="WIzYsa_DkNk" aria-label="Play video: Jessica"><img src="https://i.ytimg.com/vi/WIzYsa_DkNk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>Jessica<small data-i18n="h.v1">Thích được thử thách</small></figcaption></figure>
+        <figure class="v rv d2"><div class="yt-lite"><button type="button" data-yt="XLKBOWDRHLA" aria-label="Play video: William"><img src="https://i.ytimg.com/vi/XLKBOWDRHLA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>William<small data-i18n="h.v2">Học cách dừng lại suy nghĩ</small></figcaption></figure>
+        <figure class="v rv d1"><div class="yt-lite"><button type="button" data-yt="HvydZGzI32k" aria-label="Play video: Pizza"><img src="https://i.ytimg.com/vi/HvydZGzI32k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>Pizza<small data-i18n="h.v3">Cậu bé muốn xây điều không thể</small></figcaption></figure>
+        <figure class="v rv d2"><div class="yt-lite"><button type="button" data-yt="G3ZjYQe7gEw" aria-label="Play video: Ronaldo"><img src="https://i.ytimg.com/vi/G3ZjYQe7gEw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>Ronaldo<small data-i18n="h.v4">Trại sinh tiến bộ nhất tự kể</small></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="reelhead"><h3 data-i18n="h.reel.title">Khoảnh khắc trại hè 2026</h3><p data-i18n="h.reel.lead">Mỗi đoạn phim mở nhật ký trại hè của chính bạn đó.</p></div>
+    <div class="reel" tabindex="0" aria-label="Camp highlight clips">
+      <a class="hl" href="camp/student.html?s=bon"><video style="object-position:22% 50%" src="assets/highlights/bon.mp4" poster="assets/highlights/bon.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Bon<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=rainbow"><video src="assets/highlights/rainbow.mp4" poster="assets/highlights/rainbow.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Rainbow<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=felix"><video src="assets/highlights/felix.mp4" poster="assets/highlights/felix.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Felix<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=moon"><video style="object-position:80% 50%" src="assets/highlights/moon.mp4" poster="assets/highlights/moon.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Moon<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=sam"><video src="assets/highlights/sam.mp4" poster="assets/highlights/sam.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Sam<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=kuromi"><video src="assets/highlights/kuromi.mp4" poster="assets/highlights/kuromi.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Kuromi<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=emma"><video src="assets/highlights/emma.mp4" poster="assets/highlights/emma.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Emma<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+      <a class="hl" href="camp/student.html?s=gia-minh"><video src="assets/highlights/gia-minh.mp4" poster="assets/highlights/gia-minh.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Gia Minh<small data-i18n="h.reel.j">Nhật ký trại hè</small></span></a>
+    </div>
+
+    <div class="head" style="margin-top:clamp(56px,7vw,96px)">
+      <h2 class="rv" data-i18n="h.rev.title">Phụ huynh nói gì.</h2>
+      <div class="score rv d1"><b>★ 5.0</b><span data-i18n="h.rev.score">từ 47 đánh giá của phụ huynh trên KiddiHub</span></div>
+    </div>
+    <div class="revs">
+      <figure class="rev rv"><div class="stars" aria-label="5 stars">★★★★★</div><p data-i18n="h.rev1">“Con rất quý các thầy cô ở đây. Lần nào đi qua ngõ, con cũng gọi ‘Teacher!’”</p><figcaption><b>Thu Nguyệt</b><span data-i18n="h.rev.src">Phụ huynh · đánh giá trên KiddiHub</span></figcaption></figure>
+      <figure class="rev rv d1"><div class="stars" aria-label="5 stars">★★★★★</div><p data-i18n="h.rev2">“Rất hài lòng với thầy cô và phương pháp dạy. Trung tâm nhỏ nhưng chất lượng rất tốt.”</p><figcaption><b>Uyên</b><span data-i18n="h.rev.src">Phụ huynh · đánh giá trên KiddiHub</span></figcaption></figure>
+      <figure class="rev rv d2"><div class="stars" aria-label="5 stars">★★★★★</div><p data-i18n="h.rev3">“Sau 2 tháng học lớp thầy Victor, con tiến bộ rõ rệt. Cả nhà đều bất ngờ.”</p><figcaption><b>Thai Td</b><span data-i18n="h.rev.src">Phụ huynh · đánh giá trên KiddiHub</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="programs" aria-labelledby="prog-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="prog-t" class="rv" data-i18n="h.prog.title">Các lớp và chỗ còn trống.</h2>
+      <p class="lead rv d1" data-i18n="h.prog.lead">Mỗi chấm là một chỗ ngồi. Lớp được giữ ở quy mô nhỏ, lớp đủ thì bạn tiếp theo phải chờ chỗ. Kiểm tra xếp lớp miễn phí, và chúng tôi sẽ gợi ý lớp phù hợp.</p>
+    </div>
+    <div class="ctable" id="ctable" aria-live="polite"></div>
+    <noscript><p class="note">See each class: <a href="courses/mars-vn.html">Mars</a> · <a href="courses/venus-vn.html">Venus</a> · <a href="courses/jupiter-vn.html">Jupiter</a> · <a href="courses/sky1-vn.html">SKY 1</a> · <a href="courses/sanrio-vn.html">Sanrio Grade 6</a> · <a href="courses/sun-vn.html">Sun (IELTS)</a></p></noscript>
+    <p class="note" id="ctable-src" data-i18n="h.prog.src">Chỗ trống, giờ học và học phí lấy từ sổ lớp của HEC.</p>
+  </div>
+</section>
+
+<section class="band feeband" id="admissions" aria-labelledby="fees-t">
+  <div class="wrap est">
+    <div>
+      <h2 id="fees-t" class="rv" data-i18n="h.fee.title">Học phí tính theo buổi đã học.</h2>
+      <p class="lead rv" style="margin:16px 0 26px" data-i18n="h.fee.lead">210.000₫ một buổi 90 phút, 260.000₫ một buổi IELTS 120 phút. Không phí ẩn, hiện chưa thu phí sách.</p>
+      <label class="f" for="ecls"><span data-i18n="h.fee.class">Lớp</span><select id="ecls"></select></label>
+      <label class="tog"><input type="checkbox" id="esib"> <span data-i18n="h.fee.sib">Đây là con thứ hai (giảm 5%)</span></label>
+      <ul class="perks">
+        <li data-i18n="h.fee.p1">Hóa đơn hằng tháng = số buổi thực học</li>
+        <li data-i18n="h.fee.p2">Giảm 5% cho con thứ hai</li>
+        <li data-i18n="h.fee.p3">Tín dụng đến 95% khi gia đình bạn giới thiệu nhập học</li>
+      </ul>
+    </div>
+    <div class="eout rv d1" aria-live="polite">
+      <p id="eper">8 lessons in a 4-week month</p>
+      <div class="amt" id="eamt">1,680,000₫</div>
+      <p class="fine" data-i18n="h.fee.fine">Ước tính theo thời khóa biểu. Hóa đơn hằng tháng chỉ tính những buổi thực sự diễn ra.</p>
+      <a class="btn sun" style="margin-top:12px;justify-self:start" href="#contact" data-i18n="h.cta.trial">Đăng ký học thử miễn phí</a>
+    </div>
+  </div>
+</section>
+
+<section class="band club" id="reading-club" aria-labelledby="club-t">
+  <div class="wrap split">
+    <img class="rv" src="assets/pictures/home/reading.webp" alt="Two HEC students reading a book together" width="1200" height="900" loading="lazy" decoding="async">
+    <div class="txt">
+      <h2 id="club-t" class="rv" data-i18n="h.club.title">CLB đọc sách thứ Bảy. Miễn phí, mọi lứa tuổi.</h2>
+      <p class="lead rv d1" data-i18n="h.club.lead">Chọn sách trên kệ hoặc mang sách của con. Trò chơi từ vựng, vòng thảo luận và thuyết trình ngắn mỗi tuần. Đây là cách dễ nhất để gặp thầy cô của HEC.</p>
+      <div class="facts rv d2"><span data-i18n="h.club.f1">Thứ Bảy 14:00–16:00</span><span data-i18n="h.club.f2">Miễn phí</span><span data-i18n="h.club.f3">Đến lúc nào cũng được</span></div>
+      <a class="btn sun rv d3" href="#contact" data-program="Saturday Reading Club" data-i18n="h.club.cta">Giữ chỗ miễn phí</a>
+    </div>
+  </div>
+</section>
+
+<section class="band camp" id="summer-camp-spotlight" aria-labelledby="camp-t">
+  <div class="wrap split">
+    <div class="txt">
+      <span class="kicker" style="color:var(--lime)" data-i18n="h.camp.kicker">Trại hè 2027 · từ thứ Hai 7/6</span>
+      <h2 id="camp-t" class="rv" data-i18n="h.camp.title">Cả ngày học bằng tiếng Anh, suốt mùa hè.</h2>
+      <p class="lead rv d1" data-i18n="h.camp.lead">Thứ Hai đến thứ Sáu, 08:00–17:00, có bữa trưa: tiếng Anh qua dự án, kỹ thuật và robot, nghệ thuật, chánh niệm. Cuối trại, mỗi gia đình nhận nhật ký số của con.</p>
+      <div class="nums rv d2">
+        <div><b data-n="21">21</b><span data-i18n="h.camp.n1">trại sinh năm 2026</span></div>
+        <div><b data-n="360" data-suf="+">360+</b><span data-i18n="h.camp.n2">giờ tiếng Anh mỗi con</span></div>
+        <div><b data-n="1400" data-suf="+">1,400+</b><span data-i18n="h.camp.n3">khoảnh khắc được ghi lại</span></div>
+        <div><b data-n="9">9</b><span data-i18n="h.camp.n4">video phỏng vấn</span></div>
+      </div>
+      <div class="cd rv d2" id="countdown" aria-label="Time until camp starts">
+        <div><div class="number" id="cd-days">00</div><div class="label" data-i18n="h.cd.d">ngày</div></div>
+        <div><div class="number" id="cd-hours">00</div><div class="label" data-i18n="h.cd.h">giờ</div></div>
+        <div><div class="number" id="cd-minutes">00</div><div class="label" data-i18n="h.cd.m">phút</div></div>
+        <div><div class="number" id="cd-seconds">00</div><div class="label" data-i18n="h.cd.s">giây</div></div>
+      </div>
+      <p class="fine rv d3" data-i18n="h.camp.fine">Mỗi lớp trại hè 15 chỗ, gia đình năm 2026 được đăng ký trước. Đăng ký trước miễn phí và không ràng buộc.</p>
+      <div class="ctas rv d3"><a class="btn sun" href="summer-camp.html" data-i18n="h.camp.cta">Đăng ký trước 2027</a><a class="btn ghost" href="camp/" data-i18n="h.camp.cta2">Xem trại hè 2026</a></div>
+    </div>
+    <img class="rv d1" src="assets/pictures/home/fair.webp" alt="Children showing their projects at the 2026 summer camp" width="900" height="675" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="faq-t">
+  <div class="wrap faqs">
+    <div class="side">
+      <h2 id="faq-t" class="rv" data-i18n="h.faq.title">Phụ huynh thường hỏi.</h2>
+      <p class="lead rv d1" data-i18n="h.faq.lead">Còn băn khoăn điều gì? Nhắn Zalo, thầy cô sẽ trả lời trong 2 giờ.</p>
+      <a class="btn zalo rv d2" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="h.faq.zalo">Zalo 0975 679 889</a>
+    </div>
+    <div>
+      <details class="qa"><summary data-i18n="h.q1">Buổi học đầu có thật sự miễn phí?</summary><div class="a"><p data-i18n="h.a1">Có. Con được học thử một buổi thật, miễn phí, sau bài kiểm tra xếp lớp ngắn cũng miễn phí. Bố mẹ gặp giáo viên, xem lớp học rồi mới quyết định.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q2">Học phí bao nhiêu, đóng thế nào?</summary><div class="a"><p data-i18n="h.a2">210.000₫ một buổi 90 phút và 260.000₫ một buổi IELTS 120 phút. Hóa đơn hằng tháng chỉ tính những buổi đã học. Không phí ẩn, hiện chưa thu phí sách.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q3">Ai dạy con tôi?</summary><div class="a"><p data-i18n="h.a3">Giáo viên có chứng chỉ giảng dạy của bang New Jersey, Mỹ, cùng trợ giảng nước ngoài và Việt Nam có bằng tiếng Anh hoặc sư phạm. Nhóm nhỏ nào cũng có người hỗ trợ.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q4">ELA khác gì lớp tiếng Anh thông thường?</summary><div class="a"><p data-i18n="h.a4">Lớp thông thường dạy về tiếng Anh: từ vựng và ngữ pháp. Với ELA, con dùng tiếng Anh để đọc sách thật, viết bài luận và tranh biện, như học sinh ở trường Mỹ. Tiếng Anh ở trường trở nên dễ hơn vì con đã quen dùng tiếng Anh để suy nghĩ. <a href="blog/ela-la-gi.html">Đọc thêm về ELA</a>.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q5">Một lớp có bao nhiêu bạn?</summary><div class="a"><p data-i18n="h.a5">Tối đa 12 bạn. Số chỗ còn trống của từng lớp ở phía trên được lấy trực tiếp từ sổ lớp.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q6">Làm sao tôi biết con tiến bộ?</summary><div class="a"><p data-i18n="h.a6">Bố mẹ nhận báo cáo tiến bộ hằng tháng và cập nhật qua Zalo. Cổng phụ huynh hiển thị bài tập, điểm danh và điểm thưởng, và bố mẹ luôn được mời đến dự lớp.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q7">Có ưu đãi không?</summary><div class="a"><p data-i18n="h.a7">Con thứ hai được giảm 5%. Khi gia đình bạn giới thiệu nhập học, bạn nhận tín dụng đến 95%.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q8">Trung tâm ở đâu?</summary><div class="a"><p data-i18n="h.a8">Số 25, ngõ 242 Láng, Đống Đa, Hà Nội. <a href="https://maps.app.goo.gl/SWCepNXPpitaHGkh9" target="_blank" rel="noopener">Mở bản đồ</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="contact" aria-labelledby="start-t">
+  <div class="wrap start">
+    <div>
+      <h2 id="start-t" class="rv" data-i18n="h.start.title">Bắt đầu với một buổi học thử miễn phí.</h2>
+      <p class="lead rv d1" style="margin-top:14px" data-i18n="h.start.lead">Bố mẹ không phải trả gì cho đến khi quyết định cho con nhập học: kiểm tra xếp lớp và buổi học thử đều miễn phí.</p>
+      <ol class="steps">
+        <li class="rv"><div><b data-i18n="h.start.s1">Gửi thông tin</b><span data-i18n="h.start.s1d">Mất khoảng 30 giây. Chúng tôi trả lời qua Zalo hoặc điện thoại trong 2 giờ.</span></div></li>
+        <li class="rv d1"><div><b data-i18n="h.start.s2">Kiểm tra xếp lớp miễn phí</b><span data-i18n="h.start.s2d">Bài kiểm tra ngắn để chọn đúng lớp.</span></div></li>
+        <li class="rv d2"><div><b data-i18n="h.start.s3">Học thử miễn phí, rồi quyết định</b><span data-i18n="h.start.s3d">Con tham gia một buổi học thật. Nếu nhập học, giáo viên sẽ trao đổi với bố mẹ sau tuần đầu.</span></div></li>
+      </ol>
+      <div class="reach rv d3">
+        <a class="btn zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="h.start.zalo">Muốn nhắn tin? Zalo 0975 679 889</a>
+        <span><span data-i18n="h.start.call">Hoặc gọi</span> <a class="tlink" href="tel:+84975679889">0975 679 889</a></span>
+        <span data-i18n="h.start.addr">Số 25, ngõ 242 Láng, Đống Đa, Hà Nội</span>
+      </div>
+    </div>
+    <div class="card rv d1">
+      <form id="enrollment-form" novalidate>
+        <h3 data-i18n="h.form.title">Đăng ký học thử miễn phí</h3>
+        <p class="sub" data-i18n="h.form.sub">Chỉ cần số điện thoại. Thầy cô sẽ trả lời qua Zalo hoặc điện thoại trong 2 giờ.</p>
+        <label class="fld"><span data-i18n="h.form.child">Tên con</span><input id="f-student-name" autocomplete="off"></label>
+        <label class="fld"><span data-i18n="h.form.grade">Tuổi hoặc lớp</span><input id="f-grade" autocomplete="off"></label>
+        <label class="fld"><span data-i18n="h.form.parent">Tên bố mẹ</span><input id="f-parent-name" autocomplete="name"></label>
+        <label class="fld"><span data-i18n="h.form.phone">Số điện thoại hoặc Zalo *</span><input id="f-phone" type="tel" inputmode="tel" required aria-required="true" aria-describedby="f-phone-hint" autocomplete="tel"><span id="f-phone-hint" class="hint d-none" data-i18n="cont.phoneHint">Vui lòng nhập số điện thoại hợp lệ.</span></label>
+        <label class="fld full"><span data-i18n="h.form.program">Quan tâm đến</span>
+          <select id="f-program">
+            <option value="Not sure yet: help me choose" data-i18n="h.form.opt0">Chưa chắc: nhờ tư vấn</option>
+            <optgroup id="f-classes" label="Classes"></optgroup>
+            <option value="Saturday Reading Club" data-i18n="h.form.opt1">CLB đọc sách thứ Bảy</option>
+            <option value="Summer Camp 2027" data-i18n="h.form.opt2">Trại hè 2027</option>
+            <option value="STEAM & Robotics" data-i18n="h.form.opt3">STEAM &amp; Robot</option>
+          </select></label>
+        <label class="fld full"><span data-i18n="h.form.msg">Điều gì chúng tôi nên biết? (không bắt buộc)</span><textarea id="f-message" rows="3"></textarea></label>
+        <div id="form-error-banner" class="full" style="display:none;"><div class="alert" role="alert" data-i18n="h.form.err">Vui lòng kiểm tra lại số điện thoại.</div></div>
+        <button class="btn sun full" type="submit" id="f-submit" data-i18n="h.form.send">Đăng ký học thử</button>
+        <p class="privacy"><span data-i18n="h.form.privacy">Thông tin chỉ dùng để sắp xếp buổi học thử.</span><br><span class="stars">★★★★★</span> <span data-i18n="h.form.proof">5.0 từ 47 đánh giá của phụ huynh trên KiddiHub</span></p>
+      </form>
+      <div id="form-success" style="display:none;" role="status">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 data-i18n="h.form.okT">Cảm ơn bố mẹ. Chúng tôi đã nhận được đăng ký.</h3>
+        <p data-i18n="h.form.ok">Thầy cô sẽ nhắn Zalo hoặc gọi trong vòng 2 giờ, trong giờ làm việc.</p>
+        <a class="btn zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="h.form.okZalo">Nhắn Zalo ngay</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     SCARCITY CTA — Urgency Driver
-     ═══════════════════════════════════════════════════════════════ -->
-<section class="scarcity-section" aria-label="Enrollment urgency">
-  <div class="container position-relative">
-    <h2 class="mb-3 reveal" data-i18n="scar.headline">Trại hè 2027 khai mạc ngày 7/6</h2>
-    <p class="reveal" data-i18n="scar.subline">Mỗi lớp chỉ 15 chỗ, và gia đình 2026 được giữ chỗ trước. Đăng ký giữ chỗ ngay — hoặc tham gia lớp học trong năm ngay hôm nay, không cần đợi đến hè.</p>
-
-    <div class="countdown reveal" id="countdown">
-      <div class="countdown-unit">
-        <div class="number" id="cd-days">00</div>
-        <div class="label" data-i18n="scar.days">Ngày</div>
-      </div>
-      <div class="countdown-unit">
-        <div class="number" id="cd-hours">00</div>
-        <div class="label" data-i18n="scar.hours">Giờ</div>
-      </div>
-      <div class="countdown-unit">
-        <div class="number" id="cd-minutes">00</div>
-        <div class="label" data-i18n="scar.minutes">Phút</div>
-      </div>
-      <div class="countdown-unit">
-        <div class="number" id="cd-seconds">00</div>
-        <div class="label" data-i18n="scar.seconds">Giây</div>
-      </div>
-    </div>
-
-    <a href="#contact" class="btn btn-gold btn-lg reveal" data-i18n="scar.cta">Giữ chỗ ngay</a>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     CONTACT
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="contact" class="contact-section">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="cont.title">Liên hệ với chúng tôi</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="cont.subtitle">Có câu hỏi? Gửi tin nhắn hoặc liên hệ qua Zalo — chúng tôi phản hồi trong 2 giờ.</p>
-    </div>
-
-    <div class="row g-4">
-      <div class="col-lg-6 reveal">
-        <div class="contact-card">
-          <!-- Contact info -->
-          <div class="contact-info-item">
-            <div class="contact-info-icon"><i class="bi bi-telephone"></i></div>
-            <span>0975 679 889</span>
-          </div>
-          <div class="contact-info-item">
-            <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
-            <span data-i18n="cont.address">Số 25, ngõ 242 Láng, quận Đống Đa, Hà Nội</span>
-          </div>
-          <div class="d-flex gap-2 mb-4">
-            <a class="social-link facebook" href="https://www.facebook.com/happyenglishclubhanoi" target="_blank" rel="noopener" aria-label="HEC on Facebook"><i class="bi bi-facebook"></i> Facebook</a>
-            <a class="social-link zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener" aria-label="Chat on Zalo"><i class="bi bi-chat-dots-fill"></i> Zalo</a>
-          </div>
-
-          <!-- Enrollment Form -->
-          <form id="enrollment-form" novalidate>
-            <div class="row g-3">
-              <div class="col-md-6">
-                <label for="f-student-name" class="visually-hidden" data-i18n="cont.studentName">Tên học sinh</label>
-                <input class="form-control" data-i18n-placeholder="cont.studentName" placeholder="Tên học sinh" id="f-student-name" autocomplete="off">
-              </div>
-              <div class="col-md-6">
-                <label for="f-grade" class="visually-hidden" data-i18n="cont.grade">Khối lớp</label>
-                <input class="form-control" data-i18n-placeholder="cont.grade" placeholder="Khối lớp" id="f-grade" autocomplete="off">
-              </div>
-              <div class="col-md-6">
-                <label for="f-parent-name" class="visually-hidden" data-i18n="cont.parentName">Tên phụ huynh</label>
-                <input class="form-control" data-i18n-placeholder="cont.parentName" placeholder="Tên phụ huynh" id="f-parent-name" autocomplete="name">
-              </div>
-              <div class="col-md-6">
-                <label for="f-phone" class="visually-hidden" data-i18n="cont.phonePlc">Số điện thoại *</label>
-                <input class="form-control" type="tel" data-i18n-placeholder="cont.phonePlc" placeholder="Số điện thoại *" required aria-required="true" aria-describedby="f-phone-hint" id="f-phone" autocomplete="tel">
-                <div id="f-phone-hint" class="form-text text-danger d-none" data-i18n="cont.phoneHint">Vui lòng nhập số điện thoại hợp lệ.</div>
-              </div>
-              <div class="col-md-6">
-                <label for="f-zalo" class="visually-hidden" data-i18n="cont.zaloPlc">Zalo (tuỳ chọn)</label>
-                <input class="form-control" data-i18n-placeholder="cont.zaloPlc" placeholder="Zalo (tuỳ chọn)" id="f-zalo" autocomplete="off">
-              </div>
-              <div class="col-md-6">
-                <label for="f-program" class="visually-hidden" data-i18n="cont.program">Chọn chương trình</label>
-                <select class="form-select" id="f-program">
-                  <option value="" selected data-i18n="cont.program">Chọn chương trình</option>
-                  <option>Look Starter – Mars</option>
-                  <option>Look 1 – Venus</option>
-                  <option>Look 2 – Neptune</option>
-                  <option>Reach Higher – Jupiter (ELA, Grades 3–4)</option>
-                  <option>Oxford Discover – SKY 1 (ELA, Grades 5–6)</option>
-                  <option>Grammar & Writing – Sanrio G6</option>
-                  <option>Cambridge Math – Mercury</option>
-                  <option>IELTS – Sun Class</option>
-                  <option data-i18n="cont.optReadingClub">CLB đọc sách (Thứ Bảy 14:00–16:00)</option>
-                  <option data-i18n="cont.optSummerCamp">Trại hè 2026</option>
-                </select>
-              </div>
-              <div class="col-12">
-                <label for="f-message" class="visually-hidden" data-i18n="cont.message">Lời nhắn (tuỳ chọn)</label>
-                <textarea class="form-control" rows="3" data-i18n-placeholder="cont.message" placeholder="Lời nhắn (tuỳ chọn)" id="f-message"></textarea>
-              </div>
-              <div class="col-12" id="form-error-banner" style="display:none;">
-                <div class="alert alert-danger py-2 mb-0" role="alert" data-i18n="cont.formError">Vui lòng điền đầy đủ thông tin bắt buộc trước khi gửi.</div>
-              </div>
-              <div class="col-12">
-                <button type="submit" class="btn btn-gold btn-lg w-100" id="f-submit" data-i18n="cont.submit">Gửi đăng ký</button>
-              </div>
-            </div>
-          </form>
-          <!-- Success state (hidden until form submitted) -->
-          <div id="form-success" class="text-center py-4" style="display:none;">
-            <div class="mb-3" style="font-size:3rem;">&#10003;</div>
-            <h4 class="fw-bold text-success mb-2" data-i18n="cont.successTitle">Chúng tôi đã nhận được yêu cầu của bạn!</h4>
-            <p class="text-muted" data-i18n="cont.successMsg">Chúng tôi sẽ liên hệ trong vòng 24 giờ. Kiểm tra Zalo hoặc điện thoại nhé.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-6 reveal reveal-delay-2">
-        <iframe class="rounded-4 border w-100 shadow-sm" height="480" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=21.0216,105.8000&hl=en&z=15&output=embed"
-                title="HEC location map"></iframe>
-      </div>
+<section class="band" id="explore" aria-labelledby="explore-t" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="explore-t" class="rv" style="font-size:clamp(26px,3vw,36px);margin-bottom:22px" data-i18n="h.ex.title">Tìm hiểu thêm về HEC.</h2>
+    <div class="explore">
+      <a href="courses/mars-vn.html"><b>Mars</b><span data-i18n="h.ex.mars">Trẻ nhỏ, bộ sách Look</span></a>
+      <a href="courses/venus-vn.html"><b>Venus</b><span data-i18n="h.ex.venus">ELA tiểu học, Oxford Discover</span></a>
+      <a href="courses/neptune-vn.html"><b>Neptune</b><span data-i18n="h.ex.neptune">Tiểu học, Look 2</span></a>
+      <a href="courses/jupiter-vn.html"><b>Jupiter</b><span data-i18n="h.ex.jupiter">ELA nâng cao, lớp 3–4</span></a>
+      <a href="courses/sky1-vn.html"><b>SKY 1</b><span data-i18n="h.ex.sky1">ELA, lớp 5–6</span></a>
+      <a href="courses/sanrio-vn.html"><b>Sanrio Grade 6</b><span data-i18n="h.ex.sanrio">Viết và Oxford Discover</span></a>
+      <a href="courses/mercury-vn.html"><b>Mercury</b><span data-i18n="h.ex.mercury">Toán Cambridge bằng tiếng Anh</span></a>
+      <a href="courses/sun-vn.html"><b>Sun</b><span data-i18n="h.ex.sun">IELTS Nói và Nghe</span></a>
+      <a href="robotics.html"><b data-i18n="h.nav.robotics">Robot</b><span data-i18n="h.ex.robotics">Dự án STEAM bằng tiếng Anh</span></a>
+      <a href="summer-camp.html"><b data-i18n="h.nav.camp">Trại hè</b><span data-i18n="h.ex.camp">Đăng ký trước 2027</span></a>
+      <a href="blog/trung-tam-tieng-anh-cho-tre-em-dong-da.html"><b data-i18n="h.ex.b1">Chọn lớp cho con</b><span data-i18n="h.ex.b1d">Tiếng Anh cho trẻ ở Đống Đa</span></a>
+      <a href="blog/"><b data-i18n="h.nav.blog">Blog</b><span data-i18n="h.ex.blog">Bài viết cho phụ huynh</span></a>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     EXPLORE — plain links to every page, so crawlers reach them
-     without running the JavaScript that builds the navbar
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="explore" class="py-5" style="background:#f8fafc;" aria-labelledby="explore-title">
-  <div class="container">
-    <h2 id="explore-title" class="section-title text-center mb-4" data-i18n="explore.title">Khám phá HEC</h2>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-4">
-        <h3 class="explore-h" data-i18n="explore.classes">Các lớp ELA theo cấp độ</h3>
-        <ul class="explore-list">
-          <li><a href="courses/mars-vn.html">Mars</a> <span>· Look Starter</span></li>
-          <li><a href="courses/venus-vn.html">Venus</a> <span>· Look 1</span></li>
-          <li><a href="courses/neptune-vn.html">Neptune</a> <span>· Look 2</span></li>
-          <li><a href="courses/jupiter-vn.html" data-i18n="nav.jupiter">Jupiter — ELA lớp 3–4</a></li>
-          <li><a href="courses/sky1-vn.html" data-i18n="nav.sky1">SKY 1 — ELA lớp 5–6</a></li>
-          <li><a href="courses/sanrio-vn.html">Sanrio Grade 6</a> <span>· Writing</span></li>
-          <li><a href="courses/mercury-vn.html">Mercury</a> <span>· Cambridge Math</span></li>
-          <li><a href="courses/sun-vn.html">Sun</a> <span>· IELTS</span></li>
-        </ul>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <h3 class="explore-h" data-i18n="explore.guides">Cẩm nang cho phụ huynh</h3>
-        <ul class="explore-list">
-          <li><a href="blog/ela-la-gi.html" data-i18n="explore.guideEla">ELA là gì? ELA khác ESL thế nào</a></li>
-          <li><a href="blog/trung-tam-tieng-anh-cho-tre-em-dong-da.html" data-i18n="explore.guideKids">Trung tâm tiếng Anh cho trẻ em ở Đống Đa</a></li>
-          <li><a href="blog/hoc-ielts-o-dong-da-ha-noi.html" data-i18n="explore.guideIelts">Học IELTS ở Đống Đa</a></li>
-          <li><a href="blog/" data-i18n="explore.blogAll">Tất cả bài viết</a></li>
-        </ul>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <h3 class="explore-h" data-i18n="explore.more">Thêm tại HEC</h3>
-        <ul class="explore-list">
-          <li><a href="summer-camp.html" data-i18n="nav.summerCamp27">Trại hè 2027</a></li>
-          <li><a href="robotics.html" data-i18n="nav.robotics">STEAM &amp; Robot</a></li>
-          <li><a href="#reading-club" data-i18n="nav.readingClub">CLB đọc sách</a></li>
-          <li><a href="camp/" data-i18n="camp27.ctaSecondary">Xem thành quả 2026</a></li>
-        </ul>
-      </div>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index-vn.html#home"><img src="assets/img/logo.png" alt="" width="42" height="37"><span>Happy English Club</span></a>
+      <p data-i18n="h.foot.about">Trung tâm Ngữ văn Anh (ELA) tại Đống Đa, Hà Nội, được Sở Giáo dục và Đào tạo Hà Nội cấp phép.</p>
     </div>
+    <div><h4 data-i18n="h.foot.classes">Lớp học</h4><a href="#programs" data-i18n="h.foot.all">Tất cả các lớp</a><a href="#reading-club" data-i18n="h.nav.club">CLB đọc sách</a><a href="summer-camp.html" data-i18n="h.nav.camp">Trại hè</a><a href="#admissions" data-i18n="h.nav.fees">Học phí</a></div>
+    <div><h4 data-i18n="h.foot.contact">Liên hệ</h4><a href="https://zalo.me/0975679889" target="_blank" rel="noopener">Zalo 0975 679 889</a><a href="tel:+84975679889" data-i18n="h.foot.call">Gọi 0975 679 889</a><a href="https://maps.app.goo.gl/SWCepNXPpitaHGkh9" target="_blank" rel="noopener" data-i18n="h.foot.addr">Số 25, ngõ 242 Láng, Đống Đa</a></div>
+    <div><h4 data-i18n="h.foot.follow">Theo dõi</h4><a href="https://www.facebook.com/happyenglishclubhanoi" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">YouTube</a><a href="https://user.hanoienglish.com/" data-i18n="nav.login">Đăng nhập</a><a href="sitemap.xml" data-i18n="foot.sitemap">Sơ đồ trang web</a></div>
   </div>
-</section>
+  <div class="wrap base">© <span id="year">2026</span> HEC, Happy English Club Hanoi. <span data-i18n="foot.rights">Bảo lưu mọi quyền.</span></div>
+</footer>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     FOOTER
-     ═══════════════════════════════════════════════════════════════ -->
-<div id="footer-placeholder"></div>
+<div class="dock" id="dock"><a class="btn zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener">Zalo</a><a class="btn sun" href="#contact" data-i18n="h.dock.trial">Học thử miễn phí</a></div>
 
-<!-- ── Floating Zalo CTA ────────────────────────────────────────── -->
-<div class="float-zalo" id="float-zalo" aria-label="Contact via Zalo or phone">
-  <a href="https://zalo.me/0975679889" class="float-zalo__btn" target="_blank" rel="noopener" aria-label="Chat on Zalo">
-    <span class="float-zalo__pulse" aria-hidden="true"></span>
-    <i class="bi bi-chat-dots-fill" aria-hidden="true"></i>
-    <span data-i18n="float.zaloCall">Zalo / Gọi</span>
-  </a>
-  <a href="tel:0975679889" class="float-zalo__btn" style="background:var(--hec-navy);box-shadow:0 4px 14px rgba(10,22,40,0.3);" aria-label="Call 0975 679 889">
-    <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-    <span>0975 679 889</span>
-  </a>
-</div>
-
-<!-- ── Back to top ──────────────────────────────────────────────── -->
-<button id="back-to-top" aria-label="Back to top" title="Back to top">
-  <i class="bi bi-arrow-up" aria-hidden="true"></i>
-</button>
-
-<!-- ── Scripts ──────────────────────────────────────────────────── -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assets/translations.js"></script>
 <script src="assets/language.js"></script>
 <script src="assets/signups.js"></script>
 <script src="assets/includes.js"></script>
+<script src="assets/home.js"></script>
 <script src="assets/yt-lite.js" defer></script>
-
 </body>
 </html>

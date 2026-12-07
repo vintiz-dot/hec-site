@@ -1,0 +1,107 @@
+/* ================================================================
+   theme.css: the 2026-12 look (board green, HEC sun, Fraunces + Be Vietnam Pro)
+   for the pages that still use Bootstrap + styles.css: courses, blog, robotics,
+   holiday, 404. Load it LAST, after styles.css and blog.css.
+   The homepage has its own sheet (home.css). summer-camp.html and camp/ are
+   left as they are.
+   ================================================================ */
+:root{
+  --hec-navy:#10231b; --hec-navy-90:rgba(16,35,27,.9);
+  --hec-blue:#0f3b2c; --hec-blue-soft:rgba(166,210,58,.2); --hec-blue-glow:rgba(15,59,44,.25);
+  --hec-gold:#ffc62b; --hec-gold-soft:rgba(255,198,43,.2);
+  --hec-slate:#4b5d55; --hec-bg:#ffffff;
+  --font-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-display:Fraunces,Georgia,"Times New Roman",serif;
+  --blog-display:Fraunces,Georgia,serif; --blog-ink:#10231b; --blog-muted:#4b5d55; --blog-line:#dfe7e1;
+  --t-green:#0f3b2c; --t-green2:#eef5e8; --t-lime:#a6d23a; --t-sun:#ffc62b;
+  --t-spring:linear(0.000, 0.057, 0.179, 0.319, 0.453, 0.571, 0.669, 0.748, 0.811, 0.859, 0.895, 0.923, 0.944, 0.959, 0.970, 0.979, 0.985, 0.989, 0.992, 0.994, 0.996, 0.997, 0.998, 0.999, 1.000);
+  --bs-link-color:#0f3b2c; --bs-link-color-rgb:15,59,44; --bs-link-hover-color:#0a2a1f; --bs-primary:#0f3b2c; --bs-primary-rgb:15,59,44;
+  --bs-body-font-family:var(--font-body);
+}
+:root:lang(vi){--font-display:Fraunces,Georgia,serif}
+body{font-family:var(--font-body);color:var(--hec-navy);background:#fff}
+h1,h2,h3,.display-4,.section-title,.blog-article h1,.blog-article h2,.blog-hub h1,.blog-hub h2,.post-card h2{font-family:var(--font-display);font-weight:600!important;letter-spacing:-.02em;font-optical-sizing:auto;text-wrap:balance}
+h4,h5,h6{font-family:var(--font-body)}
+a{color:var(--t-green)}
+:focus-visible{outline:3px solid var(--t-sun);outline-offset:3px}
+
+/* navbar: translucent layer over the page */
+.navbar,.blog-nav{background:rgba(255,255,255,.8)!important;backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border-bottom:1px solid rgba(16,35,27,.08)!important;box-shadow:none}
+.navbar-brand span,.navbar-brand{font-family:var(--font-body)!important;font-weight:800;color:var(--hec-navy)!important}
+.nav-link{font-weight:600;color:var(--hec-navy)!important;border-radius:999px}
+.nav-link::after{display:none}
+.nav-link:hover{background:rgba(15,59,44,.07);color:var(--hec-navy)!important}
+.dropdown-menu{border:0;border-radius:18px;padding:8px;box-shadow:0 24px 60px -18px rgba(0,0,0,.35)}
+.dropdown-item{border-radius:12px;padding:10px 12px;font-weight:500}
+.dropdown-item:hover,.dropdown-item:focus{background:var(--t-green2);color:var(--hec-navy)}
+.brand-badge{background:var(--t-green);box-shadow:none;border-radius:10px}
+.lang-toggle,.blog-lang{border:0!important;background:var(--t-green2)!important;color:var(--hec-navy)!important;border-radius:999px!important;font-weight:700}
+.lang-toggle:hover,.blog-lang:hover{transform:none;box-shadow:none;background:#e1edd6!important}
+.btn.login-btn{border:0;border-radius:999px;color:var(--hec-navy);font-weight:600}
+.btn.login-btn:hover{background:rgba(15,59,44,.07);color:var(--hec-navy)}
+
+/* buttons: pills, instant press feedback, quiet hover */
+.btn{border-radius:999px!important;font-weight:700;transition:transform .12s ease-out,background .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)!important}
+.btn-primary,.btn-gold{background:var(--t-sun)!important;color:#1c1a10!important;border:0!important;box-shadow:0 8px 24px -10px rgba(255,180,0,.7)!important}
+.btn-primary:hover,.btn-gold:hover{background:#ffd457!important;transform:none;color:#1c1a10!important}
+.btn-primary::before{display:none}
+.btn-outline-primary{color:var(--t-green);border:1.5px solid rgba(15,59,44,.25);background:transparent}
+.btn-outline-primary:hover{background:var(--t-green2);color:var(--t-green);border-color:var(--t-green);transform:none;box-shadow:none}
+.btn-success{background:#0068ff;border-color:#0068ff}
+
+/* hero and sections */
+.hero::before,.hero::after{opacity:.0}
+.hero{background:linear-gradient(180deg,var(--t-green2),#fff)!important}
+.section-divider{background:var(--t-lime)!important}
+.badge.bg-primary,.bg-primary{background-color:var(--t-green)!important}
+.text-primary{color:var(--t-green)!important}
+.callout,.course-cta,.cta-box,.pricing-card,.strand-card,.post-card,.faq,.glass,.glass-strong{border-radius:24px!important}
+.course-cta,.cta-box{background:var(--t-green)!important;color:#eef4ef!important;border:0!important}
+.course-cta h2,.course-cta h3,.cta-box h2,.cta-box h3,.course-cta strong,.cta-box strong{color:#fff!important}
+.course-cta p,.cta-box p{color:#c7d8ce!important}
+.course-cta a:not(.btn),.cta-box a:not(.btn){color:var(--t-sun)!important}
+.faq{border-color:var(--blog-line)}
+.faq summary{font-family:var(--font-display);font-weight:600;font-size:1.12rem}
+.faq summary::after{color:var(--t-green)}
+.blog-kicker{background:var(--t-green2);color:var(--t-green)}
+.blog-article a{color:var(--t-green);text-decoration-thickness:1.5px}
+.post-card{transition:transform .45s var(--t-spring),box-shadow .2s}
+.post-card:active{transform:scale(.98)}
+.yt-lite{border-radius:22px}
+.yt-lite .yt-play{background:rgba(255,255,255,.9)}
+.yt-lite .yt-play::before{border-color:transparent transparent transparent #10231b}
+
+/* footer */
+.footer,.blog-footer{background:#08150f!important;color:#b9c9bf}
+.footer::before{display:none}
+.footer h6{color:#fff;font-family:var(--font-body)}
+.footer a,.blog-footer a{color:#dfe9e3}
+.footer-bottom{border-color:#1d3127}
+
+/* floating Zalo + back to top */
+.float-zalo a,.float-zalo .btn{border-radius:999px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .btn:active{transform:none!important}
+}
+@media (prefers-reduced-transparency:reduce){.navbar,.blog-nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff!important}}
+
+/* Be Vietnam Pro is wider than the old Inter: keep the menu on one line */
+.navbar .nav-link,.navbar .btn,.navbar .lang-toggle{white-space:nowrap}
+@media (min-width:992px){
+  .navbar .nav-link{font-size:15px;padding:.45rem .6rem!important}
+  .navbar .btn{font-size:15px;padding:.5rem 1rem}
+}
+@media (min-width:992px) and (max-width:1399.98px){
+  .navbar-brand span{display:none!important}
+  .navbar .nav-link{font-size:14px;padding:.4rem .42rem!important}
+  .navbar .btn{font-size:14px;padding:.45rem .8rem}
+  .navbar .login-btn{display:none}
+}
+@media (min-width:992px) and (max-width:1199.98px){
+  .navbar .navbar-nav>.nav-item:first-child{display:none}
+  .navbar .nav-link{font-size:13.5px;padding:.4rem .32rem!important}
+  .navbar-brand img{height:40px!important}
+}

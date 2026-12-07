@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <title data-i18n="meta.title">ELA English Center in Đống Đa, Hanoi | HEC – Happy English Club</title>
   <meta name="description" data-i18n-content="meta.description" content="English the way US schools teach it: ELA aligned to the Common Core, age 4 to Grade 12 and IELTS, in Đống Đa, Hanoi. US-certified teacher, max 12 per class.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f3b2c">
   <meta property="og:title" data-i18n-content="meta.ogTitle" content="HEC – ELA English Center | Đống Đa, Hanoi">
   <meta property="og:description" data-i18n-content="meta.ogDescription" content="Children who use English, not just memorize it. US Common Core ELA, US-certified teacher, max 12 per class, transparent fees.">
   <meta property="og:type" content="website">
@@ -19,16 +20,13 @@
   <link rel="alternate" hreflang="vi" href="https://hanoienglish.com/index-vn.html">
   <link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/">
 
-  <!-- Performance: connect early to CDN, preload the hero image -->
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preload" as="image" href="assets/pictures/ok/hero-1.webp" fetchpriority="high">
-
-  <!-- Bootstrap 5 CSS & Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-
-  <!-- Custom Design System -->
-  <link href="assets/styles.css" rel="stylesheet">
+  <!-- Performance: the hero photo is the largest paint; fonts swap in -->
+  <link rel="preload" as="image" href="assets/pictures/home/hero.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://aswgmbefikhsnhogtryv.supabase.co" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/home.css" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <script type="application/ld+json">
 {
@@ -42,7 +40,8 @@
   "alternateName": [
     "HEC",
     "Hanoi Happy English",
-    "Trung tâm Ngoại ngữ Hanoi Happy English"
+    "Trung tâm Ngoại ngữ Hanoi Happy English",
+    "Hanoi Happy English Center"
   ],
   "url": "https://hanoienglish.com/",
   "logo": "https://hanoienglish.com/assets/img/logo.png",
@@ -67,1021 +66,360 @@
     "Cambridge English Qualifications",
     "IELTS"
   ],
+  "hasMap": "https://maps.app.goo.gl/SWCepNXPpitaHGkh9",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "17:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "13:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "17:00", "closes": "22:00" }
+  ],
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Đống Đa, Hà Nội" },
+    { "@type": "City", "name": "Hà Nội" }
+  ],
   "sameAs": [
     "https://www.facebook.com/happyenglishclubhanoi",
-    "https://www.youtube.com/@victormoronu"
+    "https://www.youtube.com/@victormoronu",
+    "https://kiddihub.com/hanoihappyenglish"
   ]
 }
   </script>
 </head>
 <body data-page="home">
 
-<a href="#home" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
+<a href="#main" class="skip" data-i18n="a11y.skip">Skip to main content</a>
+<div class="draft" role="note" data-i18n="h.draft">English page.</div>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     NAVBAR
-     ═══════════════════════════════════════════════════════════════ -->
-<div id="nav-placeholder"></div>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     HOLIDAY NOTICE BANNER (auto-expires after May 3, 2026)
-     ═══════════════════════════════════════════════════════════════ -->
-<div id="holiday-banner" style="display:none;">
-  <div style="background:linear-gradient(135deg, rgba(244,63,94,0.06), rgba(245,158,11,0.10)); border-bottom:1px solid rgba(245,158,11,0.18); padding:0.75rem 0;">
-    <div class="container d-flex align-items-center justify-content-center flex-wrap gap-2 text-center" style="font-size:0.92rem;">
-      <span style="font-size:1.1rem;">🏮</span>
-      <span class="fw-bold" style="color:var(--hec-navy);" data-i18n="holiday.bannerText">
-        Holiday Notice: HEC classes paused Apr 25 – May 3 for national holidays.
-      </span>
-      <a href="holiday.html" class="fw-bold text-decoration-none" style="color:var(--hec-blue);white-space:nowrap;" data-i18n="holiday.bannerLink">
-        View Schedule →
-      </a>
-      <button onclick="document.getElementById('holiday-banner').style.display='none'" style="background:none;border:none;cursor:pointer;padding:0.25rem;color:var(--hec-slate);font-size:1.1rem;line-height:1;" aria-label="Dismiss holiday notice">&times;</button>
-    </div>
-  </div>
-</div>
-<script>
-  // Show the holiday banner only until end of May 3, 2026 (Vietnam time)
-  (function() {
-    var expiry = new Date("2026-05-03T23:59:59+07:00");
-    if (new Date() <= expiry) {
-      var banner = document.getElementById("holiday-banner");
-      if (banner) banner.style.display = "";
-    }
-  })();
-</script>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     HERO
-     ═══════════════════════════════════════════════════════════════ -->
-<header id="home" class="hero">
-  <div class="container">
-    <div class="row align-items-center g-4 g-lg-5">
-      <!-- Left: Copy -->
-      <div class="col-lg-6">
-        <div class="tag-row mb-3">
-          <span class="badge-status badge-free"><i class="bi bi-patch-check-fill"></i> <span data-i18n="auth.badge1">US Licensed Teacher</span></span>
-          <span class="badge-status badge-open"><i class="bi bi-journal-check"></i> <span data-i18n="hero.badgeEla">ELA · US Common Core</span></span>
-          <span class="badge-status badge-open"><i class="bi bi-book"></i> Cambridge & Oxford</span>
-        </div>
-
-        <h1 class="display-4 mb-3" data-i18n="hero.headline">English the ELA Way:<br>Use It, Don't Just Memorize It</h1>
-
-        <p class="lead mb-4" data-i18n="hero.subheadline">US Common Core ELA • US-certified teacher with foreign & Vietnamese TAs • Max 12 per class • Transparent per-session fees</p>
-
-        <div class="d-flex gap-3 flex-wrap mb-4">
-          <a href="#contact" class="btn btn-gold btn-lg" data-i18n="hero.ctaPrimary">
-            Book a Free Trial Class
-          </a>
-          <a href="#programs" class="btn btn-outline-primary btn-lg" data-i18n="hero.ctaSecondary">
-            Explore Programs
-          </a>
-        </div>
-
-        <!-- Stat pills -->
-        <div class="row g-3">
-          <div class="col-4">
-            <div class="hero-stat">
-              <div class="stat-value" data-i18n="hero.stat1Value">≤12</div>
-              <div class="stat-label" data-i18n="hero.stat1Label">students per class</div>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="hero-stat">
-              <div class="stat-value" data-i18n="hero.stat2Value">90′</div>
-              <div class="stat-label" data-i18n="hero.stat2Label">each session</div>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="hero-stat">
-              <div class="stat-value" data-i18n="hero.stat3Value">Free</div>
-              <div class="stat-label" data-i18n="hero.stat3Label">Saturday Reading Club</div>
-            </div>
-          </div>
-        </div>
+<header class="nav" id="topnav">
+  <div class="wrap in">
+    <a class="brand" href="index.html#home"><img src="assets/img/logo.png" alt="Happy English Club logo" width="42" height="37"><span>Happy English Club</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#programs" data-i18n="h.nav.classes">Classes</a>
+      <a href="#methodology" data-i18n="h.nav.how">How we teach</a>
+      <a href="#admissions" data-i18n="h.nav.fees">Fees</a>
+      <a href="summer-camp.html" data-i18n="h.nav.camp">Summer camp</a>
+      <a href="robotics.html" data-i18n="h.nav.robotics">Robotics</a>
+      <a href="blog/" data-i18n="h.nav.blog">Blog</a>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="sheet">
+        <a href="#programs" data-i18n="h.nav.classes">Classes</a>
+        <a href="#methodology" data-i18n="h.nav.how">How we teach</a>
+        <a href="#admissions" data-i18n="h.nav.fees">Fees</a>
+        <a href="#reading-club" data-i18n="h.nav.club">Reading club</a>
+        <a href="summer-camp.html" data-i18n="h.nav.camp">Summer camp</a>
+        <a href="robotics.html" data-i18n="h.nav.robotics">Robotics</a>
+        <a href="blog/" data-i18n="h.nav.blog">Blog</a>
+        <a href="https://user.hanoienglish.com/" data-i18n="nav.login">Log in</a>
+        <a href="#contact" data-i18n="h.cta.trial">Book a free trial class</a>
       </div>
-
-      <!-- Right: Carousel -->
-      <div class="col-lg-6">
-        <div id="homeCarousel" class="carousel slide rounded-4 overflow-hidden shadow"
-             data-bs-ride="carousel" data-bs-interval="8000" aria-label="HEC highlights">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
-            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-1.webp" alt="HEC classroom learning" width="1600" height="800" fetchpriority="high" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide1Title">Learn with purpose</h5>
-                <p data-i18n="hero.slide1Text">Clear goals and checkpoints every week.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-2.webp" alt="Student presentation" width="1600" height="800" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide2Title">Present with confidence</h5>
-                <p data-i18n="hero.slide2Text">Frequent practice with friendly feedback.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-3.webp" alt="Students presenting crafts at the HEC English fair" width="1600" height="800" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide3Title">Projects that matter</h5>
-                <p data-i18n="hero.slide3Text">Real topics, real audiences, real progress.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-4.webp" alt="Community events" width="1600" height="400" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide4Title">Community-driven growth</h5>
-                <p data-i18n="hero.slide4Text">Learning thrives in a supportive environment.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img class="d-block w-100" src="assets/pictures/ok/hero-5.webp" alt="Back to school" width="1600" height="800" loading="lazy" decoding="async">
-              <div class="carousel-caption d-none d-md-block">
-                <h5 data-i18n="hero.slide5Title">Welcome to HEC</h5>
-                <p data-i18n="hero.slide5Text">Where every child finds their voice.</p>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev" aria-label="Previous">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next" aria-label="Next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          </button>
-        </div>
-      </div>
-    </div>
+    </details>
+    <a class="login" href="https://user.hanoienglish.com/" data-i18n="nav.login">Log in</a>
+    <a class="lang-toggle" href="index-vn.html" role="button" aria-label="Switch language">VN</a>
+    <a class="btn sun cta" href="#contact" data-i18n="h.nav.trial">Free trial class</a>
   </div>
 </header>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     ABOUT
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="about" class="py-5" style="background:#f8fafc;">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="about.title">An ELA school, not another ESL class</h2>
-      <div class="section-divider mx-auto"></div>
-    </div>
-    <div class="row justify-content-center reveal">
-      <div class="col-lg-8" style="font-size: 1.1rem; line-height: 1.8;">
-        <p data-i18n="about.p1"><strong>HEC – Happy English Club</strong> is an English Language Arts (ELA) center in Đống Đa, Hanoi. Most English classes teach children <em>about</em> English: word lists, grammar rules, set phrases. We teach children to <em>use</em> English — to read real books, write with reasons, discuss, debate and present, the way students in American schools do.</p>
-        
-        <p data-i18n="about.p2">Our curriculum follows the US <strong>Common Core ELA standards</strong> and Cambridge English levels, built on <strong>National Geographic Look and Reach Higher, Oxford Discover and Cambridge Math</strong>, with levels that match the CEFR — from kindergarten (age 4) to Grade 12, with IELTS for older students. Classes are led by a US-licensed teacher with trained foreign and Vietnamese teaching assistants, and capped at 12 students, so every child is heard every lesson.</p>
-        
-        <p data-i18n="about.p3">Beyond the classroom, our free <strong>Saturday Reading Club</strong> is open to all ages, and our <strong>Summer Camp</strong> offers full-English immersion. Families follow along through our own student portal — homework, attendance, points, and progress, all in one place.</p>
-        
-        <p data-i18n="about.p4">Fees are transparent and per-session: <strong>210,000₫</strong> for a 90-minute class, <strong>260,000₫</strong> for 120-minute IELTS. You're billed only for sessions actually held, with a 5% sibling discount and no hidden fees.</p>
-        
-        <p class="text-center mt-4 p-3 rounded-3 shadow-sm" style="background: white; border: 1px solid #e5e7eb;">
-          <i class="bi bi-geo-alt-fill text-primary"></i> <span data-i18n="about.visit">Visit us: No. 25, Alley 242 Láng Street, Đống Đa, Hanoi</span><br class="d-md-none">
-          <span class="d-none d-md-inline"> &middot; </span>
-          <i class="bi bi-telephone-fill text-primary ms-md-2 mt-2 mt-md-0"></i> <span data-i18n="about.call">Call or Zalo: 0975 679 889</span>
-        </p>
+<main id="main">
+<section class="hero" id="home" aria-labelledby="hero-t">
+  <img src="assets/pictures/home/hero.webp" alt="Three HEC students presenting in English in front of the class whiteboard" width="1280" height="720" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-t" data-i18n="h.hero.title"><span class="eyebrow">English Language Arts for children in Đống Đa, Hanoi</span>English the way American schools teach it.</h1>
+      <p class="sub" data-i18n="h.hero.sub">Your child reads real books, writes with reasons and speaks up in class, and school English gets easier along the way. A US-licensed teacher, 12 children at most, and a progress report every month.</p>
+      <div class="ctas">
+        <a class="btn sun" href="#contact" data-i18n="h.cta.trial">Book a free trial class</a>
+        <a class="btn ghost" href="https://zalo.me/0975679889" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.1A8.5 8.5 0 1121 12z"/></svg><span data-i18n="h.cta.zalo">Ask us on Zalo</span></a>
       </div>
+      <div class="assure"><span data-i18n="h.hero.a1">Free trial class</span><span data-i18n="h.hero.a2">Free placement check</span><span data-i18n="h.hero.a3">Zalo replies within 2 hours</span></div>
+    </div>
+    <div class="bubbles" aria-label="Key facts">
+      <div class="bub"><b>12</b><span data-i18n="h.bub1">children at most in a class</span></div>
+      <a class="bub" href="#testimonials"><b>★ 5.0</b><span data-i18n="h.bub2">47 parent reviews on KiddiHub</span></a>
+      <div class="bub"><b>210,000₫</b><span data-i18n="h.bub3">per 90-minute lesson, billed per lesson held</span></div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     ELA vs ESL — what makes HEC different (links to the ELA guide)
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="ela" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="ela-kicker" data-i18n="ela.kicker">English Language Arts</span>
-      <h2 class="section-title" data-i18n="ela.title">ELA vs ESL: Why HEC Teaches English Differently</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="ela.subtitle">Most English classes teach a list of words and rules (ESL). HEC teaches English Language Arts: English as a language to read, think and speak in, aligned to the US Common Core.</p>
-    </div>
-    <div class="row g-4 reveal">
-      <div class="col-md-6">
-        <div class="ela-compare">
-          <h3 class="h5" data-i18n="ela.eslHead">A typical ESL class</h3>
-          <ul class="check-list is-no mb-0">
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl1">Memorize word lists by topic</span></li>
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl2">Grammar rules and gap-fill exercises</span></li>
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl3">Repeat model dialogues</span></li>
-            <li><i class="bi bi-x-circle" aria-hidden="true"></i><span data-i18n="ela.esl4">Tests of vocabulary and grammar</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="ela-compare is-ela">
-          <h3 class="h5" data-i18n="ela.elaHead">An HEC ELA class</h3>
-          <ul class="check-list mb-0">
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela1">Read real stories and science texts</span></li>
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela2">Write paragraphs and essays in every genre</span></li>
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela3">Discuss, debate and present with evidence</span></li>
-            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span data-i18n="ela.ela4">Rubrics for writing and speaking, measurable goals</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="row g-3 text-center mt-4 reveal">
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">5–7</div><div class="stat-label" data-i18n="ela.s1Label">years to reach academic English, vs 1–2 for everyday conversation (Cummins)</div></div></div>
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">×2</div><div class="stat-label" data-i18n="ela.s2Label">reading progress when children read lots of stories (Elley &amp; Mangubhai)</div></div></div>
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">38</div><div class="stat-label" data-i18n="ela.s3Label">studies, 7,434 students: learning English through content beats regular lessons (Lee et al., 2023)</div></div></div>
-      <div class="col-6 col-lg-3"><div class="hero-stat h-100"><div class="stat-value">+6</div><div class="stat-label" data-i18n="ela.s4Label">months of extra progress from oral language work, with trained TAs as effective as teachers (EEF)</div></div></div>
-    </div>
-    <p class="text-center mt-4 mb-0"><a class="btn btn-outline-primary" href="blog/what-is-ela-vs-esl.html"><span data-i18n="ela.cta">Read the guide: what is ELA, and why does it work?</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
+<section class="trust" id="authority" aria-label="Why parents trust HEC">
+  <div class="wrap">
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><strong data-i18n="h.trust1">US-licensed teacher</strong><span data-i18n="h.trust1d">Certified by the State of New Jersey</span></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7a2 2 0 012 2v12a2 2 0 00-2-2H4zM20 5h-7a2 2 0 00-2 2v12a2 2 0 012-2h7z"/></svg><div><strong data-i18n="h.trust2">US Common Core ELA</strong><span data-i18n="h.trust2d">Cambridge levels, matched to CEFR</span></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c.6-3.4 3-5.4 6-5.4s5.4 2 6 5.4M15 14.6c2.8-.3 5 1.4 5.6 4.4"/></svg><div><strong data-i18n="h.trust3">Foreign and Vietnamese TAs</strong><span data-i18n="h.trust3d">Every small group has support</span></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><div><strong data-i18n="h.trust4">Licensed by Hanoi DOET</strong><span data-i18n="h.trust4d">A registered language centre</span></div></div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     AUTHORITY — "Why Parents Trust HEC"
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="authority" class="authority-section">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="auth.title">Why Parents in Hanoi Trust HEC</h2>
-      <div class="section-divider mx-auto"></div>
+<section class="band" id="about" aria-labelledby="path-t">
+  <span id="ela"></span>
+  <div class="wrap">
+    <div class="head">
+      <h2 id="path-t" class="rv" data-i18n="h.path.title">The HEC ELA path, from age 4 to Grade 12.</h2>
+      <p class="lead rv d1" data-i18n="h.path.lead">Has your child learnt word lists and grammar for years, yet still goes quiet when asked to speak or write a paragraph? At HEC children use English to read, write and argue, so school English gets easier and an international school or study abroad stays open.</p>
     </div>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
-        <div class="authority-card">
-          <div class="authority-icon blue"><i class="bi bi-award"></i></div>
-          <h4 data-i18n="auth.badge1">US Licensed Teacher</h4>
-          <p data-i18n="auth.badge1Desc">Certified by the State of New Jersey, USA — bringing global best practices to every lesson.</p>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
-        <div class="authority-card">
-          <div class="authority-icon gold"><i class="bi bi-journal-check"></i></div>
-          <h4 data-i18n="auth.badge2">US Common Core ELA</h4>
-          <p data-i18n="auth.badge2Desc">An English Language Arts curriculum aligned to the US Common Core, following Cambridge English levels (which match the CEFR), and taught with Oxford and National Geographic textbooks.</p>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
-        <div class="authority-card">
-          <div class="authority-icon green"><i class="bi bi-people"></i></div>
-          <h4 data-i18n="auth.badge3">Foreign &amp; Vietnamese TAs</h4>
-          <p data-i18n="auth.badge3Desc">Trained teaching assistants with degrees in English or education support every small group, so every child talks, writes and gets feedback.</p>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 reveal reveal-delay-4">
-        <div class="authority-card">
-          <div class="authority-icon rose"><i class="bi bi-bank"></i></div>
-          <h4 data-i18n="auth.badge4">Licensed by Hanoi DOET</h4>
-          <p data-i18n="auth.badge4Desc">A foreign-language center licensed by the Hanoi Department of Education and Training, with transparent per-session fees.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     PROGRAMS
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="programs" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="prog.title">Our Programs</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="prog.subtitle">Every level follows the ELA approach — reading, writing, speaking and thinking in English — with internationally recognized textbooks and measurable goals.</p>
-    </div>
-
-    <div class="grid-cards" id="programGrid">
-      <!-- Mars -->
-      <div class="program-card reveal reveal-delay-1">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Mars</h3>
-          <span class="badge-status badge-hot" data-i18n="prog.fillingFast">Filling fast</span>
-        </div>
-        <div class="curriculum mb-2">Nat Geo Look Starter</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.wed">Wed</span> &amp; <span data-i18n="day.fri">Fri</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>19:30–21:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill hot" data-fill="92" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>11</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-danger fw-semibold">1 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/mars.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- Venus -->
-      <div class="program-card reveal reveal-delay-2">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Venus</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Open</span>
-        </div>
-        <div class="curriculum mb-2">Nat Geo Look 1</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.mon">Mon</span> &amp; <span data-i18n="day.thu">Thu</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>17:30–19:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="42" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>5</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-success fw-semibold">7 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/venus.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- Neptune -->
-      <div class="program-card reveal reveal-delay-3">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Neptune</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Open</span>
-        </div>
-        <div class="curriculum mb-2">Nat Geo Look 2</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.wed">Wed</span> &amp; <span data-i18n="day.fri">Fri</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>17:30–19:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="42" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>5</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-success fw-semibold">7 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/neptune.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- Jupiter -->
-      <div class="program-card reveal reveal-delay-4">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Jupiter</h3>
-          <span class="badge-status badge-limited" data-i18n="prog.limited">Limited</span>
-        </div>
-        <div class="curriculum mb-2">Reach Higher · ELA</div>
-        <div class="meta mb-1"><i class="bi bi-mortarboard me-1"></i><span data-i18n="prog.jupiterLevel">Grades 3–4 · advanced</span></div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.tue">Tue</span> &amp; <span data-i18n="day.thu">Thu</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>19:30–21:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill limited" data-fill="58" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>7</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-warning fw-semibold">5 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/jupiter.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- SKY 1 -->
-      <div class="program-card reveal reveal-delay-1">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>SKY 1</h3>
-          <span class="badge-status badge-hot" data-i18n="prog.fillingFast">Filling fast</span>
-        </div>
-        <div class="curriculum mb-2">Oxford Discover · ELA</div>
-        <div class="meta mb-1"><i class="bi bi-mortarboard me-1"></i><span data-i18n="prog.sky1Level">Grades 5–6 · advanced</span></div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.tue">Tue</span> • <span data-i18n="day.sat">Sat</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i><span data-i18n="day.tue">Tue</span> 17:30–19:00 • <span data-i18n="day.sat">Sat</span> 16:15–17:45</div>
-        <div class="seat-bar"><div class="seat-bar-fill hot" data-fill="83" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>10</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-danger fw-semibold">2 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/sky1.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- Sanrio Grade 6 -->
-      <div class="program-card reveal reveal-delay-2">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Sanrio G6</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Open</span>
-        </div>
-        <div class="curriculum mb-2">Grammar &amp; Writing G6</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.mon">Mon</span> • <span data-i18n="day.thu">Thu</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i><span data-i18n="day.mon">Mon</span> 19:00–21:00 • <span data-i18n="day.thu">Thu</span> 19:30–21:00</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="50" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>6</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-success fw-semibold">6 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/sanrio.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- Mercury (Math) -->
-      <div class="program-card reveal reveal-delay-3">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Mercury</h3>
-          <span class="badge-status badge-open" data-i18n="prog.open">Open</span>
-        </div>
-        <div class="curriculum mb-2">Cambridge Math</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.sunday">Sunday</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>16:30–18:00 • 90′</div>
-        <div class="seat-bar"><div class="seat-bar-fill open" data-fill="42" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>5</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-success fw-semibold">7 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.price">210,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/mercury.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-
-      <!-- Sun (IELTS) -->
-      <div class="program-card reveal reveal-delay-4">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <h3>Sun <span class="small text-muted">(IELTS)</span></h3>
-          <span class="badge-status badge-limited" data-i18n="prog.limited">Limited</span>
-        </div>
-        <div class="curriculum mb-2">Cambridge + British Council blend</div>
-        <div class="meta mb-1"><i class="bi bi-calendar-week me-1"></i><span data-i18n="day.sunday">Sunday</span></div>
-        <div class="meta mb-2"><i class="bi bi-clock me-1"></i>19:15–21:15 • 120′</div>
-        <div class="seat-bar"><div class="seat-bar-fill limited" data-fill="67" style="width:0%"></div></div>
-        <div class="d-flex justify-content-between align-items-center small mb-2">
-          <span><strong>8</strong>/12 <span data-i18n="prog.enrolled">enrolled</span></span>
-          <span class="text-warning fw-semibold">4 <span data-i18n="prog.seatsLeft">seats left</span></span>
-        </div>
-        <div class="mt-auto d-flex justify-content-between align-items-center">
-          <div class="price"><span data-i18n="prog.priceIelts">260,000₫</span><span class="small text-muted" data-i18n="prog.perSession">/session</span></div>
-          <a href="courses/sun.html" class="btn btn-sm btn-primary" data-i18n="prog.viewDetails">View Details</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     READING CLUB
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="reading-club" class="reading-club-section">
-  <div class="container">
-    <div class="row g-4 g-lg-5 align-items-center">
-      <div class="col-lg-7 reveal">
-        <div class="tag-row">
-          <span class="badge-status badge-free" data-i18n="rc.free"><i class="bi bi-gift"></i> Free</span>
-          <span class="badge-status badge-open" data-i18n="rc.badge2">Family-friendly</span>
-          <span class="badge-status" style="background:var(--hec-blue-soft);color:var(--hec-blue);border:1px solid rgba(37,99,235,0.2)" data-i18n="rc.badge3">Drop-in welcome</span>
-        </div>
-        <h2 class="section-title mt-2" data-i18n="rc.title">Saturday Reading Club</h2>
-        <div class="section-divider"></div>
-        <p class="section-subtitle mb-4" data-i18n="rc.subtitle">Every Saturday, 14:00–16:00 • Completely free • All ages welcome</p>
-
-        <div class="mb-2">
-          <div class="contact-info-item">
-            <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
-            <span data-i18n="rc.location">No. 25, Alley 242 Láng, Đống Đa, Hanoi</span>
-          </div>
-        </div>
-
-        <div class="rc-feature">
-          <div class="rc-feature-icon"><i class="bi bi-book-half"></i></div>
-          <div>
-            <h5 data-i18n="rc.point1Title">Build a reading habit</h5>
-            <p data-i18n="rc.point1Desc">Choose from our shelf or bring your own. Calm atmosphere with encouragement.</p>
-          </div>
-        </div>
-        <div class="rc-feature">
-          <div class="rc-feature-icon" style="background:var(--hec-gold-soft);color:var(--hec-gold)"><i class="bi bi-chat-square-text"></i></div>
-          <div>
-            <h5 data-i18n="rc.point2Title">Language growth</h5>
-            <p data-i18n="rc.point2Desc">Vocabulary games, discussion circles, and mini-presentations every week.</p>
-          </div>
-        </div>
-        <div class="rc-feature">
-          <div class="rc-feature-icon" style="background:var(--hec-emerald-soft);color:var(--hec-emerald)"><i class="bi bi-people"></i></div>
-          <div>
-            <h5 data-i18n="rc.point3Title">Confidence & community</h5>
-            <p data-i18n="rc.point3Desc">Low-pressure sharing with peers and coaches in a supportive environment.</p>
-          </div>
-        </div>
-
-        <div class="d-flex flex-wrap gap-2 mt-3">
-          <a class="btn btn-gold btn-lg" href="#contact" data-i18n="rc.cta"><i class="bi bi-calendar-check"></i> Reserve Your Free Seat</a>
-        </div>
-        <div class="small-muted mt-2" data-i18n="rc.note">Seats are limited — RSVP helps us prepare the right books and small groups.</div>
-      </div>
-      <div class="col-lg-5 reveal reveal-delay-2">
-        <img class="img-fluid rounded-4 shadow" alt="Students reading together at HEC Reading Club"
-             src="assets/pictures/ok/book-club.webp" width="900" height="1125" loading="lazy" decoding="async">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     TESTIMONIALS
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="testimonials" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="test.title">What Parents Say</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="test.videoIntro">And better yet — hear it from the students themselves. Unscripted, in their own English.</p>
-    </div>
-
-    <!-- Real student voices: strongest social proof we have -->
-    <div class="row g-4 mb-5">
-      <div class="col-md-4 reveal reveal-delay-1">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="WIzYsa_DkNk" aria-label="Play video: Jessica — HEC student reflection"><img src="https://i.ytimg.com/vi/WIzYsa_DkNk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="test.v1">Jessica — on loving a challenge</div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-2">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="XLKBOWDRHLA" aria-label="Play video: William — HEC student reflection"><img src="https://i.ytimg.com/vi/XLKBOWDRHLA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="test.v2">William — on learning to pause and think</div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-3">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="HvydZGzI32k" aria-label="Play video: Pizza — HEC student reflection"><img src="https://i.ytimg.com/vi/HvydZGzI32k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="test.v3">Pizza — the builder who asked for the impossible</div>
-      </div>
-    </div>
-
-    <!-- Real parent reviews, excerpted from HEC's KiddiHub listing (5.0, 47 verified reviews) -->
-    <div class="row g-4">
-      <div class="col-md-4 reveal reveal-delay-1">
-        <div class="testimonial-card">
-          <div class="stars" aria-label="5/5">
-            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-          </div>
-          <blockquote data-i18n="test.t1Quote">"After 2 months in Teacher Victor's class, my child improved remarkably — it surprised us. Schoolwork became easy, and we no longer have to tutor at home."</blockquote>
-          <div class="author">
-            <span class="author-avatar author-initials" aria-hidden="true">T</span>
-            <div>
-              <div class="author-name" data-i18n="test.t1Name">Thai Td</div>
-              <div class="author-grade" data-i18n="test.t1Grade">Parent · KiddiHub review (translated)</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-2">
-        <div class="testimonial-card">
-          <div class="stars" aria-label="5/5">
-            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-          </div>
-          <blockquote data-i18n="test.t2Quote">"My child adores the teachers here — every time we pass the alley, my child calls out ‘Teacher!’"</blockquote>
-          <div class="author">
-            <span class="author-avatar author-initials" style="background:var(--hec-gold-soft);color:var(--hec-gold)" aria-hidden="true">N</span>
-            <div>
-              <div class="author-name" data-i18n="test.t2Name">Thu Nguyệt</div>
-              <div class="author-grade" data-i18n="test.t2Grade">Parent · KiddiHub review (translated)</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4 reveal reveal-delay-3">
-        <div class="testimonial-card">
-          <div class="stars" aria-label="5/5">
-            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-          </div>
-          <blockquote data-i18n="test.t3Quote">"Very happy with the teachers and the teaching method. The center is small, but the quality is very good."</blockquote>
-          <div class="author">
-            <span class="author-avatar author-initials" style="background:var(--hec-emerald-soft);color:var(--hec-emerald)" aria-hidden="true">U</span>
-            <div>
-              <div class="author-name" data-i18n="test.t3Name">Uyên</div>
-              <div class="author-grade" data-i18n="test.t3Grade">Parent · KiddiHub review (translated)</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <p class="text-center mt-4 mb-0">
-      <a href="https://kiddihub.com/hanoihappyenglish" target="_blank" rel="noopener" class="fw-semibold" data-i18n="test.kiddihub">★ 5.0 from 47 verified reviews on KiddiHub — read them all</a>
-    </p>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     GALLERY — Life at HEC
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="gallery" class="py-5" style="background:#f8fafc;">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="gal.title">Life at HEC</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="gal.subtitle">Real moments from our classrooms — projects, presentations, and plenty of smiles.</p>
-    </div>
-    <div class="gallery-grid reveal">
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-01.webp">
-        <img src="assets/pictures/gallery/gallery-01.webp" alt="Student proudly showing his finished artwork" width="675" height="900" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-02.webp">
-        <img src="assets/pictures/gallery/gallery-02.webp" alt="Student presenting her volcano art project" width="675" height="900" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-03.webp">
-        <img src="assets/pictures/gallery/gallery-03.webp" alt="Student presenting her craft stall to a teacher at the HEC English fair" width="675" height="900" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item gallery-item-wide" data-full="assets/pictures/gallery/gallery-04.webp">
-        <img src="assets/pictures/gallery/gallery-04.webp" alt="Teachers and students together at an HEC community event" width="900" height="352" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-05.webp">
-        <img src="assets/pictures/gallery/gallery-05.webp" alt="Students building a STEM project outdoors" width="900" height="675" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-06.webp">
-        <img src="assets/pictures/gallery/gallery-06.webp" alt="Model city built by students during STEM class" width="900" height="675" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-07.webp">
-        <img src="assets/pictures/gallery/gallery-07.webp" alt="Students celebrating together in the HEC classroom" width="900" height="674" loading="lazy" decoding="async">
-      </a>
-      <a href="#" class="gallery-item" data-full="assets/pictures/gallery/gallery-08.webp">
-        <img src="assets/pictures/gallery/gallery-08.webp" alt="Happy student with balloons at a class celebration" width="900" height="675" loading="lazy" decoding="async">
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Gallery lightbox modal -->
-<div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content bg-transparent border-0 shadow-none">
-      <img id="galleryModalImg" src="" alt="Gallery photo enlarged" class="img-fluid rounded-4 shadow-lg" loading="lazy" decoding="async">
-    </div>
-  </div>
-</div>
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var modalEl = document.getElementById('galleryModal');
-    var modalImg = document.getElementById('galleryModalImg');
-    document.querySelectorAll('.gallery-item').forEach(function (item) {
-      item.addEventListener('click', function (e) {
-        e.preventDefault();
-        modalImg.src = item.getAttribute('data-full');
-        bootstrap.Modal.getOrCreateInstance(modalEl).show();
-      });
-    });
-  });
-</script>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     METHODOLOGY — "How We Teach"
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="methodology" class="py-5">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="method.title">How We Teach</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="method.subtitle">ELA in practice: children read, write, discuss and present — language they use, not lists they memorize.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
-        <div class="method-card">
-          <div class="method-icon"><i class="bi bi-bullseye"></i></div>
-          <h4 data-i18n="method.m1Title">Structured Goals</h4>
-          <p data-i18n="method.m1Desc">Weekly learning targets with visible progress checkpoints for parents and students.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
-        <div class="method-card">
-          <div class="method-icon" style="background:var(--hec-gold-soft);color:var(--hec-gold)"><i class="bi bi-megaphone"></i></div>
-          <h4 data-i18n="method.m2Title">Active Learning</h4>
-          <p data-i18n="method.m2Desc">Discussions, debates, presentations and projects — students talk more than the teacher, with TAs supporting every group.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
-        <div class="method-card">
-          <div class="method-icon" style="background:var(--hec-emerald-soft);color:var(--hec-emerald)"><i class="bi bi-clipboard-data"></i></div>
-          <h4 data-i18n="method.m3Title">Formative Assessment</h4>
-          <p data-i18n="method.m3Desc">Continuous feedback loops, not just end-of-term exams. We catch gaps early.</p>
-        </div>
-      </div>
-      <div class="col-sm-6 col-lg-3 reveal reveal-delay-4">
-        <div class="method-card">
-          <div class="method-icon" style="background:var(--hec-rose-soft);color:var(--hec-rose)"><i class="bi bi-person-hearts"></i></div>
-          <h4 data-i18n="method.m4Title">Parent Partnership</h4>
-          <p data-i18n="method.m4Desc">Monthly progress reports, Zalo updates, and open-door classroom visits.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Proof for the "Active Learning" claim above: a real, unscripted lesson -->
-    <div class="row g-4 align-items-center mt-4 pt-4 border-top">
-      <div class="col-lg-6 reveal reveal-delay-1">
-        <div class="yt-lite rounded-4 overflow-hidden shadow"><button type="button" data-yt="m5CjfPfaZRQ" aria-label="Play video: Grade 4 students debate — HEC classroom"><img src="https://i.ytimg.com/vi/m5CjfPfaZRQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <div class="text-center small fw-bold mt-2" style="color:var(--hec-navy)" data-i18n="method.proofCap">Grade 4 students debate — recorded in class, unscripted</div>
-      </div>
-      <div class="col-lg-6 reveal reveal-delay-2">
-        <h3 class="h4 fw-bold" style="color:var(--hec-navy)" data-i18n="method.proofTitle">See it for yourself: a Grade 4 debate</h3>
-        <div class="section-divider"></div>
-        <p class="mb-0" data-i18n="method.proofDesc">Not a rehearsed performance — an ordinary lesson. Grade 4 students holding a debate in English: forming a position, listening to the other side, and answering back. This is what "students talk more than the teacher" actually looks like.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     ADMISSIONS & FEES
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="admissions" class="py-5">
-  <div class="container">
-    <div class="text-center mb-4 reveal">
-      <h2 class="section-title" data-i18n="adm.title">Simple Enrollment Process</h2>
-      <div class="section-divider mx-auto"></div>
-    </div>
-
-    <!-- Timeline -->
-    <div class="admission-timeline reveal">
-      <div class="timeline-step">
-        <div class="step-number">1</div>
-        <h5 data-i18n="adm.step1">Submit Form</h5>
-        <p data-i18n="adm.step1Desc">Fill in basic details below — takes 30 seconds.</p>
-      </div>
-      <div class="timeline-step">
-        <div class="step-number">2</div>
-        <h5 data-i18n="adm.step2">Free Placement</h5>
-        <p data-i18n="adm.step2Desc">A quick assessment to find the perfect class level.</p>
-      </div>
-      <div class="timeline-step">
-        <div class="step-number">3</div>
-        <h5 data-i18n="adm.step3">Start Learning</h5>
-        <p data-i18n="adm.step3Desc">Join your class with a first-week check-in from the teacher.</p>
-      </div>
-    </div>
-
-    <!-- Pricing -->
-    <div class="row g-4 reveal">
-      <div class="col-lg-6">
-        <div class="pricing-card">
-          <h5><i class="bi bi-tag me-2" style="color:var(--hec-blue)"></i> <span data-i18n="adm.pricingTitle">Transparent Pricing</span></h5>
-          <div class="pricing-item">
-            <span class="label" data-i18n="adm.price1">Standard classes</span>
-            <span class="amount" data-i18n="adm.price1Detail">210,000₫ / session (90 min)</span>
-          </div>
-          <div class="pricing-item">
-            <span class="label" data-i18n="adm.price2">IELTS Sun Class</span>
-            <span class="amount" data-i18n="adm.price2Detail">260,000₫ / session (120 min)</span>
-          </div>
-          <div class="mt-3 small-muted">
-            <i class="bi bi-check-circle me-1 text-success"></i> <span data-i18n="adm.price3">Monthly billing = sessions actually held. No hidden fees.</span><br>
-            <i class="bi bi-check-circle me-1 text-success"></i> <span data-i18n="adm.noBookFee">No book fees charged currently.</span>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-6">
-        <div class="pricing-card">
-          <h5><i class="bi bi-gift me-2" style="color:var(--hec-gold)"></i> <span data-i18n="adm.discountTitle">Discounts</span></h5>
-          <div class="d-flex align-items-start gap-2 mb-3">
-            <i class="bi bi-people-fill text-primary mt-1"></i>
-            <span data-i18n="adm.discount1">Sibling discount: 5% off for the second child.</span>
-          </div>
-          <div class="d-flex align-items-start gap-2">
-            <i class="bi bi-megaphone-fill text-primary mt-1"></i>
-            <span data-i18n="adm.discount2">Referral bonus: Up to 95% credit when a referred family enrolls.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     SUMMER CAMP — 2026 PROOF + 2027 PRE-REGISTRATION
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="summer-camp-spotlight" class="py-5" style="background: linear-gradient(to bottom, #ffffff, #f8fafc);">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <span class="badge-status badge-free mb-3"><i class="bi bi-patch-check-fill"></i> <span data-i18n="proof.badge">Summer 2026 — documented, not promised</span></span>
-      <h2 class="section-title" data-i18n="proof.title">The Proof Is in the Campers</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="proof.subtitle">We documented every day of Summer Camp 2026. Real projects, real interviews, and a personal digital journal for every child — see for yourself what 40 days at HEC does.</p>
-    </div>
-
-    <div class="row g-3 text-center mb-5 reveal">
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">21</div><div class="stat-label" data-i18n="proof.stat1">campers in 2026</div></div></div>
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">360+</div><div class="stat-label" data-i18n="proof.stat2">hours of immersion each</div></div></div>
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">1,400+</div><div class="stat-label" data-i18n="proof.stat3">moments captured</div></div></div>
-      <div class="col-6 col-md-3"><div class="hero-stat"><div class="stat-value">9</div><div class="stat-label" data-i18n="proof.stat4">student video interviews</div></div></div>
-    </div>
-
-    <div class="row align-items-center g-5">
-      <div class="col-lg-6 reveal">
-        <div class="yt-lite rounded-4 overflow-hidden shadow-lg" style="border:4px solid #fff;"><button type="button" data-yt="G3ZjYQe7gEw" aria-label="Play video: HEC camper reflection"><img src="https://i.ytimg.com/vi/G3ZjYQe7gEw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
-        <p class="small text-muted mt-2 mb-0" data-i18n="proof.videoCaption">Ronaldo — our most improved camper — tells his own story. No script.</p>
-      </div>
-      <div class="col-lg-6 reveal reveal-delay-2">
-        <span class="badge-status badge-hot mb-3"><i class="bi bi-fire"></i> <span data-i18n="camp27.badge">Summer Camp 2027 · opens June 7</span></span>
-        <h3 class="fw-bold mb-3" style="color:var(--hec-dark);font-size:1.9rem;" data-i18n="camp27.title">Next summer, that camper could be your child.</h3>
-        <p class="mb-4" style="color:var(--hec-text)" data-i18n="camp27.sub">Full-English immersion, 08:00–17:00 · PBL English, engineering &amp; robotics, creative arts, mindfulness — and a personal digital journal for every family at the end.</p>
-        <ul class="list-unstyled mb-4">
-          <li class="mb-2"><i class="bi bi-people-fill text-primary me-2"></i> <strong data-i18n="camp27.point1">15 seats per class — when they're gone, they're gone</strong></li>
-          <li class="mb-2"><i class="bi bi-journal-richtext text-success me-2"></i> <strong data-i18n="camp27.point2">Every child graduates with a bilingual digital journal</strong></li>
-          <li class="mb-2"><i class="bi bi-cash-coin text-warning me-2"></i> <strong data-i18n="camp27.point3">Transparent fees — know every đồng upfront</strong></li>
+    <article class="path rv">
+      <img src="assets/pictures/home/team.webp" alt="A model city built by HEC students on project day" width="900" height="675" loading="lazy" decoding="async">
+      <div class="bd">
+        <ul class="ticks">
+          <li data-i18n="h.path.l1">US Common Core ELA, with Cambridge levels matched to CEFR</li>
+          <li data-i18n="h.path.l2">Paragraphs and essays in every genre, marked with rubrics</li>
+          <li data-i18n="h.path.l3">National Geographic, Oxford Discover and Cambridge books</li>
+          <li data-i18n="h.path.l4">An IELTS path for older students</li>
+          <li data-i18n="h.path.l5">Monthly progress reports and Zalo updates</li>
+          <li data-i18n="h.path.l6">A family portal: homework, attendance, points, progress</li>
         </ul>
-        <div class="d-flex gap-3 flex-wrap">
-          <a href="summer-camp.html" class="btn btn-gold" data-i18n="camp27.ctaPrimary">Pre-register for 2027</a>
-          <a href="camp/" target="_blank" rel="noopener" class="btn btn-outline-primary" data-i18n="camp27.ctaSecondary">Explore the 2026 showcase</a>
-        </div>
+        <blockquote class="quote"><p data-i18n="h.path.q">"After 2 months in Teacher Victor's class, my child improved remarkably. Schoolwork became easy, and we no longer have to tutor at home."</p><cite data-i18n="h.path.qc">Thai Td, parent · KiddiHub review, translated</cite></blockquote>
+        <a class="tlink" href="blog/what-is-ela-vs-esl.html" data-i18n="h.path.more">What is ELA, and how is it different from ESL?</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="methodology" aria-labelledby="how-t">
+  <div class="wrap story">
+    <div class="pin" id="pin" aria-hidden="true">
+      <img src="assets/pictures/home/write.webp" alt="" class="on" width="1400" height="788" decoding="async"><img src="assets/pictures/home/reading.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><img src="assets/pictures/home/write.webp" alt="" width="1400" height="788" loading="lazy" decoding="async"><img src="assets/pictures/home/debate.webp" alt="" width="1400" height="933" loading="lazy" decoding="async"><img src="assets/pictures/home/teen.webp" alt="" width="1280" height="853" loading="lazy" decoding="async">
+      <span class="lab" id="lab" data-i18n="h.nav.how">How we teach</span>
+    </div>
+    <div>
+      <div class="st" data-i="0"><span class="kicker" data-i18n="h.nav.how">How we teach</span><h2 id="how-t" data-i18n="h.how.title">English Language Arts: children use English to learn.</h2><p data-i18n="h.how.lead">Most English classes teach children about English: word lists, grammar rules, set phrases. HEC teaches it the way American schools do, following the US Common Core.</p></div>
+      <div class="st" data-i="1"><img class="ph" src="assets/pictures/home/reading.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><h3 data-i18n="h.how.s1">Read</h3><p data-i18n="h.how.s1d">Real stories and science texts, with National Geographic and Oxford books, in place of model dialogues.</p></div>
+      <div class="st" data-i="2"><img class="ph" src="assets/pictures/home/write.webp" alt="" width="1400" height="788" loading="lazy" decoding="async"><h3 data-i18n="h.how.s2">Write</h3><p data-i18n="h.how.s2d">Paragraphs and essays in every genre, marked with clear rubrics.</p></div>
+      <div class="st" data-i="3"><img class="ph" src="assets/pictures/home/debate.webp" alt="" width="1400" height="933" loading="lazy" decoding="async"><h3 data-i18n="h.how.s3">Discuss, debate, present</h3><p data-i18n="h.how.s3d">Students talk more than the teacher, giving reasons and evidence, with a TA supporting every group.</p></div>
+      <div class="st" data-i="4"><img class="ph" src="assets/pictures/home/teen.webp" alt="" width="1280" height="853" loading="lazy" decoding="async"><h3 data-i18n="h.how.s4">See the progress</h3><p data-i18n="h.how.s4d">Weekly goals, a monthly progress report, Zalo updates, a family portal with homework, attendance and points, and an open door to visit the classroom.</p></div>
+    </div>
+  </div>
+  <div class="wrap stats4">
+    <div class="stat rv"><b data-n="5" data-suf="–7">5–7</b><span data-i18n="h.st1">years to reach academic English, against 1–2 for everyday conversation (Cummins)</span></div>
+    <div class="stat rv d1"><b data-n="2" data-pre="×">×2</b><span data-i18n="h.st2">reading progress when children read lots of stories (Elley and Mangubhai)</span></div>
+    <div class="stat rv d2"><b data-n="38">38</b><span data-i18n="h.st3">studies, 7,434 students: learning English through content beats regular lessons (Lee et al., 2023)</span></div>
+    <div class="stat rv d3"><b data-n="6" data-pre="+">+6</b><span data-i18n="h.st4">months of extra progress from oral language work, with trained TAs as effective as teachers (EEF)</span></div>
+  </div>
+</section>
+
+<section class="band tint" id="testimonials" aria-labelledby="proof-t">
+  <span id="gallery"></span>
+  <div class="wrap">
+    <div class="head">
+      <h2 id="proof-t" class="rv" data-i18n="h.proof.title">Don't take our word for it. Watch the children.</h2>
+      <p class="lead rv d1" data-i18n="h.proof.lead">Filmed in ordinary lessons, with no script.</p>
+    </div>
+    <div class="vids">
+      <figure class="v rv">
+        <div class="yt-lite"><button type="button" data-yt="m5CjfPfaZRQ" aria-label="Play video: Grade 4 students debate"><img src="https://i.ytimg.com/vi/m5CjfPfaZRQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div>
+        <figcaption><span data-i18n="h.v0">Grade 4 students debate</span><small data-i18n="h.v0d">Forming a position, listening, answering back</small></figcaption>
+      </figure>
+      <div class="side">
+        <figure class="v rv d1"><div class="yt-lite"><button type="button" data-yt="WIzYsa_DkNk" aria-label="Play video: Jessica"><img src="https://i.ytimg.com/vi/WIzYsa_DkNk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>Jessica<small data-i18n="h.v1">On loving a challenge</small></figcaption></figure>
+        <figure class="v rv d2"><div class="yt-lite"><button type="button" data-yt="XLKBOWDRHLA" aria-label="Play video: William"><img src="https://i.ytimg.com/vi/XLKBOWDRHLA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>William<small data-i18n="h.v2">On learning to pause and think</small></figcaption></figure>
+        <figure class="v rv d1"><div class="yt-lite"><button type="button" data-yt="HvydZGzI32k" aria-label="Play video: Pizza"><img src="https://i.ytimg.com/vi/HvydZGzI32k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>Pizza<small data-i18n="h.v3">The builder who asked for the impossible</small></figcaption></figure>
+        <figure class="v rv d2"><div class="yt-lite"><button type="button" data-yt="G3ZjYQe7gEw" aria-label="Play video: Ronaldo"><img src="https://i.ytimg.com/vi/G3ZjYQe7gEw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></button></div><figcaption>Ronaldo<small data-i18n="h.v4">Our most improved camper, in his own words</small></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="reelhead"><h3 data-i18n="h.reel.title">Summer camp 2026 highlights</h3><p data-i18n="h.reel.lead">Each clip opens that camper's own journal.</p></div>
+    <div class="reel" tabindex="0" aria-label="Camp highlight clips">
+      <a class="hl" href="camp/student.html?s=bon"><video style="object-position:22% 50%" src="assets/highlights/bon.mp4" poster="assets/highlights/bon.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Bon<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=rainbow"><video src="assets/highlights/rainbow.mp4" poster="assets/highlights/rainbow.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Rainbow<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=felix"><video src="assets/highlights/felix.mp4" poster="assets/highlights/felix.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Felix<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=moon"><video style="object-position:80% 50%" src="assets/highlights/moon.mp4" poster="assets/highlights/moon.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Moon<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=sam"><video src="assets/highlights/sam.mp4" poster="assets/highlights/sam.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Sam<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=kuromi"><video src="assets/highlights/kuromi.mp4" poster="assets/highlights/kuromi.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Kuromi<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=emma"><video src="assets/highlights/emma.mp4" poster="assets/highlights/emma.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Emma<small data-i18n="h.reel.j">Camp journal</small></span></a>
+      <a class="hl" href="camp/student.html?s=gia-minh"><video src="assets/highlights/gia-minh.mp4" poster="assets/highlights/gia-minh.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span>Gia Minh<small data-i18n="h.reel.j">Camp journal</small></span></a>
+    </div>
+
+    <div class="head" style="margin-top:clamp(56px,7vw,96px)">
+      <h2 class="rv" data-i18n="h.rev.title">What parents say.</h2>
+      <div class="score rv d1"><b>★ 5.0</b><span data-i18n="h.rev.score">from 47 parent reviews on KiddiHub</span></div>
+    </div>
+    <div class="revs">
+      <figure class="rev rv"><div class="stars" aria-label="5 stars">★★★★★</div><p data-i18n="h.rev1">"My child adores the teachers here. Every time we pass the alley, my child calls out 'Teacher!'"</p><figcaption><b>Thu Nguyệt</b><span data-i18n="h.rev.src">Parent · KiddiHub review, translated</span></figcaption></figure>
+      <figure class="rev rv d1"><div class="stars" aria-label="5 stars">★★★★★</div><p data-i18n="h.rev2">"Very happy with the teachers and the teaching method. The center is small, but the quality is very good."</p><figcaption><b>Uyên</b><span data-i18n="h.rev.src">Parent · KiddiHub review, translated</span></figcaption></figure>
+      <figure class="rev rv d2"><div class="stars" aria-label="5 stars">★★★★★</div><p data-i18n="h.rev3">"After 2 months in Teacher Victor's class, my child improved remarkably. It surprised us."</p><figcaption><b>Thai Td</b><span data-i18n="h.rev.src">Parent · KiddiHub review, translated</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="programs" aria-labelledby="prog-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="prog-t" class="rv" data-i18n="h.prog.title">Classes and open seats.</h2>
+      <p class="lead rv d1" data-i18n="h.prog.lead">Each dot is one seat. Classes are kept small on purpose, so when a class fills, the next child waits for a seat. Placement is free, and we will suggest the right class.</p>
+    </div>
+    <div class="ctable" id="ctable" aria-live="polite"></div>
+    <noscript><p class="note">See each class: <a href="courses/mars.html">Mars</a> · <a href="courses/venus.html">Venus</a> · <a href="courses/jupiter.html">Jupiter</a> · <a href="courses/sky1.html">SKY 1</a> · <a href="courses/sanrio.html">Sanrio Grade 6</a> · <a href="courses/sun.html">Sun (IELTS)</a></p></noscript>
+    <p class="note" id="ctable-src" data-i18n="h.prog.src">Seats, times and prices come from the HEC class register.</p>
+  </div>
+</section>
+
+<section class="band feeband" id="admissions" aria-labelledby="fees-t">
+  <div class="wrap est">
+    <div>
+      <h2 id="fees-t" class="rv" data-i18n="h.fee.title">You pay for the lessons that are held.</h2>
+      <p class="lead rv" style="margin:16px 0 26px" data-i18n="h.fee.lead">210,000₫ for a 90-minute lesson, 260,000₫ for a 120-minute IELTS lesson. No hidden fees, and no book fees at the moment.</p>
+      <label class="f" for="ecls"><span data-i18n="h.fee.class">Class</span><select id="ecls"></select></label>
+      <label class="tog"><input type="checkbox" id="esib"> <span data-i18n="h.fee.sib">This is a second child (5% off)</span></label>
+      <ul class="perks">
+        <li data-i18n="h.fee.p1">Monthly bill = lessons actually held</li>
+        <li data-i18n="h.fee.p2">5% off for a second child</li>
+        <li data-i18n="h.fee.p3">Up to 95% credit when a family you refer enrols</li>
+      </ul>
+    </div>
+    <div class="eout rv d1" aria-live="polite">
+      <p id="eper">8 lessons in a 4-week month</p>
+      <div class="amt" id="eamt">1,680,000₫</div>
+      <p class="fine" data-i18n="h.fee.fine">An estimate from the timetable. Each monthly bill counts only the lessons actually held.</p>
+      <a class="btn sun" style="margin-top:12px;justify-self:start" href="#contact" data-i18n="h.cta.trial">Book a free trial class</a>
+    </div>
+  </div>
+</section>
+
+<section class="band club" id="reading-club" aria-labelledby="club-t">
+  <div class="wrap split">
+    <img class="rv" src="assets/pictures/home/reading.webp" alt="Two HEC students reading a book together" width="1200" height="900" loading="lazy" decoding="async">
+    <div class="txt">
+      <h2 id="club-t" class="rv" data-i18n="h.club.title">Saturday Reading Club. Free, for every age.</h2>
+      <p class="lead rv d1" data-i18n="h.club.lead">Pick a book from our shelf or bring your own. Vocabulary games, discussion circles and short presentations every week. It is the easiest way to meet our teachers.</p>
+      <div class="facts rv d2"><span data-i18n="h.club.f1">Saturdays 14:00–16:00</span><span data-i18n="h.club.f2">Free</span><span data-i18n="h.club.f3">Drop-ins welcome</span></div>
+      <a class="btn sun rv d3" href="#contact" data-program="Saturday Reading Club" data-i18n="h.club.cta">Reserve a free seat</a>
+    </div>
+  </div>
+</section>
+
+<section class="band camp" id="summer-camp-spotlight" aria-labelledby="camp-t">
+  <div class="wrap split">
+    <div class="txt">
+      <span class="kicker" style="color:var(--lime)" data-i18n="h.camp.kicker">Summer Camp 2027 · from Monday 7 June</span>
+      <h2 id="camp-t" class="rv" data-i18n="h.camp.title">Full days in English, all summer long.</h2>
+      <p class="lead rv d1" data-i18n="h.camp.lead">Monday to Friday, 08:00–17:00, lunch included: project-based English, engineering and robotics, creative arts and mindfulness. Every family gets their child's digital journal at the end.</p>
+      <div class="nums rv d2">
+        <div><b data-n="21">21</b><span data-i18n="h.camp.n1">campers in 2026</span></div>
+        <div><b data-n="360" data-suf="+">360+</b><span data-i18n="h.camp.n2">hours of English each</span></div>
+        <div><b data-n="1400" data-suf="+">1,400+</b><span data-i18n="h.camp.n3">moments captured</span></div>
+        <div><b data-n="9">9</b><span data-i18n="h.camp.n4">video interviews</span></div>
+      </div>
+      <div class="cd rv d2" id="countdown" aria-label="Time until camp starts">
+        <div><div class="number" id="cd-days">00</div><div class="label" data-i18n="h.cd.d">days</div></div>
+        <div><div class="number" id="cd-hours">00</div><div class="label" data-i18n="h.cd.h">hours</div></div>
+        <div><div class="number" id="cd-minutes">00</div><div class="label" data-i18n="h.cd.m">min</div></div>
+        <div><div class="number" id="cd-seconds">00</div><div class="label" data-i18n="h.cd.s">sec</div></div>
+      </div>
+      <p class="fine rv d3" data-i18n="h.camp.fine">15 seats per camp class, and 2026 families re-enrol first. Pre-registering is free and does not commit you.</p>
+      <div class="ctas rv d3"><a class="btn sun" href="summer-camp.html" data-i18n="h.camp.cta">Pre-register for 2027</a><a class="btn ghost" href="camp/" data-i18n="h.camp.cta2">See the 2026 camp</a></div>
+    </div>
+    <img class="rv d1" src="assets/pictures/home/fair.webp" alt="Children showing their projects at the 2026 summer camp" width="900" height="675" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="faq-t">
+  <div class="wrap faqs">
+    <div class="side">
+      <h2 id="faq-t" class="rv" data-i18n="h.faq.title">Questions parents ask us.</h2>
+      <p class="lead rv d1" data-i18n="h.faq.lead">Something else on your mind? Message us on Zalo and a teacher will reply within 2 hours.</p>
+      <a class="btn zalo rv d2" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="h.faq.zalo">Zalo 0975 679 889</a>
+    </div>
+    <div>
+      <details class="qa"><summary data-i18n="h.q1">Is the first class really free?</summary><div class="a"><p data-i18n="h.a1">Yes. Your child joins a real lesson for free, after a short placement check that is also free. You meet the teacher, see the classroom, and decide afterwards.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q2">How much does it cost, and how do I pay?</summary><div class="a"><p data-i18n="h.a2">210,000₫ for a 90-minute lesson and 260,000₫ for a 120-minute IELTS lesson. The monthly bill counts only the lessons that were held. There are no hidden fees and no book fees at the moment.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q3">Who teaches my child?</summary><div class="a"><p data-i18n="h.a3">A teacher certified by the State of New Jersey, USA, with foreign and Vietnamese teaching assistants who hold degrees in English or education. Every small group has an adult supporting it.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q4">How is ELA different from a normal English class?</summary><div class="a"><p data-i18n="h.a4">A normal class teaches about English: word lists and grammar rules. In ELA, children use English to read real books, write essays and debate, the way students in American schools do. School English becomes easier because your child is already using the language to think. <a href="blog/what-is-ela-vs-esl.html">Read more about ELA</a>.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q5">How many children are in a class?</summary><div class="a"><p data-i18n="h.a5">12 at most. You can see the open seats in every class above; they come straight from our class register.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q6">How will I know my child is progressing?</summary><div class="a"><p data-i18n="h.a6">You get a progress report every month and updates on Zalo. The family portal shows homework, attendance and points, and you are welcome to visit the classroom.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q7">Do you offer discounts?</summary><div class="a"><p data-i18n="h.a7">A second child gets 5% off. When a family you refer enrols, you earn credit of up to 95%.</p></div></details>
+      <details class="qa"><summary data-i18n="h.q8">Where are you?</summary><div class="a"><p data-i18n="h.a8">No. 25, Alley 242 Láng Street, Đống Đa, Hanoi. <a href="https://maps.app.goo.gl/SWCepNXPpitaHGkh9" target="_blank" rel="noopener">Open the map</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="contact" aria-labelledby="start-t">
+  <div class="wrap start">
+    <div>
+      <h2 id="start-t" class="rv" data-i18n="h.start.title">Start with a free trial class.</h2>
+      <p class="lead rv d1" style="margin-top:14px" data-i18n="h.start.lead">You pay nothing until you decide to enrol: the placement check and the trial class are both free.</p>
+      <ol class="steps">
+        <li class="rv"><div><b data-i18n="h.start.s1">Send the form</b><span data-i18n="h.start.s1d">It takes about 30 seconds. We reply within 2 hours on Zalo or by phone.</span></div></li>
+        <li class="rv d1"><div><b data-i18n="h.start.s2">Free placement check</b><span data-i18n="h.start.s2d">A short check to find the right class.</span></div></li>
+        <li class="rv d2"><div><b data-i18n="h.start.s3">Free trial class, then decide</b><span data-i18n="h.start.s3d">Your child joins a real lesson. If you enrol, the teacher checks in after the first week.</span></div></li>
+      </ol>
+      <div class="reach rv d3">
+        <a class="btn zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="h.start.zalo">Prefer to chat? Zalo 0975 679 889</a>
+        <span><span data-i18n="h.start.call">Or call</span> <a class="tlink" href="tel:+84975679889">0975 679 889</a></span>
+        <span data-i18n="h.start.addr">No. 25, Alley 242 Láng Street, Đống Đa, Hanoi</span>
+      </div>
+    </div>
+    <div class="card rv d1">
+      <form id="enrollment-form" novalidate>
+        <h3 data-i18n="h.form.title">Book a free trial class</h3>
+        <p class="sub" data-i18n="h.form.sub">Only your phone number is required. A teacher replies on Zalo or by phone within 2 hours.</p>
+        <label class="fld"><span data-i18n="h.form.child">Child's name</span><input id="f-student-name" autocomplete="off"></label>
+        <label class="fld"><span data-i18n="h.form.grade">Age or school grade</span><input id="f-grade" autocomplete="off"></label>
+        <label class="fld"><span data-i18n="h.form.parent">Your name</span><input id="f-parent-name" autocomplete="name"></label>
+        <label class="fld"><span data-i18n="h.form.phone">Phone or Zalo number *</span><input id="f-phone" type="tel" inputmode="tel" required aria-required="true" aria-describedby="f-phone-hint" autocomplete="tel"><span id="f-phone-hint" class="hint d-none" data-i18n="cont.phoneHint">Please enter a valid phone number.</span></label>
+        <label class="fld full"><span data-i18n="h.form.program">Interested in</span>
+          <select id="f-program">
+            <option value="Not sure yet: help me choose" data-i18n="h.form.opt0">Not sure yet: help me choose</option>
+            <optgroup id="f-classes" label="Classes"></optgroup>
+            <option value="Saturday Reading Club" data-i18n="h.form.opt1">Saturday Reading Club</option>
+            <option value="Summer Camp 2027" data-i18n="h.form.opt2">Summer Camp 2027</option>
+            <option value="STEAM & Robotics" data-i18n="h.form.opt3">STEAM &amp; Robotics</option>
+          </select></label>
+        <label class="fld full"><span data-i18n="h.form.msg">Anything we should know? (optional)</span><textarea id="f-message" rows="3"></textarea></label>
+        <div id="form-error-banner" class="full" style="display:none;"><div class="alert" role="alert" data-i18n="h.form.err">Please check the phone number.</div></div>
+        <button class="btn sun full" type="submit" id="f-submit" data-i18n="h.form.send">Book my free trial</button>
+        <p class="privacy"><span data-i18n="h.form.privacy">We use your details only to arrange the trial.</span><br><span class="stars">★★★★★</span> <span data-i18n="h.form.proof">5.0 from 47 parent reviews on KiddiHub</span></p>
+      </form>
+      <div id="form-success" style="display:none;" role="status">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 data-i18n="h.form.okT">Thank you. We have your request.</h3>
+        <p data-i18n="h.form.ok">A teacher will message you on Zalo or call within 2 hours during opening times.</p>
+        <a class="btn zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener" data-i18n="h.form.okZalo">Message us on Zalo now</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     SCARCITY CTA — Urgency Driver
-     ═══════════════════════════════════════════════════════════════ -->
-<section class="scarcity-section" aria-label="Enrollment urgency">
-  <div class="container position-relative">
-    <h2 class="mb-3 reveal" data-i18n="scar.headline">Summer Camp 2027 Opens June 7</h2>
-    <p class="reveal" data-i18n="scar.subline">Classes are capped at 15, and 2026 families re-enroll first. Pre-register now — or join a term class today and don't wait for summer.</p>
-
-    <div class="countdown reveal" id="countdown">
-      <div class="countdown-unit">
-        <div class="number" id="cd-days">00</div>
-        <div class="label" data-i18n="scar.days">Days</div>
-      </div>
-      <div class="countdown-unit">
-        <div class="number" id="cd-hours">00</div>
-        <div class="label" data-i18n="scar.hours">Hours</div>
-      </div>
-      <div class="countdown-unit">
-        <div class="number" id="cd-minutes">00</div>
-        <div class="label" data-i18n="scar.minutes">Minutes</div>
-      </div>
-      <div class="countdown-unit">
-        <div class="number" id="cd-seconds">00</div>
-        <div class="label" data-i18n="scar.seconds">Seconds</div>
-      </div>
-    </div>
-
-    <a href="#contact" class="btn btn-gold btn-lg reveal" data-i18n="scar.cta">Secure Your Seat Now</a>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     CONTACT
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="contact" class="contact-section">
-  <div class="container">
-    <div class="text-center mb-5 reveal">
-      <h2 class="section-title" data-i18n="cont.title">Get in Touch</h2>
-      <div class="section-divider mx-auto"></div>
-      <p class="section-subtitle mx-auto" data-i18n="cont.subtitle">Have questions? Send us a message or reach out on Zalo — we respond within 2 hours.</p>
-    </div>
-
-    <div class="row g-4">
-      <div class="col-lg-6 reveal">
-        <div class="contact-card">
-          <!-- Contact info -->
-          <div class="contact-info-item">
-            <div class="contact-info-icon"><i class="bi bi-telephone"></i></div>
-            <span>0975 679 889</span>
-          </div>
-          <div class="contact-info-item">
-            <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
-            <span data-i18n="cont.address">No. 25, Alley 242 Láng Street, Đống Đa District, Hanoi</span>
-          </div>
-          <div class="d-flex gap-2 mb-4">
-            <a class="social-link facebook" href="https://www.facebook.com/happyenglishclubhanoi" target="_blank" rel="noopener" aria-label="HEC on Facebook"><i class="bi bi-facebook"></i> Facebook</a>
-            <a class="social-link zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener" aria-label="Chat on Zalo"><i class="bi bi-chat-dots-fill"></i> Zalo</a>
-          </div>
-
-          <!-- Enrollment Form -->
-          <form id="enrollment-form" novalidate>
-            <div class="row g-3">
-              <div class="col-md-6">
-                <label for="f-student-name" class="visually-hidden" data-i18n="cont.studentName">Student name</label>
-                <input class="form-control" data-i18n-placeholder="cont.studentName" placeholder="Student name" id="f-student-name" autocomplete="off">
-              </div>
-              <div class="col-md-6">
-                <label for="f-grade" class="visually-hidden" data-i18n="cont.grade">Grade</label>
-                <input class="form-control" data-i18n-placeholder="cont.grade" placeholder="Grade" id="f-grade" autocomplete="off">
-              </div>
-              <div class="col-md-6">
-                <label for="f-parent-name" class="visually-hidden" data-i18n="cont.parentName">Parent name</label>
-                <input class="form-control" data-i18n-placeholder="cont.parentName" placeholder="Parent name" id="f-parent-name" autocomplete="name">
-              </div>
-              <div class="col-md-6">
-                <label for="f-phone" class="visually-hidden" data-i18n="cont.phonePlc">Phone number *</label>
-                <input class="form-control" type="tel" data-i18n-placeholder="cont.phonePlc" placeholder="Phone number *" required aria-required="true" aria-describedby="f-phone-hint" id="f-phone" autocomplete="tel">
-                <div id="f-phone-hint" class="form-text text-danger d-none" data-i18n="cont.phoneHint">Please enter a valid phone number.</div>
-              </div>
-              <div class="col-md-6">
-                <label for="f-zalo" class="visually-hidden" data-i18n="cont.zaloPlc">Zalo (optional)</label>
-                <input class="form-control" data-i18n-placeholder="cont.zaloPlc" placeholder="Zalo (optional)" id="f-zalo" autocomplete="off">
-              </div>
-              <div class="col-md-6">
-                <label for="f-program" class="visually-hidden" data-i18n="cont.program">Select program</label>
-                <select class="form-select" id="f-program">
-                  <option value="" selected data-i18n="cont.program">Select program</option>
-                  <option>Look Starter – Mars</option>
-                  <option>Look 1 – Venus</option>
-                  <option>Look 2 – Neptune</option>
-                  <option>Reach Higher – Jupiter (ELA, Grades 3–4)</option>
-                  <option>Oxford Discover – SKY 1 (ELA, Grades 5–6)</option>
-                  <option>Grammar & Writing – Sanrio G6</option>
-                  <option>Cambridge Math – Mercury</option>
-                  <option>IELTS – Sun Class</option>
-                  <option data-i18n="cont.optReadingClub">Reading Club (Saturday 14:00–16:00)</option>
-                  <option data-i18n="cont.optSummerCamp">Summer Camp 2026</option>
-                </select>
-              </div>
-              <div class="col-12">
-                <label for="f-message" class="visually-hidden" data-i18n="cont.message">Message (optional)</label>
-                <textarea class="form-control" rows="3" data-i18n-placeholder="cont.message" placeholder="Message (optional)" id="f-message"></textarea>
-              </div>
-              <div class="col-12" id="form-error-banner" style="display:none;">
-                <div class="alert alert-danger py-2 mb-0" role="alert" data-i18n="cont.formError">Please fill in the required fields before submitting.</div>
-              </div>
-              <div class="col-12">
-                <button type="submit" class="btn btn-gold btn-lg w-100" id="f-submit" data-i18n="cont.submit">
-                  <i class="bi bi-send me-2"></i>Submit Enrollment
-                </button>
-              </div>
-            </div>
-          </form>
-          <!-- Success state (hidden until form submitted) -->
-          <div id="form-success" class="text-center py-4" style="display:none;">
-            <div class="mb-3" style="font-size:3rem;">&#10003;</div>
-            <h4 class="fw-bold text-success mb-2" data-i18n="cont.successTitle">We received your enquiry!</h4>
-            <p class="text-muted" data-i18n="cont.successMsg">We'll be in touch within 24 hours. Check your Zalo or phone.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-6 reveal reveal-delay-2">
-        <iframe class="rounded-4 border w-100 shadow-sm" height="480" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=21.0216,105.8000&hl=en&z=15&output=embed"
-                title="HEC location map"></iframe>
-      </div>
+<section class="band" id="explore" aria-labelledby="explore-t" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="explore-t" class="rv" style="font-size:clamp(26px,3vw,36px);margin-bottom:22px" data-i18n="h.ex.title">Explore HEC.</h2>
+    <div class="explore">
+      <a href="courses/mars.html"><b>Mars</b><span data-i18n="h.ex.mars">Young learners, Look series</span></a>
+      <a href="courses/venus.html"><b>Venus</b><span data-i18n="h.ex.venus">Primary ELA, Oxford Discover</span></a>
+      <a href="courses/neptune.html"><b>Neptune</b><span data-i18n="h.ex.neptune">Primary, Look 2</span></a>
+      <a href="courses/jupiter.html"><b>Jupiter</b><span data-i18n="h.ex.jupiter">Advanced ELA, Grades 3–4</span></a>
+      <a href="courses/sky1.html"><b>SKY 1</b><span data-i18n="h.ex.sky1">ELA, Grades 5–6</span></a>
+      <a href="courses/sanrio.html"><b>Sanrio Grade 6</b><span data-i18n="h.ex.sanrio">Writing and Oxford Discover</span></a>
+      <a href="courses/mercury.html"><b>Mercury</b><span data-i18n="h.ex.mercury">Cambridge Maths in English</span></a>
+      <a href="courses/sun.html"><b>Sun</b><span data-i18n="h.ex.sun">IELTS Speaking and Listening</span></a>
+      <a href="robotics.html"><b data-i18n="h.nav.robotics">Robotics</b><span data-i18n="h.ex.robotics">STEAM projects in English</span></a>
+      <a href="summer-camp.html"><b data-i18n="h.nav.camp">Summer camp</b><span data-i18n="h.ex.camp">2027 pre-registration</span></a>
+      <a href="blog/english-classes-for-kids-dong-da-hanoi.html"><b data-i18n="h.ex.b1">Choosing a class</b><span data-i18n="h.ex.b1d">English for children in Đống Đa</span></a>
+      <a href="blog/"><b data-i18n="h.nav.blog">Blog</b><span data-i18n="h.ex.blog">Guides for parents</span></a>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     EXPLORE — plain links to every page, so crawlers reach them
-     without running the JavaScript that builds the navbar
-     ═══════════════════════════════════════════════════════════════ -->
-<section id="explore" class="py-5" style="background:#f8fafc;" aria-labelledby="explore-title">
-  <div class="container">
-    <h2 id="explore-title" class="section-title text-center mb-4" data-i18n="explore.title">Explore HEC</h2>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-4">
-        <h3 class="explore-h" data-i18n="explore.classes">ELA classes by level</h3>
-        <ul class="explore-list">
-          <li><a href="courses/mars.html">Mars</a> <span>· Look Starter</span></li>
-          <li><a href="courses/venus.html">Venus</a> <span>· Look 1</span></li>
-          <li><a href="courses/neptune.html">Neptune</a> <span>· Look 2</span></li>
-          <li><a href="courses/jupiter.html" data-i18n="nav.jupiter">Jupiter — ELA Grades 3–4</a></li>
-          <li><a href="courses/sky1.html" data-i18n="nav.sky1">SKY 1 — ELA Grades 5–6</a></li>
-          <li><a href="courses/sanrio.html">Sanrio Grade 6</a> <span>· Writing</span></li>
-          <li><a href="courses/mercury.html">Mercury</a> <span>· Cambridge Math</span></li>
-          <li><a href="courses/sun.html">Sun</a> <span>· IELTS</span></li>
-        </ul>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <h3 class="explore-h" data-i18n="explore.guides">Parent guides</h3>
-        <ul class="explore-list">
-          <li><a href="blog/what-is-ela-vs-esl.html" data-i18n="explore.guideEla">What is ELA? ELA vs ESL</a></li>
-          <li><a href="blog/english-classes-for-kids-dong-da-hanoi.html" data-i18n="explore.guideKids">English classes for kids in Đống Đa</a></li>
-          <li><a href="blog/ielts-classes-dong-da-hanoi.html" data-i18n="explore.guideIelts">IELTS classes in Đống Đa</a></li>
-          <li><a href="blog/" data-i18n="explore.blogAll">All guides</a></li>
-        </ul>
-      </div>
-      <div class="col-md-6 col-lg-4">
-        <h3 class="explore-h" data-i18n="explore.more">More at HEC</h3>
-        <ul class="explore-list">
-          <li><a href="summer-camp.html" data-i18n="nav.summerCamp27">Summer Camp 2027</a></li>
-          <li><a href="robotics.html" data-i18n="nav.robotics">STEAM &amp; Robotics</a></li>
-          <li><a href="#reading-club" data-i18n="nav.readingClub">Reading Club</a></li>
-          <li><a href="camp/" data-i18n="camp27.ctaSecondary">Explore the 2026 showcase</a></li>
-        </ul>
-      </div>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html#home"><img src="assets/img/logo.png" alt="" width="42" height="37"><span>Happy English Club</span></a>
+      <p data-i18n="h.foot.about">An English Language Arts centre in Đống Đa, Hanoi, licensed by the Hanoi Department of Education and Training.</p>
     </div>
+    <div><h4 data-i18n="h.foot.classes">Classes</h4><a href="#programs" data-i18n="h.foot.all">All classes</a><a href="#reading-club" data-i18n="h.nav.club">Reading club</a><a href="summer-camp.html" data-i18n="h.nav.camp">Summer camp</a><a href="#admissions" data-i18n="h.nav.fees">Fees</a></div>
+    <div><h4 data-i18n="h.foot.contact">Contact</h4><a href="https://zalo.me/0975679889" target="_blank" rel="noopener">Zalo 0975 679 889</a><a href="tel:+84975679889" data-i18n="h.foot.call">Call 0975 679 889</a><a href="https://maps.app.goo.gl/SWCepNXPpitaHGkh9" target="_blank" rel="noopener" data-i18n="h.foot.addr">No. 25, Alley 242 Láng, Đống Đa</a></div>
+    <div><h4 data-i18n="h.foot.follow">Follow</h4><a href="https://www.facebook.com/happyenglishclubhanoi" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">YouTube</a><a href="https://user.hanoienglish.com/" data-i18n="nav.login">Log in</a><a href="sitemap.xml" data-i18n="foot.sitemap">Sitemap</a></div>
   </div>
-</section>
+  <div class="wrap base">© <span id="year">2026</span> HEC, Happy English Club Hanoi. <span data-i18n="foot.rights">All rights reserved.</span></div>
+</footer>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     FOOTER
-     ═══════════════════════════════════════════════════════════════ -->
-<div id="footer-placeholder"></div>
+<div class="dock" id="dock"><a class="btn zalo" href="https://zalo.me/0975679889" target="_blank" rel="noopener">Zalo</a><a class="btn sun" href="#contact" data-i18n="h.dock.trial">Free trial class</a></div>
 
-<!-- ── Floating Zalo CTA ────────────────────────────────────────── -->
-<div class="float-zalo" id="float-zalo" aria-label="Contact via Zalo or phone">
-  <a href="https://zalo.me/0975679889" class="float-zalo__btn" target="_blank" rel="noopener" aria-label="Chat on Zalo">
-    <span class="float-zalo__pulse" aria-hidden="true"></span>
-    <i class="bi bi-chat-dots-fill" aria-hidden="true"></i>
-    <span data-i18n="float.zaloCall">Zalo / Call</span>
-  </a>
-  <a href="tel:0975679889" class="float-zalo__btn" style="background:var(--hec-navy);box-shadow:0 4px 14px rgba(10,22,40,0.3);" aria-label="Call 0975 679 889">
-    <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-    <span>0975 679 889</span>
-  </a>
-</div>
-
-<!-- ── Back to top ──────────────────────────────────────────────── -->
-<button id="back-to-top" aria-label="Back to top" title="Back to top">
-  <i class="bi bi-arrow-up" aria-hidden="true"></i>
-</button>
-
-<!-- ── Scripts ──────────────────────────────────────────────────── -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assets/translations.js"></script>
 <script src="assets/language.js"></script>
 <script src="assets/signups.js"></script>
 <script src="assets/includes.js"></script>
+<script src="assets/home.js"></script>
 <script src="assets/yt-lite.js" defer></script>
-
 </body>
 </html>
