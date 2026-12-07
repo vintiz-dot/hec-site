@@ -173,9 +173,25 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.disabled = true;
       submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Sending…';
 
-      // Simulate submission (replace with real endpoint if available)
+      // Saved to the HEC app's sign-up list (assets/signups.js; Admin > People > Website sign-ups).
+      // Until 7 Dec 2026 this only waited 1.2 s and showed the thank-you, so nothing sent here was kept.
       try {
-        await new Promise(resolve => setTimeout(resolve, 1200));
+        if (!window.HEC_SIGNUPS) throw new Error('signups.js not loaded');
+        const val = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        const program = val('f-program');
+        const isCamp = /summer camp|trại hè/i.test(program);
+        const child = val('f-student-name');
+        const grade = val('f-grade');
+        await window.HEC_SIGNUPS.send({
+          kind: isCamp ? 'camp' : 'enquiry',
+          camp_year: isCamp ? 2027 : null,
+          parent_name: val('f-parent-name'),
+          phone: phone,
+          zalo: val('f-zalo'),
+          program: program,
+          children: child || grade ? [{ name: child, grade: grade }] : [],
+          message: val('f-message')
+        });
         // On success: hide form, show success card
         enrollForm.style.display = 'none';
         const successEl = document.getElementById('form-success');
@@ -188,7 +204,10 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.innerHTML = originalHTML;
         errorBanner.style.display = '';
         const alertEl = errorBanner.querySelector('[role="alert"]');
-        if (alertEl) alertEl.textContent = 'Something went wrong. Please call us directly on 0975 679 889.';
+        const vi = document.documentElement.lang.toLowerCase().startsWith('vi');
+        if (alertEl) alertEl.textContent = vi
+          ? 'Chưa gửi được. Vui lòng thử lại, hoặc gọi/nhắn Zalo cho chúng tôi: 0975 679 889.'
+          : 'We couldn\'t send this. Please try again, or call or Zalo us on 0975 679 889.';
       }
     });
   }
