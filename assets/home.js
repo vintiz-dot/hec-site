@@ -24,7 +24,7 @@
   var SNAP = [
     { name: 'Stars', curriculum: 'Oxford phonics', age_range: '4-6', weekly_slots: [{ day: 2, start: '17:30', end: '19:00' }, { day: 4, start: '17:30', end: '19:00' }], session_rate_vnd: 210000, max_students: 12, enrolled: 10 },
     { name: 'Stars 2', curriculum: 'Oxford Phonics', age_range: '5-7', weekly_slots: [{ day: 3, start: '17:30', end: '19:00' }, { day: 5, start: '17:45', end: '19:15' }], session_rate_vnd: 210000, max_students: null, enrolled: 9 },
-    { name: 'Mars', curriculum: 'Look 1', age_range: '5 - 6', weekly_slots: [{ day: 3, start: '19:30', end: '21:00' }, { day: 5, start: '19:30', end: '21:00' }], session_rate_vnd: 210000, max_students: 14, enrolled: 7 },
+    { name: 'Mars', curriculum: 'Look 1', age_range: '5 - 6', weekly_slots: [{ day: 3, start: '19:30', end: '21:00' }, { day: 5, start: '19:30', end: '21:00' }], session_rate_vnd: 210000, max_students: 12, enrolled: 7 },
     { name: 'Venus', curriculum: 'Oxford Discover 2nd edition, Level 1', age_range: null, weekly_slots: [{ day: 1, start: '17:30', end: '19:00' }, { day: 4, start: '17:30', end: '19:00' }], session_rate_vnd: 210000, max_students: null, enrolled: 10 },
     { name: 'Jupiter', curriculum: 'Reach Higher, Level 3', age_range: null, weekly_slots: [{ day: 2, start: '19:30', end: '21:00' }, { day: 4, start: '19:30', end: '21:00' }], session_rate_vnd: 210000, max_students: 12, enrolled: 6 },
     { name: 'SKY 1', curriculum: 'Oxford Discover 2nd edition, Level 3', age_range: '9-12', weekly_slots: [{ day: 2, start: '17:30', end: '19:00' }, { day: 6, start: '16:15', end: '17:45' }], session_rate_vnd: 210000, max_students: 12, enrolled: 5 },
@@ -36,12 +36,12 @@
 
   var T = {
     en: { days: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], and: ' & ', ages: function (a) { return 'ages\u00a0' + a; }, min: ' min', onreq: 'Times on request',
-      open: function (o, m) { return '<b>' + o + '</b> of ' + m + ' seats open'; }, enrolled: function (e) { return '<b>' + e + '</b> children enrolled'; },
+      left: function (o) { return o === 1 ? 'Last seat' : 'Only ' + o + ' seats left'; }, enrolled: function (e) { return '<b>' + e + '</b> children already learning here'; },
       full: 'Full: join the waiting list', fast: 'Filling fast', lesson: 'per lesson', trial: 'Try a class', wait: 'Join the waiting list',
       per: function (n, k) { return n + ' lessons in a 4-week month (' + k + ' a week)'; },
       live: 'Live from the HEC class register.', snap: 'From the HEC class register on 7 Dec 2026.', group: 'Classes', vnd: function (n) { return n.toLocaleString('en') + '₫'; } },
     vi: { days: ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'], and: ' & ', ages: function (a) { return a + '\u00a0tuổi'; }, min: ' phút', onreq: 'Liên hệ để biết lịch',
-      open: function (o, m) { return 'Còn <b>' + o + '</b>/' + m + ' chỗ'; }, enrolled: function (e) { return '<b>' + e + '</b> học sinh đang học'; },
+      left: function (o) { return o === 1 ? 'Còn 1 chỗ cuối' : 'Chỉ còn ' + o + ' chỗ'; }, enrolled: function (e) { return '<b>' + e + '</b> học sinh đang theo học'; },
       full: 'Đã đủ: đăng ký chờ', fast: 'Sắp đủ chỗ', lesson: 'mỗi buổi', trial: 'Học thử', wait: 'Đăng ký chờ',
       per: function (n, k) { return n + ' buổi trong 4 tuần (' + k + ' buổi/tuần)'; },
       live: 'Cập nhật trực tiếp từ sổ lớp của HEC.', snap: 'Theo sổ lớp của HEC ngày 7/12/2026.', group: 'Các lớp', vnd: function (n) { return n.toLocaleString('vi') + '₫'; } }
@@ -71,12 +71,9 @@
     var L = t(), el = $('ctable');
     if (!el) return;
     el.innerHTML = C.map(function (c) {
-      var tag = c.max == null ? '' : c.open === 0 ? '<span class="tag full">' + L.full + '</span>' : c.open <= 2 ? '<span class="tag hot">' + L.fast + '</span>' : '';
-      var seats = c.max
-        ? '<div class="dots" aria-hidden="true" style="grid-template-columns:repeat(' + Math.min(c.max, 16) + ',10px)">' +
-          Array.from({ length: c.max }, function (_, i) { return '<i class="' + (i < c.e ? 'f' : '') + '" style="transition-delay:' + (i * 40) + 'ms"></i>'; }).join('') +
-          '</div><div class="s">' + L.open(c.open, c.max) + ' ' + tag + '</div>'
-        : '<div class="s">' + L.enrolled(c.e) + '</div>';
+      // Social proof first; scarcity only when it is real (3 seats or fewer).
+      var tag = c.max == null ? '' : c.open === 0 ? '<span class="tag full">' + L.full + '</span>' : c.open <= 3 ? '<span class="tag hot">' + L.left(c.open) + '</span>' : '';
+      var seats = '<div class="s">' + L.enrolled(c.e) + '</div>' + (tag ? '<div class="s">' + tag + '</div>' : '');
       var name = c.page ? '<a href="' + c.page + '">' + esc(c.n) + '</a>' : esc(c.n);
       return '<div class="cr"><div><h3>' + name + '</h3><div class="b">' + esc(c.b) + '</div></div>' +
         '<div class="w">' + esc(c.w) + '</div><div class="se">' + seats + '</div>' +
