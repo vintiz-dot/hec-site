@@ -9,8 +9,9 @@
  * until someone at the school has read it; remove the flag line by line as it is checked.
  *
  * Facts come only from what HEC already publishes (summer-camp.html, camp/, the timetables, the homepage).
- * Lines marked PENDING wait for the owner's answer (fee, last day, weeks, lunch in the fee); they say
- * nothing that is not known yet.
+ * Owner, 7 Dec 2026: 10,000,000 VND a week, less for current students and group registrations (amounts not
+ * given, so none are stated), last day 31 July, lunch included, private transport on request at extra cost.
+ * Lines marked PENDING wait for the owner's answer; they say nothing that is not known yet.
  */
 Object.assign(HEC_TRANSLATIONS, {
 
@@ -19,8 +20,8 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "Summer Camp 2027 in Hanoi: full days in English | HEC",
     vi: "Trại hè 2027 tại Hà Nội: cả ngày bằng tiếng Anh | HEC" },
   "sc.metaDesc": { draft: true,
-    en: "Full-day English summer camp in Đống Đa, Hanoi, from 1 June 2027. Projects, robotics, art and a rest after lunch, with 12 children to a class. Pre-register free.",
-    vi: "Trại hè tiếng Anh cả ngày tại Đống Đa, Hà Nội, từ 1/6/2027. Dự án, robot, mỹ thuật và giờ nghỉ trưa, lớp tối đa 12 bạn. Đăng ký giữ chỗ miễn phí." },
+    en: "Full-day English summer camp in Đống Đa, Hanoi, 1 June to 31 July 2027. Projects, robotics, art and a rest after lunch, with 12 children to a class. Pre-register free.",
+    vi: "Trại hè tiếng Anh cả ngày tại Đống Đa, Hà Nội, từ 1/6 đến 31/7/2027. Dự án, robot, mỹ thuật và giờ nghỉ trưa, lớp tối đa 12 bạn. Đăng ký giữ chỗ miễn phí." },
 
   /* ─── Hero ─────────────────────────────────────────────── */
   "sc.eyebrow": { draft: true, en: "Summer Camp 2027 · Đống Đa, Hanoi", vi: "Trại hè 2027 · Đống Đa, Hà Nội" },
@@ -28,15 +29,19 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "A summer where your child speaks English all day",
     vi: "Một mùa hè con nói tiếng Anh cả ngày" },
   "sc.lead": { draft: true,
-    en: "From 1 June 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 12 children.",
-    vi: "Từ 1/6/2027, thứ Hai đến thứ Sáu, 08:00 đến 17:00. Các con lắp robot, tranh biện, vẽ và thuyết trình sản phẩm của mình, mọi tiết học đều bằng tiếng Anh. Mỗi lớp không quá 12 bạn." },
+    en: "From 1 June to 31 July 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 12 children.",
+    vi: "Từ 1/6 đến 31/7/2027, thứ Hai đến thứ Sáu, 08:00 đến 17:00. Các con lắp robot, tranh biện, vẽ và thuyết trình sản phẩm của mình, mọi tiết học đều bằng tiếng Anh. Mỗi lớp không quá 12 bạn." },
   "sc.ctaPrimary": { draft: true, en: "Pre-register free", vi: "Đăng ký giữ chỗ miễn phí" },
   "sc.ctaVideo": { draft: true, en: "Watch last summer", vi: "Xem mùa hè năm ngoái" },
   "sc.ctaNote": { draft: true,
     en: "Takes about a minute. No payment and no commitment. Families from the 2026 camp choose seats first.",
     vi: "Chỉ mất khoảng một phút. Không cần thanh toán, không ràng buộc. Gia đình đã tham gia trại 2026 được chọn chỗ trước." },
-  "sc.f1k": { draft: true, en: "Starts", vi: "Khai giảng" },
-  "sc.f1v": { draft: true, en: "1 June 2027", vi: "1/6/2027" },
+  "sc.f1k": { draft: true,
+    en: "Dates",
+    vi: "Thời gian" },
+  "sc.f1v": { draft: true,
+    en: "1 June – 31 July 2027",
+    vi: "1/6 – 31/7/2027" },
   "sc.f2k": { draft: true, en: "Hours", vi: "Thời gian" },
   "sc.f2v": { draft: true, en: "08:00–17:00, Mon–Fri", vi: "08:00–17:00, T2–T6" },
   "sc.f3k": { draft: true, en: "Class size", vi: "Sĩ số" },
@@ -135,10 +140,9 @@ Object.assign(HEC_TRANSLATIONS, {
   /* ─── Details ──────────────────────────────────────────── */
   "sc.detH2": { draft: true, en: "The details", vi: "Thông tin chi tiết" },
   "sc.k.dates": { draft: true, en: "Dates", vi: "Thời gian" },
-  /* PENDING: the last day and whether families can book by the week. */
   "sc.v.dates": { draft: true,
-    en: "Starts 1 June 2027. We send the full dates with the fee.",
-    vi: "Khai giảng 1/6/2027. Lịch đầy đủ sẽ được gửi cùng học phí." },
+    en: "1 June to 31 July 2027",
+    vi: "Từ 1/6 đến 31/7/2027" },
   "sc.k.hours": { draft: true, en: "Hours", vi: "Giờ học" },
   "sc.v.hours": { draft: true, en: "08:00 to 17:00, Monday to Friday", vi: "08:00 đến 17:00, thứ Hai đến thứ Sáu" },
   "sc.k.who": { draft: true, en: "Who it's for", vi: "Dành cho" },
@@ -149,19 +153,21 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.k.size": { draft: true, en: "Class size", vi: "Sĩ số" },
   "sc.v.size": { draft: true, en: "12 children at most", vi: "Tối đa 12 bạn mỗi lớp" },
   "sc.k.care": { draft: true, en: "Meals and rest", vi: "Ăn uống và nghỉ ngơi" },
-  /* PENDING: whether lunch is in the fee. */
   "sc.v.care": { draft: true,
-    en: "Lunch, a nap and an afternoon snack are part of every day.",
-    vi: "Bữa trưa, giờ ngủ trưa và bữa phụ buổi chiều có trong lịch mỗi ngày." },
+    en: "Lunch is included in the fee. A nap and an afternoon snack are part of every day.",
+    vi: "Học phí đã gồm bữa trưa. Giờ ngủ trưa và bữa phụ buổi chiều có trong lịch mỗi ngày." },
   "sc.k.teach": { draft: true, en: "Teachers", vi: "Giáo viên" },
   "sc.v.teach": { draft: true,
     en: "A US-licensed teacher with trained Vietnamese and foreign assistants.",
     vi: "Giáo viên có giấy phép giảng dạy của Mỹ cùng trợ giảng người Việt và người nước ngoài đã qua đào tạo." },
   "sc.k.fee": { draft: true, en: "Fee", vi: "Học phí" },
-  /* PENDING: the 2027 fee. */
   "sc.v.fee": { draft: true,
-    en: "Pre-registered families get the 2027 fee first, before public enrolment opens.",
-    vi: "Gia đình đã đăng ký giữ chỗ sẽ nhận học phí 2027 trước, trước khi mở đăng ký chung." },
+    en: "10,000,000 VND per week, lunch included. Current HEC students and families who register as a group pay less; ask us for your price.",
+    vi: "10.000.000 đồng mỗi tuần, đã gồm bữa trưa. Học viên đang học tại HEC và các gia đình đăng ký theo nhóm được giảm học phí; hãy liên hệ để biết mức phí của con." },
+  "sc.k.transport": { draft: true, en: "Transport", vi: "Đưa đón" },
+  "sc.v.transport": { draft: true,
+    en: "Private transport can be arranged if you need it, at extra cost.",
+    vi: "Có thể sắp xếp xe đưa đón riêng theo nhu cầu, chi phí tính thêm." },
   "sc.k.where": { draft: true, en: "Where", vi: "Địa điểm" },
   "sc.v.where": { draft: true, en: "No. 25, Alley 242 Láng Street, Đống Đa, Hanoi", vi: "Số 25, ngõ 242 Láng, Đống Đa, Hà Nội" },
   "sc.map": { draft: true, en: "Open in Google Maps", vi: "Mở Google Maps" },
@@ -174,12 +180,12 @@ Object.assign(HEC_TRANSLATIONS, {
     vi: "Có. Các con được chia nhóm theo tuổi, và trợ giảng sẽ giúp các bạn mới học trong những ngày đầu. Ronaldo trong video ở trên bắt đầu trại 2026 khi chưa nói tiếng Anh." },
   "sc.q2": { draft: true, en: "Does pre-registering cost anything?", vi: "Đăng ký giữ chỗ có mất phí không?" },
   "sc.a2": { draft: true,
-    en: "No. It puts your child on the 2027 list. You decide later, once you have the fee and the dates.",
-    vi: "Không. Đăng ký chỉ để ghi tên con vào danh sách 2027. Bố mẹ quyết định sau, khi đã có học phí và lịch học." },
+    en: "No. It puts your child on the 2027 list. You confirm your place, and pay, only when enrolment opens.",
+    vi: "Không. Đăng ký chỉ để ghi tên con vào danh sách 2027. Bố mẹ chỉ xác nhận giữ chỗ và đóng học phí khi mở đăng ký chính thức." },
   "sc.q3": { draft: true, en: "What happens after I send the form?", vi: "Sau khi gửi đăng ký thì sao?" },
   "sc.a3": { draft: true,
-    en: "We contact you within 24 hours, on Zalo unless you choose email or WhatsApp. Before public enrolment opens, we send you the fee and the dates, and you tell us if you want the seat.",
-    vi: "Chúng tôi liên hệ trong vòng 24 giờ qua Zalo, hoặc qua email, WhatsApp nếu bố mẹ chọn. Trước khi mở đăng ký chung, chúng tôi gửi học phí và lịch học để bố mẹ quyết định giữ chỗ." },
+    en: "We contact you within 24 hours, on Zalo unless you choose email or WhatsApp. Before public enrolment opens, we confirm your price with any discount, and you tell us if you want the seat.",
+    vi: "Chúng tôi liên hệ trong vòng 24 giờ qua Zalo, hoặc qua email, WhatsApp nếu bố mẹ chọn. Trước khi mở đăng ký chung, chúng tôi báo mức phí của con, kèm ưu đãi nếu có, để bố mẹ quyết định giữ chỗ." },
   "sc.q4": { draft: true, en: "We came in 2026. Do we still choose first?", vi: "Năm 2026 con đã tham gia. Gia đình có được chọn chỗ trước không?" },
   "sc.a4": { draft: true,
     en: "Yes. Families from the 2026 camp choose seats first. Tick the box in the form so we know.",
@@ -188,6 +194,15 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.a5": { draft: true,
     en: "Yes. Send us a message on Zalo at 0975 679 889 and we'll find a time.",
     vi: "Có. Bố mẹ nhắn Zalo số 0975 679 889, chúng tôi sẽ hẹn lịch." },
+
+  "sc.q6": { draft: true, en: "Are there discounts?", vi: "Có ưu đãi học phí không?" },
+  "sc.a6": { draft: true,
+    en: "Yes, for current HEC students and for families who register as a group. Mention it in the form and we'll tell you your price.",
+    vi: "Có, cho học viên đang học tại HEC và các gia đình đăng ký theo nhóm. Bố mẹ ghi chú trong mẫu đăng ký, chúng tôi sẽ báo mức phí cụ thể." },
+  "sc.q7": { draft: true, en: "Can my child be picked up and dropped off?", vi: "Trung tâm có đưa đón con không?" },
+  "sc.a7": { draft: true,
+    en: "Yes. We can arrange private transport for your child at extra cost. Tell us your area in the form.",
+    vi: "Có. Chúng tôi có thể sắp xếp xe đưa đón riêng cho con, chi phí tính thêm. Bố mẹ ghi khu vực nhà mình trong mẫu đăng ký." },
 
   /* ─── Form ─────────────────────────────────────────────── */
   "sc.formH2": { draft: true, en: "Pre-register for 2027", vi: "Đăng ký giữ chỗ trại hè 2027" },
@@ -226,7 +241,7 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.removeChild": { draft: true, en: "Remove", vi: "Bỏ" },
   "sc.l.returning": { draft: true, en: "My child came to HEC camp in 2026", vi: "Con đã tham gia trại hè HEC năm 2026" },
   "sc.l.message": { draft: true, en: "Anything we should know? (optional)", vi: "Bố mẹ muốn chúng tôi biết thêm điều gì? (không bắt buộc)" },
-  "sc.h.message": { draft: true, en: "Allergies, questions, weeks you're away.", vi: "Dị ứng, câu hỏi, những tuần gia đình đi vắng." },
+  "sc.h.message": { draft: true, en: "Which weeks you want, allergies, transport, a group or sibling registration.", vi: "Những tuần muốn học, dị ứng, nhu cầu đưa đón, đăng ký theo nhóm hoặc anh chị em." },
   "sc.submit": { draft: true, en: "Send pre-registration", vi: "Gửi đăng ký giữ chỗ" },
   "sc.sending": { draft: true, en: "Sending…", vi: "Đang gửi…" },
   "sc.privacy": { draft: true,
@@ -253,7 +268,9 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.ok.title": { draft: true, en: "Thank you. Your pre-registration is in.", vi: "Cảm ơn bạn. Chúng tôi đã nhận đăng ký giữ chỗ." },
   "sc.ok.next": { draft: true, en: "What happens next", vi: "Các bước tiếp theo" },
   "sc.ok.1": { draft: true, en: "We contact you within 24 hours to say hello and answer questions.", vi: "Chúng tôi liên hệ trong vòng 24 giờ để chào và giải đáp thắc mắc." },
-  "sc.ok.2": { draft: true, en: "Before public enrolment opens, you get the 2027 fee and dates.", vi: "Trước khi mở đăng ký chung, bạn sẽ nhận học phí và lịch học 2027." },
+  "sc.ok.2": { draft: true,
+    en: "Before public enrolment opens, we confirm your price, with any discount that applies.",
+    vi: "Trước khi mở đăng ký chung, chúng tôi báo mức phí của con, kèm ưu đãi nếu có." },
   "sc.ok.3": { draft: true, en: "You decide then. Nothing is owed until you confirm a seat.", vi: "Lúc đó bạn mới quyết định. Bạn không phải trả gì cho đến khi xác nhận giữ chỗ." },
   "sc.ok.zalo": { draft: true, en: "Message us on Zalo now", vi: "Nhắn Zalo ngay" },
   "sc.ok.another": { draft: true, en: "Register another family", vi: "Đăng ký cho gia đình khác" },
