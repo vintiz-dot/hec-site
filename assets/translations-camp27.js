@@ -20,8 +20,8 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "Summer Camp 2027 in Hanoi: full days in English | HEC",
     vi: "Trại hè 2027 tại Hà Nội: cả ngày bằng tiếng Anh | HEC" },
   "sc.metaDesc": { draft: true,
-    en: "Full-day English summer camp in Đống Đa, Hanoi, 7 June to 31 July 2027. Projects, robotics, art and a rest after lunch, with 12 children to a class. Pre-register free.",
-    vi: "Trại hè tiếng Anh cả ngày tại Đống Đa, Hà Nội, từ 7/6 đến 31/7/2027. Dự án, robot, mỹ thuật và giờ nghỉ trưa, lớp tối đa 12 bạn. Đăng ký giữ chỗ miễn phí." },
+    en: "Full-day English summer camp in Đống Đa, Hanoi, 7 June to 31 July 2027. Projects, robotics, art and a rest after lunch, with 15 children to a class. Pre-register free.",
+    vi: "Trại hè tiếng Anh cả ngày tại Đống Đa, Hà Nội, từ 7/6 đến 31/7/2027. Dự án, robot, mỹ thuật và giờ nghỉ trưa, lớp tối đa 15 bạn. Đăng ký giữ chỗ miễn phí." },
 
   /* ─── Hero ─────────────────────────────────────────────── */
   "sc.eyebrow": { draft: true, en: "Summer Camp 2027 · Đống Đa, Hanoi", vi: "Trại hè 2027 · Đống Đa, Hà Nội" },
@@ -29,8 +29,8 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "A summer where your child speaks English all day",
     vi: "Một mùa hè con nói tiếng Anh cả ngày" },
   "sc.lead": { draft: true,
-    en: "From 7 June to 31 July 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 12 children.",
-    vi: "Từ 7/6 đến 31/7/2027, thứ Hai đến thứ Sáu, 08:00 đến 17:00. Các con lắp robot, tranh biện, vẽ và thuyết trình sản phẩm của mình, mọi tiết học đều bằng tiếng Anh. Mỗi lớp không quá 12 bạn." },
+    en: "From 7 June to 31 July 2027, Monday to Friday, 08:00 to 17:00. Children build robots, debate, paint and present their work, and every lesson is in English. No class has more than 15 children.",
+    vi: "Từ 7/6 đến 31/7/2027, thứ Hai đến thứ Sáu, 08:00 đến 17:00. Các con lắp robot, tranh biện, vẽ và thuyết trình sản phẩm của mình, mọi tiết học đều bằng tiếng Anh. Mỗi lớp không quá 15 bạn." },
   "sc.ctaPrimary": { draft: true, en: "Pre-register free", vi: "Đăng ký giữ chỗ miễn phí" },
   "sc.ctaVideo": { draft: true, en: "Watch last summer", vi: "Xem mùa hè năm ngoái" },
   "sc.ctaNote": { draft: true,
@@ -45,7 +45,7 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.f2k": { draft: true, en: "Hours", vi: "Thời gian" },
   "sc.f2v": { draft: true, en: "08:00–17:00, Mon–Fri", vi: "08:00–17:00, T2–T6" },
   "sc.f3k": { draft: true, en: "Class size", vi: "Sĩ số" },
-  "sc.f3v": { draft: true, en: "12 children at most", vi: "Tối đa 12 bạn" },
+  "sc.f3v": { draft: true, en: "15 children at most", vi: "Tối đa 15 bạn" },
   "sc.f4k": { draft: true, en: "Ages", vi: "Độ tuổi" },
   "sc.f4v": { draft: true, en: "Grades 1–8, three groups", vi: "Lớp 1–8, chia 3 nhóm" },
 
@@ -151,7 +151,7 @@ Object.assign(HEC_TRANSLATIONS, {
     en: "Children in Grades 1 to 8, in three age groups. You don't need to be an HEC student.",
     vi: "Các con từ lớp 1 đến lớp 8, chia ba nhóm theo tuổi. Không cần là học viên HEC." },
   "sc.k.size": { draft: true, en: "Class size", vi: "Sĩ số" },
-  "sc.v.size": { draft: true, en: "12 children at most", vi: "Tối đa 12 bạn mỗi lớp" },
+  "sc.v.size": { draft: true, en: "15 children at most", vi: "Tối đa 15 bạn mỗi lớp" },
   "sc.k.care": { draft: true, en: "Meals and rest", vi: "Ăn uống và nghỉ ngơi" },
   "sc.v.care": { draft: true,
     en: "Lunch is included in the fee. A nap and an afternoon snack are part of every day.",
@@ -276,7 +276,7 @@ Object.assign(HEC_TRANSLATIONS, {
   "sc.ok.another": { draft: true, en: "Register another family", vi: "Đăng ký cho gia đình khác" },
 
   /* ─── Closing band and sticky bar ──────────────────────── */
-  "sc.endH2": { draft: true, en: "12 seats per class, and 2026 families choose first", vi: "Mỗi lớp 12 chỗ, gia đình năm 2026 được chọn trước" },
+  "sc.endH2": { draft: true, en: "15 seats per class, and 2026 families choose first", vi: "Mỗi lớp 15 chỗ, gia đình năm 2026 được chọn trước" },
   "sc.endP": { draft: true,
     en: "Questions first? Message us on Zalo at 0975 679 889. We reply within 2 hours.",
     vi: "Bạn muốn hỏi trước? Nhắn Zalo số 0975 679 889. Chúng tôi trả lời trong vòng 2 giờ." },
