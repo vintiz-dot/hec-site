@@ -1,0 +1,46 @@
+/* Shared site navbar: navy bar + animated HEC logo ("book opens").
+   Loaded by assets/includes.js with the navbar partial.
+   Logo art assets/img/logo.png (274x240): book ~x78-195 y40-108,
+   letters y105-185, swoosh y180-240, motto arcs round the top.       */
+@property --hec-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@property --hec-x { syntax: '<percentage>'; inherits: false; initial-value: -30%; }
+
+#main-nav.navbar { --nav-bg: #0f1f3a; background: var(--nav-bg) !important; border-bottom: 1px solid rgba(255,255,255,.08) !important; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+#main-nav .navbar-brand, #main-nav .navbar-brand span { color: #fff !important; }
+#main-nav .navbar-nav > .nav-item > .nav-link { color: rgba(255,255,255,.88) !important; }
+#main-nav .navbar-nav > .nav-item > .nav-link:hover, #main-nav .navbar-nav > .nav-item > .nav-link:focus-visible { color: #fff !important; background: rgba(255,255,255,.1); }
+#main-nav .nav-link:not(.dropdown-toggle)::after { background: #ffd400; }
+#main-nav .dropdown-toggle::after { background: none; }
+#main-nav .btn.login-btn { color: #fff; }
+#main-nav .btn.login-btn:hover { background: rgba(255,255,255,.1); color: #fff; }
+#main-nav .lang-toggle { background: rgba(255,255,255,.14) !important; color: #fff !important; border-color: transparent !important; }
+#main-nav .navbar-toggler { border-color: rgba(255,255,255,.45); }
+#main-nav .navbar-toggler-icon { filter: invert(1); }
+
+.hec-logo { --hec-spring: linear(0, .25 7%, .69 18%, .95 28%, 1.06 38%, 1.07 46%, 1.03 58%, .99 75%, 1);
+  position: relative; display: inline-block; height: 50px; aspect-ratio: 274 / 240; flex: none; }
+.hec-logo > i { position: absolute; inset: 0; background: url(img/logo.png) center / contain no-repeat; }
+.hec-logo .hec-book { clip-path: polygon(27% 15%, 73% 15%, 73% 45%, 27% 45%); transform-origin: 50% 45%; animation: hec-unfold .9s var(--hec-spring) .05s both; }
+.hec-logo .hec-letters { clip-path: polygon(0 44%, 100% 44%, 100% 77%, 0 77%); animation: hec-rise .7s var(--hec-spring) .35s both; }
+.hec-logo .hec-swoosh { clip-path: polygon(0 74%, 100% 74%, 100% 100%, 0 100%);
+  -webkit-mask: linear-gradient(90deg, #000 var(--hec-x), transparent calc(var(--hec-x) + 8%)); mask: linear-gradient(90deg, #000 var(--hec-x), transparent calc(var(--hec-x) + 8%));
+  animation: hec-wipe .8s cubic-bezier(.3,0,.2,1) .6s both; }
+.hec-logo .hec-motto { clip-path: polygon(0 0, 100% 0, 100% 74%, 73% 74%, 73% 15%, 27% 15%, 27% 74%, 0 74%);
+  -webkit-mask: conic-gradient(from 230deg at 50% 60%, #000 var(--hec-a), transparent 0); mask: conic-gradient(from 230deg at 50% 60%, #000 var(--hec-a), transparent 0);
+  animation: hec-turn 1s cubic-bezier(.4,0,.2,1) .5s both; }
+.hec-logo .hec-glint { background: linear-gradient(105deg, transparent calc(var(--hec-x) - 12%), rgba(255,255,255,.95) var(--hec-x), transparent calc(var(--hec-x) + 12%));
+  -webkit-mask: url(img/logo.png) center / contain no-repeat; mask: url(img/logo.png) center / contain no-repeat;
+  mix-blend-mode: screen; pointer-events: none; animation: hec-sweep 1.1s cubic-bezier(.4,0,.2,1) 1.4s both, hec-sweep 1.1s cubic-bezier(.4,0,.2,1) 8s infinite; }
+.navbar-brand:hover .hec-glint, .navbar-brand:focus-visible .hec-glint { animation: hec-sweep .9s cubic-bezier(.4,0,.2,1) both; }
+
+@keyframes hec-unfold { from { opacity: 0; transform: scaleX(.05) translateY(8%); } 30% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes hec-rise { from { opacity: 0; transform: translateY(14%); filter: blur(2px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes hec-wipe { from { --hec-x: -10%; } to { --hec-x: 105%; } }
+@keyframes hec-turn { from { --hec-a: 0deg; } to { --hec-a: 362deg; } }
+@keyframes hec-sweep { from { --hec-x: -30%; } to { --hec-x: 130%; } }
+
+@media (max-width: 991.98px) { .hec-logo { height: 44px; } }
+@media (prefers-reduced-motion: reduce) {
+  .hec-logo > i { animation: none !important; -webkit-mask: none !important; mask: none !important; }
+  .hec-logo .hec-glint { display: none; }
+}

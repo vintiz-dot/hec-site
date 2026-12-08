@@ -17,6 +17,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const footPh = document.getElementById('footer-placeholder');
 
     if (navPh) {
+      if (!document.querySelector('link[href="assets/hec-nav.css"]')) {
+        const css = document.createElement('link');
+        css.rel = 'stylesheet'; css.href = 'assets/hec-nav.css';
+        document.head.appendChild(css);
+      }
       try {
         const response = await fetch('assets/partials/navbar.html');
         if (response.ok) navPh.innerHTML = await response.text();
