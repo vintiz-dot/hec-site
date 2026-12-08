@@ -8,8 +8,44 @@
  * Admin > People > Website sign-ups.
  *
  *   HEC_SIGNUPS.send({ kind: 'camp' | 'enquiry', phone, ... })  -> Promise, rejects with err.busy for the rate limit
+ *
+ * It also remembers, for 30 days, what first brought the parent here, and sends it as "source" (Admin shows it as
+ * "Came from"). Ad and share links carry ?src=<channel>-<version>, e.g. ?src=fb-a, ?src=gg-search, ?src=ref-lan.
+ * Without a tag: fbclid -> "facebook", gclid -> "google-ads", else the site they came from ("web:google.com").
+ * A tagged visit replaces an older untagged one, so a paid click is never hidden behind an earlier Google visit.
  */
 window.HEC_SIGNUPS = (function () {
+  var SRC_KEY = 'hec_src', SRC_DAYS = 30;
+
+  function readSource() {
+    try {
+      var v = JSON.parse(localStorage.getItem(SRC_KEY) || 'null');
+      if (v && v.s && Date.now() - v.t < SRC_DAYS * 864e5) return v;
+    } catch (e) { /* storage off or bad value */ }
+    return null;
+  }
+
+  // Runs once per page view, as soon as this file loads.
+  (function noteSource() {
+    var q, tagged = null, untagged = null;
+    try { q = new URLSearchParams(location.search); } catch (e) { return; }
+    var tag = q.get('src') || q.get('utm_source');
+    if (tag) tagged = (tag + (q.get('utm_content') ? '-' + q.get('utm_content') : '')).toLowerCase();
+    else if (q.get('fbclid')) tagged = 'facebook';
+    else if (q.get('gclid') || q.get('gbraid') || q.get('wbraid')) tagged = 'google-ads';
+    else if (document.referrer) {
+      try {
+        var host = new URL(document.referrer).hostname.replace(/^www\./, '');
+        if (host && host !== location.hostname.replace(/^www\./, '')) untagged = 'web:' + host;
+      } catch (e) { /* not a URL */ }
+    }
+    var next = tagged || untagged;
+    if (!next) return;
+    var old = readSource();
+    if (old && !(tagged && !old.tagged)) return; // keep the first visit, unless a tagged one follows an untagged one
+    try { localStorage.setItem(SRC_KEY, JSON.stringify({ s: next.replace(/[^a-z0-9.:_-]/g, '').slice(0, 80), t: Date.now(), tagged: !!tagged })); } catch (e) { /* storage off */ }
+  })();
+
   var ENDPOINT = 'https://aswgmbefikhsnhogtryv.supabase.co/rest/v1/website_signups';
   // Public by design (role "anon"), the same key the app ships to every browser.
   var KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFzd2dtYmVmaWtoc25ob2d0cnl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc3MzQwNTYsImV4cCI6MjA5MzMxMDA1Nn0.ELWucKWBlB-SSW5XfewHiNeHWpIkzHe2W_gQYlJc2Gw';
@@ -24,7 +60,7 @@ window.HEC_SIGNUPS = (function () {
     return t ? t.slice(0, max) : null;
   }
 
-  async function send(row) {
+  function send(row) {
     var body = {
       kind: row.kind,
       camp_year: row.camp_year || null,
@@ -40,6 +76,16 @@ window.HEC_SIGNUPS = (function () {
       lang: row.lang || lang(),
       page: location.pathname.slice(0, 200)
     };
+    var src = readSource();
+    if (src) body.source = src.s;
+    return post(body).catch(function (err) {
+      // Until the app has the "source" column, send the form without it rather than lose the parent.
+      if (body.source !== undefined && /source/.test(err.message || '')) { delete body.source; return post(body); }
+      throw err;
+    });
+  }
+
+  async function post(body) {
     var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
     var res;
