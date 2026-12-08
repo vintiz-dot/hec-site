@@ -328,3 +328,8 @@ html:lang(vi) .dock{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 32px)}
 @media (prefers-reduced-transparency:reduce){.nav.solid,.dock{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}.bub{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}}
 .privacy .stars{color:#e0a800;letter-spacing:1px}
 .hero h1 .eyebrow{display:block;font:700 14px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
+
+/* Yellow logo on the dark hero; dark gold once the nav turns light (1.4:1 vs 5.3:1 on white) */
+.brand .logo-g{display:none}
+.nav.solid .brand .logo-y{display:none}.nav.solid .brand .logo-g{display:inline}
+@media (prefers-color-scheme:dark){.nav.solid .brand .logo-y{display:inline}.nav.solid .brand .logo-g{display:none}}
