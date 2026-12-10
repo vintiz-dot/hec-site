@@ -6,8 +6,8 @@
  * string in Vietnamese from assets/translations.js, the same substitution
  * language.js makes in the browser, so search engines read Vietnamese without
  * running JavaScript. It also sets <html lang="vi">, points the canonical
- * and og:url at index-vn.html, and links the program cards to the Vietnamese
- * course pages.
+ * and og:url at index-vn.html, links the program cards to the Vietnamese
+ * course pages, and points the language switch back at the English homepage.
  *
  * Re-run it after editing index.html or assets/translations.js:
  *
@@ -170,6 +170,10 @@ export function buildVietnamese(indexHtml, translations) {
     (link, before, page, after) => page.endsWith('-vn') ? link : before + page + '-vn' + after);
   html = html.replace(/(<a\b[^>]*?\shref=")(blog\/[\w-]+\.html)/g,
     (link, before, page) => before + (BLOG_TWINS[page] || page));
+  // The language switch links back to the English homepage, as a plain link
+  // that works (and that search engines can follow) without JavaScript
+  html = replaceOnce(html, '<a class="lang-toggle" href="index-vn.html" role="button" aria-label="Switch language">VN</a>',
+                           '<a class="lang-toggle" href="./" role="button" aria-label="Switch language">EN</a>');
   const eol = html.includes('\r\n') ? '\r\n' : '\n';
   html = html.replace(/^<!doctype html>\r?\n/i, doctype => doctype + BANNER.replace(/\n/g, eol) + eol);
   if (!html.includes(BANNER.slice(0, 20))) throw new Error('index.html must start with <!doctype html>');

@@ -52,6 +52,14 @@ const HEC_I18N = (function () {
     return path.endsWith('-vn.html') ? 'vi' : 'en';
   }
 
+  // File name to link to. The English homepage is linked as the site root
+  // ('' after the directory), never as index.html: both addresses show the
+  // same page, and search engines should only ever be sent to one of them.
+  function fileName(path) {
+    const name = path.slice(path.lastIndexOf('/') + 1);
+    return name === 'index.html' ? '' : name;
+  }
+
   /* ── Determine language ──────────────────────────────────── */
   function storedLang() {
     try {
@@ -96,6 +104,8 @@ const HEC_I18N = (function () {
   function localizeLinks(lang) {
     const here = sitePath(location.href);
     document.querySelectorAll('a[href]').forEach(a => {
+      // The language switch already points at the other language's page
+      if (a.classList.contains('lang-toggle')) return;
       const href = a.getAttribute('href');
       const path = sitePath(href);
       if (!path || path === here || pathLang(path) === lang) return;
@@ -103,7 +113,7 @@ const HEC_I18N = (function () {
       if (!target) return;
       // Swap the file name only, keeping the link's directory, query and hash
       const [, dir = '', , rest] = href.match(/^([^?#]*\/)?([^/?#]*)(.*)$/);
-      a.setAttribute('href', dir + target.slice(target.lastIndexOf('/') + 1) + rest);
+      a.setAttribute('href', (dir || './') + fileName(target) + rest);
     });
   }
 
@@ -168,7 +178,8 @@ const HEC_I18N = (function () {
     const path = sitePath(location.href);
     const target = path && pathLang(path) !== next && counterpart(path, next);
     if (target) {
-      window.location.href = new URL(target, ROOT).href + window.location.hash;
+      const dir = target.slice(0, target.lastIndexOf('/') + 1);
+      window.location.href = new URL(dir + fileName(target), ROOT).href + window.location.hash;
     } else {
       applyTranslations(next);
     }

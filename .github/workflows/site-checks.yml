@@ -1,0 +1,29 @@
+# Checks that the generated files match the pages, on every pull request and
+# on main. Nothing here deploys: GitHub Pages publishes main by itself.
+#
+# If a check fails, run the script it names (without --check) and commit the result.
+name: Site checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Vietnamese homepage matches index.html
+        run: node tools/build-vi.mjs --check
+      - name: Summer camp page matches its translations
+        run: node tools/check-camp27.mjs
+      - name: Sitemap matches the pages; links and language pairs are sound
+        run: node tools/build-sitemap.mjs --check
