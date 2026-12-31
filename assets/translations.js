@@ -986,6 +986,10 @@ const HEC_TRANSLATIONS = {
     vi: "Số 25, ngõ 242 Láng, Đống Đa" },
   "h.foot.follow": { en: "Follow",
     vi: "Theo dõi" },
+  "foot.privacy": { en: "Privacy Policy",
+    vi: "Chính sách quyền riêng tư" },
+  "foot.terms": { en: "Terms of Service",
+    vi: "Điều khoản sử dụng" },
   "h.dock.trial": { en: "Free trial class",
     vi: "Học thử miễn phí" },
 };

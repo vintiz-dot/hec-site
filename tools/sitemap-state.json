@@ -1,11 +1,11 @@
 {
   "https://hanoienglish.com/": {
-    "lastmod": "2026-12-08",
-    "words": "0aac70d31149bdf1"
+    "lastmod": "2026-12-31",
+    "words": "8d291cbb70a47f88"
   },
   "https://hanoienglish.com/index-vn.html": {
-    "lastmod": "2026-12-10",
-    "words": "259e6802abb3c350"
+    "lastmod": "2026-12-31",
+    "words": "3243fe7f8e4c7b73"
   },
   "https://hanoienglish.com/robotics.html": {
     "lastmod": "2026-10-26",
@@ -110,5 +110,13 @@
   "https://hanoienglish.com/courses/venus.html": {
     "lastmod": "2026-12-08",
     "words": "993f94edd63c8c9c"
+  },
+  "https://hanoienglish.com/privacy/": {
+    "lastmod": "2026-12-31",
+    "words": "6b72384524802792"
+  },
+  "https://hanoienglish.com/terms/": {
+    "lastmod": "2026-12-14",
+    "words": "1eafe5149896d382"
   }
 }
