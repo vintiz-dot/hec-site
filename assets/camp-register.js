@@ -296,7 +296,7 @@
 
   document.getElementById('cf-again').addEventListener('click', function () {
     form.reset();
-    list.innerHTML = '';
+    list.replaceChildren();
     tried = false;
     addChild(null, false);
     done.hidden = true;
