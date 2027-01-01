@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /pages-src/
+Disallow: /kb/
+Disallow: /.claude/
 
 Sitemap: https://hanoienglish.com/sitemap.xml

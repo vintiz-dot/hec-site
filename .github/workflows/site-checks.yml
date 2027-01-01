@@ -33,3 +33,5 @@ jobs:
         run: node tools/build-sitemap.mjs --check
       - name: Every sitemap page has its content and links in the HTML (no JavaScript)
         run: node tools/check-render.mjs
+      - name: kb/site-structure.md lists every page
+        run: node tools/build-kb-structure.mjs --check
