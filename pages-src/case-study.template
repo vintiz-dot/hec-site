@@ -1,0 +1,33 @@
+<!--page {
+  "out": "stories/FIRSTNAME.html",
+  "title": "How FIRSTNAME ... | Happy English Club story",
+  "description": "One or two sentences: who, starting point, what changed, over how long.",
+  "h1": "How FIRSTNAME ...",
+  "kicker": "Student story",
+  "dek": "One line: the change, in the family's words if possible.",
+  "crumb": "FIRSTNAME",
+  "parent": ["Classes", "programs.html"]
+} -->
+<!-- CASE-STUDY TEMPLATE. Not built: build-pages.mjs only reads *.en.part and *.vi.part.
+     To publish a story, copy this file to pages-src/story-FIRSTNAME.en.part and .vi.part
+     (out: "stories/FIRSTNAME.html" and "stories/FIRSTNAME-vn.html"), fill it in, and link it from programs.
+     TODO(Victor): a case study needs, from you:
+       1. The family's written agreement to publish (keep it; do not put it on the page).
+       2. A first name or nickname only. No full name, school, class list or photo of the child.
+       3. The starting point, with evidence: placement result, age/grade, what the child could and couldn't do.
+       4. What the child did at HEC: class(es), how long, anything specific (a project, a presentation).
+       5. The result, with evidence: end-of-level criteria met, a Cambridge result, school feedback, a writing sample.
+       6. A short quote from the parent (and the child, if they agree), in their own words; say if it is translated.
+     Never invent or round up a result. -->
+
+  <h2 id="start">Where FIRSTNAME started</h2>
+  <p>Age or grade, the class they were placed in, and what the placement check showed.</p>
+
+  <h2 id="hec">What FIRSTNAME did at HEC</h2>
+  <p>Class(es), how long, and what they worked on.</p>
+
+  <h2 id="result">What changed</h2>
+  <p>The result, with its evidence.</p>
+
+  <h2 id="family">In the family's words</h2>
+  <blockquote class="blockquote"><p>"…"</p><footer class="blockquote-footer">FIRSTNAME's parent (translated from Vietnamese, if so)</footer></blockquote>

@@ -1,0 +1,58 @@
+<!--page {
+  "out": "compare-vn.html",
+  "title": "Cách chọn trung tâm tiếng Anh cho con ở Đống Đa, Hà Nội: 6 câu hỏi | HEC",
+  "description": "Cách chọn trung tâm tiếng Anh cho con ở Đống Đa, Hà Nội: sáu câu nên hỏi mọi trung tâm, và HEC so với trung tâm giao tiếp, chuỗi lớn, gia sư và ứng dụng học tiếng Anh.",
+  "h1": "Cách chọn trung tâm tiếng Anh ở Đống Đa",
+  "kicker": "Cẩm nang phụ huynh · Chọn trung tâm",
+  "dek": "Hãy so sánh chương trình, đừng so sánh thương hiệu. Sáu câu hỏi giúp bố mẹ kiểm tra bất kỳ trung tâm nào trước khi đóng tiền, và bảng dưới cho thấy HEC khác các loại hình phổ biến thế nào.",
+  "crumb": "Chọn trung tâm"
+} -->
+<!-- Chỉ so sánh với LOẠI HÌNH, không nêu tên trung tâm nào (quy định về quảng cáo so sánh ở Việt Nam). -->
+
+  <div class="box box-disclosure">
+    <strong>Lưu ý:</strong> bài viết do Happy English Club (HEC) thực hiện. Các cột còn lại mô tả những loại hình lớp tiếng Anh phổ biến, không nói về trung tâm cụ thể nào; mọi thông tin về HEC bố mẹ đều có thể kiểm chứng trực tiếp tại lớp học.
+  </div>
+
+  <h2 id="questions">Sáu câu nên hỏi mọi trung tâm</h2>
+
+  <h3 id="q1">1. Chương trình dạy con dùng tiếng Anh (ELA) hay học thuộc tiếng Anh (ESL)?</h3>
+  <p>Lớp ESL dạy con về tiếng Anh: danh sách từ, quy tắc ngữ pháp, hội thoại mẫu. Lớp ELA (Ngữ văn tiếng Anh) dạy con dùng tiếng Anh như học sinh Mỹ: đọc văn bản thật, viết đoạn văn theo nhiều thể loại, thảo luận và thuyết trình có dẫn chứng. <strong>Tại HEC:</strong> ELA theo chuẩn Common Core Mỹ, bám theo các cấp độ Cambridge tương ứng khung CEFR.</p>
+
+  <h3 id="q2">2. Sĩ số tối đa là bao nhiêu, bằng một con số cụ thể?</h3>
+  <p>Trung tâm nào cũng nói "lớp nhỏ"; hãy hỏi con số. Chia đều, một buổi 90 phút cho mỗi em khoảng 7,5 phút trong lớp 12 em, nhưng chỉ khoảng 4,5 phút trong lớp 20 em. <strong>Tại HEC:</strong> tối đa 12 bạn, công bố trên trang của từng lớp.</p>
+
+  <h3 id="q3">3. Ai thực sự đứng lớp, và có phải giáo viên được đào tạo không?</h3>
+  <p>Giọng bản xứ không đồng nghĩa với kỹ năng giảng dạy. Hãy hỏi giáo viên có bằng cấp sư phạm gì, có dạy lớp của con suốt khóa không, và lớp có trợ giảng không. <strong>Tại HEC:</strong> giáo viên có giấy phép giảng dạy của Washington, D.C. (Hoa Kỳ), cùng trợ giảng người nước ngoài và người Việt tốt nghiệp chuyên ngành tiếng Anh hoặc sư phạm; xem <a href="teachers-vn.html">giáo viên</a>.</p>
+
+  <h3 id="q4">4. Chương trình theo chuẩn nào, mục tiêu có đo được không?</h3>
+  <p>Giáo trình quốc tế là khởi đầu tốt. Hãy hỏi chương trình theo chuẩn nào (Common Core, CEFR, Cambridge) và mục tiêu cụ thể cho từng cấp độ, ví dụ "đọc 70–90 từ mỗi phút với độ chính xác 95%" thay vì "tiến bộ rõ rệt". <strong>Tại HEC:</strong> mỗi cấp độ công bố tiêu chí hoàn thành trên trang của lớp; trung tâm được Sở GD&amp;ĐT Hà Nội cấp phép.</p>
+
+  <h3 id="q5">5. Đóng theo buổi hay đóng trước cả khóa? Có phí ẩn không?</h3>
+  <p>Quy mọi mức giá ra học phí cho mỗi giờ học, rồi hỏi phải đóng trước cả khóa hay đóng theo tháng, nếu tạm nghỉ thì sao, và có phí sách hay phí thi không. <strong>Tại HEC:</strong> 210.000₫ một buổi 90 phút (khoảng 140.000₫ một giờ), thu hằng tháng theo số buổi đã học, không đóng trước, hiện chưa thu phí sách; xem <a href="fees-vn.html">học phí</a>.</p>
+
+  <h3 id="q6">6. Làm sao biết con có tiến bộ?</h3>
+  <p>Hỏi về bài kiểm tra đầu vào và đầu ra, báo cáo định kỳ và bài làm thật của con. Trung tâm tự tin vào cách dạy sẽ mời bố mẹ dự giờ. <strong>Tại HEC:</strong> báo cáo tiến bộ hằng tháng, cập nhật qua Zalo, cổng phụ huynh và bố mẹ luôn được mời đến dự lớp.</p>
+
+  <div class="box box-note">
+    <div class="box-title">Mẹo cho buổi học thử</div>
+    <p class="mb-0">Quan sát bất kỳ 10 phút nào và đếm: con được nói bao nhiêu lần? Con có được gọi tên, được sửa lỗi, được hỏi "tại sao" không? Con số đó nói nhiều hơn mọi tờ rơi.</p>
+  </div>
+
+  <h2 id="table">HEC so với các loại hình phổ biến</h2>
+  <div class="table-wrap">
+    <table class="blog-table">
+      <thead><tr><th scope="col">Tiêu chí</th><th scope="col">HEC (ELA, lớp nhỏ)</th><th scope="col">Trung tâm tiếng Anh giao tiếp (ESL)</th><th scope="col">Chuỗi trung tâm lớn</th><th scope="col">Gia sư tại nhà</th><th scope="col">Ứng dụng và khóa học online</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Chương trình</th><td class="is-hec-cell">ELA theo Common Core; cấp độ Cambridge tương ứng CEFR</td><td>Giao tiếp theo chủ đề: từ vựng, mẫu câu</td><td>Một giáo trình chung cho cả chuỗi</td><td>Tùy gia sư; thường theo sách giáo khoa ở trường</td><td>Từ vựng, phát âm, bài tập ngắn</td></tr>
+        <tr><th scope="row">Người dạy</th><td class="is-hec-cell">Giáo viên có giấy phép giảng dạy của Mỹ, cùng trợ giảng người nước ngoài và người Việt</td><td>Tùy nơi; hãy hỏi ai dạy suốt khóa</td><td>Tùy cơ sở và lớp</td><td>Một người; bằng cấp rất khác nhau</td><td>Không có giáo viên trực tiếp</td></tr>
+        <tr><th scope="row">Sĩ số</th><td class="is-hec-cell">Tối đa 12, công bố rõ</td><td>Nhiều nơi không công bố con số</td><td>Thường chỉ nói "lớp nhỏ"</td><td>Một kèm một hoặc nhóm nhỏ</td><td>Không áp dụng</td></tr>
+        <tr><th scope="row">Trên lớp</th><td class="is-hec-cell">Đọc văn bản thật, viết đoạn văn, tranh biện, thuyết trình</td><td>Học từ, luyện mẫu câu, chơi trò chơi</td><td>Tùy chương trình</td><td>Thường làm phiếu bài tập và luyện đề</td><td>Bài tập cá nhân trên màn hình</td></tr>
+        <tr><th scope="row">Học phí</th><td class="is-hec-cell">210.000₫ một buổi, công bố rõ, thu theo số buổi đã học</td><td>Thường báo khi tư vấn, đóng theo khóa</td><td>Thường không công bố; đóng theo khóa hoặc trả góp</td><td>Theo giờ, thỏa thuận</td><td>Thuê bao, chi phí thấp</td></tr>
+        <tr><th scope="row">Theo dõi tiến bộ</th><td class="is-hec-cell">Tiêu chí đo được, báo cáo hằng tháng, mời dự giờ</td><td>Tùy nơi; hãy hỏi cụ thể</td><td>Thường kiểm tra định kỳ</td><td>Tùy gia sư</td><td>Điểm trong ứng dụng</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">Các cột ngoài HEC mô tả mô hình phổ biến, không nói về trung tâm cụ thể nào; từng nơi có thể khác. Hãy dùng sáu câu hỏi trên để hỏi trực tiếp.</p>
+
+  <h2 id="which">Loại hình nào hợp với con?</h2>
+  <p>Nếu mục tiêu là để con đọc, viết và suy nghĩ bằng tiếng Anh, để tiếng Anh ở trường nhẹ nhàng hơn và cánh cửa trường quốc tế vẫn rộng mở, hãy tìm chương trình ELA có công bố sĩ số và giáo viên được đào tạo. Nếu chủ yếu muốn bé nhỏ được luyện nói, lớp giao tiếp có thể là bước khởi đầu; gia sư có thể giúp một môn cụ thể ở trường; ứng dụng hữu ích để luyện thêm từ vựng giữa các buổi học. Chi tiết hơn, kèm học phí và lộ trình theo độ tuổi, có trong bài <a href="blog/trung-tam-tieng-anh-cho-tre-em-dong-da.html">chọn trung tâm tiếng Anh cho trẻ em ở Đống Đa</a>.</p>

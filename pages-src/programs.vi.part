@@ -1,0 +1,48 @@
+<!--page {
+  "out": "programs-vn.html",
+  "title": "Lớp tiếng Anh cho trẻ em tại Đống Đa, Hà Nội theo độ tuổi và mục tiêu | HEC",
+  "description": "Tất cả các lớp của Happy English Club theo độ tuổi và mục tiêu: tiếng Anh mầm non từ 4 tuổi, ELA tiểu học và lớp 6, Cambridge, thi vào lớp 6, Toán bằng tiếng Anh, IELTS, trại hè, robotics.",
+  "h1": "Các lớp theo độ tuổi và mục tiêu",
+  "kicker": "Happy English Club · Lớp học",
+  "dek": "Một lộ trình Ngữ văn tiếng Anh (ELA) từ 4 tuổi đến lớp 12, cùng IELTS, Toán bằng tiếng Anh, trại hè và STEAM. Lớp nào cũng tối đa 12 bạn và có kiểm tra xếp lớp miễn phí.",
+  "crumb": "Lớp học"
+} -->
+
+  <h2 id="path">Lộ trình ELA, từng lớp một</h2>
+  <p>HEC xếp lớp theo trình độ bằng bài kiểm tra miễn phí, không chỉ theo tuổi. Danh sách lớp trên <a href="index-vn.html#programs">trang chủ</a> cho biết ngày giờ học và số chỗ còn trống hiện tại của từng lớp.</p>
+  <div class="table-wrap">
+    <table class="blog-table compact">
+      <thead><tr><th scope="col">Lớp</th><th scope="col">Dành cho</th><th scope="col">Giáo trình</th><th scope="col">Buổi học</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="courses/mars-vn.html">Mars</a></th><td>Mầm non, từ 4 tuổi: chữ cái, âm, những câu đầu tiên</td><td>National Geographic Look Starter</td><td>90 phút, 2 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/venus-vn.html">Venus</a></th><td>Sau Mars: đọc trôi chảy và đoạn văn đầu tiên</td><td>National Geographic Look 1</td><td>90 phút, 2 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/neptune-vn.html">Neptune</a></th><td>Sau Venus: đọc văn bản thông tin, viết đoạn văn có dẫn chứng</td><td>National Geographic Look 2</td><td>90 phút, 2 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/jupiter-vn.html">Jupiter</a></th><td>Học sinh lớp 3–4 có nền tốt, muốn được thử thách; A2 Flyers, A2 Key</td><td>Reach Higher</td><td>90 phút, 2 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/sky1-vn.html">SKY 1</a></th><td>Học sinh lớp 5–6 có nền tốt; thi vào lớp 6, KET, PET</td><td>Oxford Discover</td><td>90 phút, 2 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/sanrio-vn.html">Sanrio Grade 6</a></th><td>Viết học thuật và ngữ pháp cho học sinh lớp 6</td><td>Oxford Discover</td><td>2 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/mercury-vn.html">Mercury</a></th><td>Toán Cambridge dạy bằng tiếng Anh</td><td>Toán Cambridge</td><td>90 phút, 1 buổi/tuần</td></tr>
+        <tr><th scope="row"><a href="courses/sun-vn.html">Sun</a></th><td>IELTS cho học sinh THPT, lớp 10–12</td><td>Giáo trình IELTS của HEC</td><td>120 phút, 1 buổi/tuần</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">210.000₫ một buổi 90 phút và 260.000₫ một buổi IELTS 120 phút, thu hằng tháng theo số buổi đã học. Xem <a href="fees-vn.html">học phí</a>.</p>
+
+  <h2 id="goals">Tìm lớp theo mục tiêu</h2>
+  <ul>
+    <li><a href="english-for-kids-age-4-6-vn.html">Tiếng Anh cho trẻ 4–6 tuổi ở Đống Đa</a>: khởi đầu với đọc và nói.</li>
+    <li><a href="ela-for-international-school-vn.html">ELA cho con chuẩn bị vào trường quốc tế hoặc đi du học</a>.</li>
+    <li><a href="grade-6-entrance-english-vn.html">Tiếng Anh cho kỳ thi đánh giá năng lực vào lớp 6 ở Hà Nội</a>.</li>
+    <li><a href="ielts-for-high-school-vn.html">IELTS cho học sinh THPT (lớp 10–12)</a>.</li>
+    <li><a href="english-for-international-families-vn.html">Lớp tiếng Anh cho con của các gia đình quốc tế ở Hà Nội</a>.</li>
+    <li><a href="summer-camp-for-working-parents-vn.html">Trại hè tiếng Anh cả ngày cho bố mẹ đi làm</a>.</li>
+  </ul>
+
+  <h2 id="more">Ngoài các lớp trong năm</h2>
+  <ul>
+    <li><a href="summer-camp.html">Trại hè 2027</a>: từ 7/6 đến 31/7/2027, thứ Hai đến thứ Sáu 08:00–17:00, lớp 1 đến lớp 8.</li>
+    <li><a href="robotics.html">STEAM &amp; Robotics</a>: thiết kế, lắp ráp, lập trình và thuyết trình bằng tiếng Anh, tối đa 12 bạn.</li>
+    <li>CLB đọc sách thứ Bảy: miễn phí cho mọi lứa tuổi, 14:00–16:00, đến lúc nào cũng được.</li>
+  </ul>
+
+  <h2 id="choose">Chưa biết chọn lớp nào?</h2>
+  <p>Đăng ký kiểm tra xếp lớp và học thử miễn phí, HEC sẽ đề xuất lớp phù hợp; xem <a href="how-to-join-vn.html">cách đăng ký</a>. Đang cân nhắc giữa các trung tâm? Đọc <a href="compare-vn.html">cách chọn trung tâm tiếng Anh ở Đống Đa</a>.</p>
