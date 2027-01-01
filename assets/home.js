@@ -18,7 +18,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var vi = function () { return R.lang.toLowerCase().indexOf('vi') === 0; };
 
-  var API = 'https://aswgmbefikhsnhogtryv.supabase.co/rest/v1/rpc/website_classes';
+  var API = 'https://user.hanoienglish.com/sb/rest/v1/rpc/website_classes';
   // Public by design (role "anon"), the same key as assets/signups.js.
   var KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFzd2dtYmVmaWtoc25ob2d0cnl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc3MzQwNTYsImV4cCI6MjA5MzMxMDA1Nn0.ELWucKWBlB-SSW5XfewHiNeHWpIkzHe2W_gQYlJc2Gw';
   var SNAP = [
