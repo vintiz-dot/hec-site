@@ -1,0 +1,21 @@
+<!--page {
+  "out": "teachers-vn.html",
+  "title": "Giáo viên | Happy English Club, Đống Đa, Hà Nội",
+  "description": "Ai dạy tại Happy English Club: người sáng lập Victor Moronu, giáo viên trung học có giấy phép giảng dạy của Mỹ, cùng trợ giảng người nước ngoài và người Việt tốt nghiệp chuyên ngành tiếng Anh hoặc sư phạm.",
+  "h1": "Giáo viên của HEC",
+  "kicker": "Happy English Club · Giáo viên",
+  "dek": "Lớp nào cũng do giáo viên có giấy phép giảng dạy đứng lớp, và nhóm nhỏ nào cũng có người hỗ trợ.",
+  "crumb": "Giáo viên",
+  "parent": ["Về HEC", "about-vn.html"]
+} -->
+<!-- Bản tiếng Việt của teachers.en.part; TODO(Victor) ở bản tiếng Anh. -->
+
+  <h2 id="victor">Thầy Victor Moronu, người sáng lập và giáo viên chính</h2>
+  <p>Thầy Victor thành lập Happy English Club và trực tiếp đứng lớp. Thầy là giáo viên trung học có giấy phép giảng dạy của Mỹ, hoàn thành chương trình đào tạo giáo viên TEACH-NOW của Đại học Moreland, và có giấy phép giảng dạy do Washington, D.C. (Hoa Kỳ) cấp. Trước khi theo nghề giáo, thầy được đào tạo làm kỹ sư: thầy có bằng kỹ sư cơ khí của Đại học Nigeria, cùng bằng thạc sĩ và chứng chỉ TEFL. Thầy có khoảng 10 năm kinh nghiệm giảng dạy, trong đó có dạy Toán và luyện thi SAT.</p>
+  <p>Điều đó thể hiện rõ trong lớp học: Ngữ văn tiếng Anh ở các lớp trong năm, chấm Writing và Speaking theo tiêu chí band IELTS ở lớp Sun, và lớp STEAM &amp; Robotics do một kỹ sư chuyển sang nghề giáo đứng lớp. <a href="teachers/victor-moronu-vn.html">Xem hồ sơ đầy đủ của thầy Victor</a>.</p>
+
+  <h2 id="assistants">Trợ giảng</h2>
+  <p>Cùng thầy Victor là các trợ giảng người nước ngoài và người Việt tốt nghiệp chuyên ngành tiếng Anh hoặc sư phạm. Mỗi lớp tối đa 12 bạn, nên nhóm nhỏ nào cũng có người hỗ trợ khi thảo luận, viết bài và thuyết trình, và bài làm, phát âm của con được sửa thường xuyên hơn.</p>
+
+  <h2 id="meet">Gặp thầy cô</h2>
+  <p>Cách dễ nhất để gặp thầy cô là buổi học thử miễn phí, hoặc CLB đọc sách miễn phí chiều thứ Bảy từ 14:00 đến 16:00. Bố mẹ cũng có thể xem các buổi học không kịch bản trên <a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">kênh YouTube</a> của HEC. Xem <a href="how-to-join-vn.html">cách đăng ký</a>.</p>

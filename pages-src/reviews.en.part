@@ -1,0 +1,43 @@
+<!--page {
+  "out": "reviews.html",
+  "title": "Reviews of Happy English Club from Parents | HEC, Đống Đa, Hanoi",
+  "description": "What parents say about Happy English Club in Đống Đa, Hanoi: 5.0 from 47 parent reviews on KiddiHub, quotes from families, and unscripted videos of our students.",
+  "h1": "What parents say about HEC",
+  "kicker": "Happy English Club · Reviews",
+  "dek": "★5.0 from 47 parent reviews on KiddiHub. Here is what families say most often, a few of their words, and where to read every review.",
+  "crumb": "Reviews",
+  "parent": ["About", "about.html"]
+} -->
+<!-- Reviews are quoted from KiddiHub as already shown on the home page (translated from Vietnamese).
+     No star-rating markup here: Google does not allow review snippets for reviews a business publishes about itself.
+     TODO(Victor): more reviews you would like quoted (with the parent's agreement), and any reviews on Google or Facebook to link. -->
+
+  <div class="box box-tldr">
+    <div class="box-title">In short</div>
+    <p class="mb-0">Parents rate HEC <strong>5.0 from 47 reviews on KiddiHub</strong>. The reviews quoted here mention three things: children who love their teachers, teaching quality that belies the centre's small size, and progress parents notice within a couple of months, with schoolwork getting easier. <a href="https://kiddihub.com/hanoihappyenglish" target="_blank" rel="noopener">Read all the reviews on KiddiHub</a>.</p>
+  </div>
+
+  <h2 id="parents">In parents' words</h2>
+  <p>These reviews were written in Vietnamese on KiddiHub; the English is our translation.</p>
+  <blockquote class="blockquote">
+    <p>"After 2 months in Teacher Victor's class, my child improved remarkably. Schoolwork became easy, and we no longer have to tutor at home."</p>
+    <footer class="blockquote-footer">Thai Td, parent, KiddiHub</footer>
+  </blockquote>
+  <blockquote class="blockquote">
+    <p>"My child adores the teachers here. Every time we pass the alley, my child calls out 'Teacher!'"</p>
+    <footer class="blockquote-footer">Thu Nguyệt, parent, KiddiHub</footer>
+  </blockquote>
+  <blockquote class="blockquote">
+    <p>"Very happy with the teachers and the teaching method. The center is small, but the quality is very good."</p>
+    <footer class="blockquote-footer">Uyên, parent, KiddiHub</footer>
+  </blockquote>
+
+  <h2 id="watch">Watch the children instead</h2>
+  <p>Reviews tell you what parents think; lessons show you what children can do. Our lessons are filmed without a script:</p>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=m5CjfPfaZRQ" target="_blank" rel="noopener">Grade 4 students debate</a>: forming a position, listening, answering back.</li>
+    <li><a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">Our YouTube channel</a>: more lessons and Summer Camp 2026 interviews in the children's own words.</li>
+  </ul>
+
+  <h2 id="check">Check for yourself</h2>
+  <p>The fairest test of any centre is a lesson. The placement check and trial class at HEC are free, you are welcome to visit the classroom, and you can ask us anything on Zalo (0975 679 889). See <a href="how-to-join.html">how to join</a> and <a href="faq.html">questions parents ask</a>.</p>

@@ -1,0 +1,22 @@
+<!--page {
+  "out": "teachers.html",
+  "title": "Our Teachers | Happy English Club, Đống Đa, Hanoi",
+  "description": "Who teaches at Happy English Club: founder Victor Moronu, a licensed US secondary school educator, with foreign and Vietnamese teaching assistants holding degrees in English or education.",
+  "h1": "Our teachers",
+  "kicker": "Happy English Club · Teachers",
+  "dek": "Every class is led by a licensed teacher, and every small group has an adult supporting it.",
+  "crumb": "Teachers",
+  "parent": ["About", "about.html"]
+} -->
+<!-- TODO(Victor): send the profiles of the other teachers and teaching assistants you want listed
+     (name, role, qualifications, optional photo). Nobody is added without your go-ahead. -->
+
+  <h2 id="victor">Victor Moronu, founder and lead teacher</h2>
+  <p>Victor founded Happy English Club and leads its classes. He is a licensed US secondary school educator, certified through Moreland University's TEACH-NOW teacher preparation programme, and holds a Washington, D.C. (USA) teaching licence. Before teaching he trained as an engineer: he has a mechanical engineering degree from the University of Nigeria, as well as a master's degree and a TEFL certificate. He has about 10 years of teaching experience, including maths and SAT preparation.</p>
+  <p>That mix shows in the classroom: English Language Arts in the term classes, Writing and Speaking marked against the IELTS band descriptors in the Sun class, and STEAM &amp; Robotics taught by an engineer turned educator. <a href="teachers/victor-moronu.html">Read Victor's full profile</a>.</p>
+
+  <h2 id="assistants">Teaching assistants</h2>
+  <p>Victor is supported by foreign and Vietnamese teaching assistants who hold degrees in English or education. With 12 children at most in a class, every small group has an adult supporting it during discussions, writing and presentations, and children get their work and pronunciation corrected more often.</p>
+
+  <h2 id="meet">Meet the teachers</h2>
+  <p>The easiest way to meet us is the free trial class, or the free Saturday Reading Club from 14:00 to 16:00. You can also watch unscripted lessons on our <a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">YouTube channel</a>. See <a href="how-to-join.html">how to join</a>.</p>

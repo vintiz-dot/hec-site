@@ -301,7 +301,7 @@ input.is-invalid{border-color:#c62828}
 @media(max-width:480px){.explore{grid-template-columns:1fr}}
 
 footer.site{background:#08150f;color:#b9c9bf;font-size:15px;padding-bottom:80px}
-footer.site .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-block:60px 40px}
+footer.site .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:32px;padding-block:60px 40px}
 footer.site h4{color:#fff;margin:0 0 10px;font-size:15px;font-family:var(--sans)}
 footer.site a{color:#dfe9e3;text-decoration:none;display:block;padding:4px 0}
 footer.site a:hover{color:#fff;text-decoration:underline}

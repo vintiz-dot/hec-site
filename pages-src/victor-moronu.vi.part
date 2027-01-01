@@ -1,0 +1,120 @@
+<!--page {
+  "out": "teachers/victor-moronu-vn.html",
+  "title": "Thầy Victor Moronu: Người sáng lập và giáo viên chính | Happy English Club",
+  "description": "Thầy Victor Moronu, người sáng lập Happy English Club tại Hà Nội: giáo viên trung học có giấy phép giảng dạy của Mỹ (TEACH-NOW, Washington, D.C.), kỹ sư cơ khí, thạc sĩ, TEFL.",
+  "h1": "Thầy Victor Moronu",
+  "kicker": "Người sáng lập và giáo viên chính",
+  "dek": "Giáo viên trung học có giấy phép giảng dạy của Mỹ, kỹ sư chuyển sang nghề giáo, người sáng lập Happy English Club.",
+  "crumb": "Victor Moronu",
+  "parent": [
+    "Giáo viên",
+    "teachers-vn.html"
+  ],
+  "schema": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://hanoienglish.com/teachers/victor-moronu-vn.html#profile",
+      "url": "https://hanoienglish.com/teachers/victor-moronu-vn.html",
+      "mainEntity": {
+        "@id": "https://hanoienglish.com/#victor-moronu"
+      },
+      "inLanguage": "vi"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hanoienglish.com/#victor-moronu",
+      "name": "Victor Moronu",
+      "alternateName": "Teacher Victor",
+      "jobTitle": "Người sáng lập và giáo viên chính",
+      "description": "Người sáng lập Happy English Club; giáo viên trung học có giấy phép giảng dạy của Mỹ (chương trình đào tạo giáo viên TEACH-NOW của Đại học Moreland; giấy phép giảng dạy Washington, D.C.); bằng kỹ sư cơ khí Đại học Nigeria, bằng thạc sĩ và chứng chỉ TEFL; khoảng 10 năm kinh nghiệm giảng dạy, gồm Toán và luyện thi SAT.",
+      "worksFor": {
+        "@id": "https://hanoienglish.com/#organization"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Nigeria"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Moreland University"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Teaching licence, Washington, D.C. (USA)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "Teacher certification, Moreland University TEACH-NOW"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Mechanical engineering degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Nigeria"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Master's degree"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "TEFL certificate"
+        }
+      ],
+      "knowsAbout": [
+        "English Language Arts (ELA)",
+        "Common Core ELA",
+        "IELTS",
+        "Mathematics",
+        "SAT preparation",
+        "STEAM and robotics",
+        "Mechanical engineering"
+      ],
+      "knowsLanguage": "en",
+      "sameAs": [
+        "https://www.youtube.com/@victormoronu"
+      ]
+    },
+    {
+      "@type": [
+        "EducationalOrganization",
+        "LocalBusiness"
+      ],
+      "@id": "https://hanoienglish.com/#organization",
+      "founder": {
+        "@id": "https://hanoienglish.com/#victor-moronu"
+      }
+    }
+  ]
+} -->
+<!-- Bản tiếng Việt của victor-moronu.en.part; TODO(Victor) ở bản tiếng Anh. Không dùng ảnh theo yêu cầu của thầy. -->
+
+  <div class="box box-tldr">
+    <div class="box-title">Bằng cấp</div>
+    <ul class="mb-0">
+      <li>Giáo viên trung học có giấy phép giảng dạy của Mỹ: hoàn thành chương trình đào tạo giáo viên TEACH-NOW của Đại học Moreland; giấy phép giảng dạy do Washington, D.C. (Hoa Kỳ) cấp.</li>
+      <li>Bằng kỹ sư cơ khí, Đại học Nigeria.</li>
+      <li>Bằng thạc sĩ.</li>
+      <li>Chứng chỉ TEFL.</li>
+      <li>Khoảng 10 năm kinh nghiệm giảng dạy, trong đó có dạy Toán và luyện thi SAT.</li>
+    </ul>
+  </div>
+
+  <h2 id="role">Tại Happy English Club</h2>
+  <p>Thầy Victor thành lập Happy English Club và trực tiếp đứng lớp, cùng các trợ giảng người nước ngoài và người Việt. Thầy dạy mọi buổi của hai lớp Ngữ văn tiếng Anh nâng cao Jupiter (lớp 3–4) và SKY 1 (lớp 5–6), chấm Writing và Speaking theo tiêu chí band IELTS ở lớp Sun, và mang kinh nghiệm kỹ sư vào lớp STEAM &amp; Robotics.</p>
+
+  <h2 id="approach">Cách thầy dạy</h2>
+  <p>Thầy Victor dạy tiếng Anh theo cách trường Mỹ dạy: con đọc sách thật và văn bản khoa học, viết đoạn văn và bài luận được chấm theo tiêu chí, thảo luận, tranh biện và thuyết trình có lý lẽ và dẫn chứng. Là một kỹ sư chuyển sang nghề giáo, thầy cho học sinh thiết kế, lắp ráp rồi giải thích sản phẩm của mình bằng tiếng Anh. Phụ huynh có thể xem các buổi học không kịch bản của thầy trên <a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">YouTube</a>, ví dụ <a href="https://www.youtube.com/watch?v=m5CjfPfaZRQ" target="_blank" rel="noopener">học sinh lớp 4 tranh biện bằng tiếng Anh</a>.</p>
+
+  <h2 id="classes">Các lớp</h2>
+  <p><a href="courses/jupiter-vn.html">Jupiter</a> · <a href="courses/sky1-vn.html">SKY 1</a> · <a href="courses/sun-vn.html">Sun (IELTS)</a> · <a href="robotics.html">STEAM &amp; Robotics</a> · <a href="programs-vn.html">tất cả các lớp</a></p>
