@@ -36,6 +36,7 @@ Last checked: 1 Jan 2027.
 - Twice-weekly class: about 1,680,000–1,890,000 VND a month (8–9 lessons). Once-weekly Mercury: 840,000–1,050,000 VND. Sun: 1,040,000–1,300,000 VND a month; 3,120,000 VND per 12-lesson cycle.
 - Per teaching hour: about 140,000 VND (90-minute classes), 130,000 VND (IELTS).
 - Paid by bank transfer with the family's code on the monthly bill.
+- A lesson missed because of a medical emergency or another severe disaster is not billed (owner, 1 Jan 2027). TODO(Victor): are other missed lessons billed, and is there a make-up class?
 - 5% off for a second child. Credit of up to 95% when a referred family enrols (TODO(Victor): 95% of what?).
 
 ## Other offers
