@@ -25,6 +25,8 @@ jobs:
         run: node tools/build-vi.mjs --check
       - name: Summer camp page matches its translations
         run: node tools/check-camp27.mjs
+      - name: Information pages match pages-src/
+        run: node tools/build-pages.mjs --check
       - name: Shared menu and footer are written into the pages
         run: node tools/build-partials.mjs --check
       - name: Sitemap matches the pages; links and language pairs are sound

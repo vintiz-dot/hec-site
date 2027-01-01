@@ -1,0 +1,151 @@
+<!--page {
+  "out": "faq.html",
+  "title": "FAQ: English Classes at HEC, Đống Đa, Hanoi | Fees, Ages, Trial",
+  "description": "Every question parents ask Happy English Club before enrolling: free trial, fees, ages, class size, timetable, teachers, ELA vs ESL, IELTS, camp, location.",
+  "h1": "Questions parents ask before enrolling",
+  "kicker": "Happy English Club · FAQ",
+  "dek": "Straight answers about the free trial, fees, ages, class size, teachers and how we teach, most important first. Every answer is on this page; nothing is hidden behind a click.",
+  "crumb": "FAQ",
+  "faq": true
+} -->
+<!-- Answers use only facts already published on hanoienglish.com or given by the owner.
+     TODO(Victor): questions parents ask that the site has no answer for yet, so they are not on this page:
+       - Missed lessons: is a lesson your child misses (illness, travel) billed, and is there a make-up?
+       - Parking: where can parents park a motorbike or car at Alley 242 Láng?
+       - Safety: who hands children over at the end of class, and can someone else collect them?
+       - Air quality: is there an air purifier or air conditioning in the classrooms?
+       - Holidays: which weeks close for Tết and public holidays?
+       - Homework: roughly how much homework a week, by level?
+       - Payment: cash as well as bank transfer?
+       - Referral: what is the "credit of up to 95%" a percentage of? -->
+
+  <div class="box box-note">
+    <div class="box-title">Jump to</div>
+    <p class="mb-0"><a href="#start">Trial and starting</a> · <a href="#fees">Fees and paying</a> · <a href="#classes">Ages, levels and class size</a> · <a href="#teaching">Teachers and teaching</a> · <a href="#progress">Progress and the family portal</a> · <a href="#programs">IELTS, exams, camp, robotics</a> · <a href="#visit">Location and contact</a></p>
+  </div>
+
+  <h2 id="start">Trial and starting</h2>
+
+  <div class="qa" id="free-trial"><h3>Is the first class really free?</h3>
+    <p>Yes. Your child joins a real lesson for free, after a short placement check that is also free. You meet the teacher, see the classroom and decide afterwards. You pay nothing until you decide to enrol.</p>
+  </div>
+
+  <div class="qa" id="how-to-start"><h3>How do I start?</h3>
+    <p>Send the form on our <a href="./#contact">home page</a> (about 30 seconds), message us on Zalo at 0975 679 889, or call. A teacher replies within 2 hours on Zalo or by phone and arranges the free placement check and trial class. The steps are on <a href="how-to-join.html">How to join HEC</a>.</p>
+  </div>
+
+  <div class="qa" id="placement"><h3>How do you decide which class my child joins?</h3>
+    <p>With a free placement check, not by age alone. For the youngest children it takes about 10 minutes (letter names, sounds and print concepts); older students write a short piece and do a quick grammar check. We then suggest the class that fits, and if your child needs more groundwork we say so plainly.</p>
+  </div>
+
+  <div class="qa" id="zalo-reply"><h3>How quickly do you reply?</h3>
+    <p>A teacher replies on Zalo within 2 hours. You can message or call 0975 679 889.</p>
+  </div>
+
+  <h2 id="fees">Fees and paying</h2>
+
+  <div class="qa" id="cost"><h3>How much does it cost?</h3>
+    <p>210,000 VND for a 90-minute lesson and 260,000 VND for a 120-minute IELTS lesson. Most classes meet twice a week, which is about 1,680,000 to 1,890,000 VND a month (8 or 9 lessons). The full table is on our <a href="fees.html">fees page</a>.</p>
+  </div>
+
+  <div class="qa" id="billing"><h3>Do I pay for a whole course upfront?</h3>
+    <p>No. You pay monthly, and the monthly bill counts only the lessons that were held. Nothing is paid upfront.</p>
+  </div>
+
+  <div class="qa" id="extra-fees"><h3>Are there any other fees, such as books?</h3>
+    <p>No hidden fees, and no book fees at the moment. The placement check, the trial class and the Saturday Reading Club are free.</p>
+  </div>
+
+  <div class="qa" id="payment"><h3>How do I pay?</h3>
+    <p>Each month you receive a bill for the lessons held, with a code for your family. Pay it by bank transfer with that code, so the payment is matched to your bill.</p>
+  </div>
+
+  <div class="qa" id="discounts"><h3>Do you offer discounts?</h3>
+    <p>A second child gets 5% off. When a family you refer enrols, you earn credit of up to 95%. Current HEC students and groups pay less for Summer Camp.</p>
+  </div>
+
+  <h2 id="classes">Ages, levels and class size</h2>
+
+  <div class="qa" id="ages"><h3>What ages do you teach?</h3>
+    <p>From age 4 to Grade 12. Kindergarten children start in Mars; primary pupils move through Venus and Neptune; strong Grade 3–4 students can join Jupiter and Grade 5–6 students SKY 1; Sanrio is a writing workshop for Grade 6; Sun is our IELTS class for high-school students. See <a href="programs.html">all classes</a>.</p>
+  </div>
+
+  <div class="qa" id="class-size"><h3>How many children are in a class?</h3>
+    <p>12 at most, so every child is heard and gets their writing and pronunciation corrected. Summer Camp classes take 15 at most. When a class is full, the next child waits for a seat.</p>
+  </div>
+
+  <div class="qa" id="schedule"><h3>When are classes held?</h3>
+    <p>On weekday evenings and at weekends. Most classes meet twice a week for 90 minutes; the IELTS class and the Cambridge Maths class meet once a week. Each class page lists its days and times, and the class list on our <a href="./#programs">home page</a> shows current times and free seats. Our opening hours are Monday to Friday 17:00–21:00, Saturday 13:00–19:00 and Sunday 17:00–22:00.</p>
+  </div>
+
+  <div class="qa" id="beginner"><h3>Can my child join if their English is not strong yet?</h3>
+    <p>Yes. Classes are grouped by level. Beginners start in the foundation classes (Mars, Venus, Neptune), with sounds and letters, read-alouds and storytelling taught the ELA way. Jupiter and SKY 1 are for students whose English is already strong and who want a challenge.</p>
+  </div>
+
+  <div class="qa" id="expat"><h3>Do you teach children of international families?</h3>
+    <p>Yes. Lessons are taught in English, and children are placed by level, so international families in Hanoi are welcome alongside Vietnamese families.</p>
+  </div>
+
+  <h2 id="teaching">Teachers and teaching</h2>
+
+  <div class="qa" id="teachers"><h3>Who teaches my child?</h3>
+    <p>Classes are led by Victor Moronu, who holds a Washington, D.C. (USA) teaching licence, with foreign and Vietnamese teaching assistants who hold degrees in English or education. Every small group has an adult supporting it. Read more on <a href="teachers.html">our teachers</a>.</p>
+  </div>
+
+  <div class="qa" id="ela-esl"><h3>How is ELA different from a normal English class?</h3>
+    <p>A normal class (ESL) teaches about English: word lists, grammar rules and set phrases. In ELA, English Language Arts, children use English to read real books, write paragraphs and essays, and discuss and debate, the way students in American schools do, following the US Common Core. School English gets easier because your child already uses the language to think. <a href="blog/what-is-ela-vs-esl.html">Read more about ELA</a>.</p>
+  </div>
+
+  <div class="qa" id="materials"><h3>Which books do you use?</h3>
+    <p>National Geographic (Look and Reach Higher), Oxford Discover and Cambridge books, with Cambridge levels matched to CEFR. Each class page names its course book.</p>
+  </div>
+
+  <div class="qa" id="licence"><h3>Is HEC a licensed centre?</h3>
+    <p>Yes. HEC is a language centre licensed by the Hanoi Department of Education and Training.</p>
+  </div>
+
+  <h2 id="progress">Progress and the family portal</h2>
+
+  <div class="qa" id="progress-reports"><h3>How will I know my child is progressing?</h3>
+    <p>You get a progress report every month and updates on Zalo. Each class has weekly goals, and you are welcome to visit the classroom. If you enrol after the trial, the teacher checks in with you after the first week.</p>
+  </div>
+
+  <div class="qa" id="portal"><h3>Is there an app for parents?</h3>
+    <p>Yes. The family portal at user.hanoienglish.com shows your child's homework, attendance, points and progress.</p>
+  </div>
+
+  <h2 id="programs">IELTS, exams, maths, camp and robotics</h2>
+
+  <div class="qa" id="ielts"><h3>Do you teach IELTS?</h3>
+    <p>Yes, in the Sun class for high-school students: once a week for 120 minutes, at most 12 students, 260,000 VND a lesson, with Writing and Speaking marked against the band descriptors. The IELTS test is not recommended for candidates under 16, so younger students build academic English in the ELA classes first. See <a href="courses/sun.html">the Sun IELTS class</a>.</p>
+  </div>
+
+  <div class="qa" id="cambridge"><h3>Do you prepare for Cambridge exams and the Grade 6 entrance tests?</h3>
+    <p>Yes. Jupiter follows Cambridge levels towards A2 Flyers and A2 Key (KET). SKY 1 combines ELA with preparation for Hanoi's Grade 6 entrance assessments with an English paper, KET and B1 Preliminary (PET). The teacher advises each child on when to sit an exam.</p>
+  </div>
+
+  <div class="qa" id="maths"><h3>Do you teach maths in English?</h3>
+    <p>Yes. The Mercury class teaches Cambridge Maths in English: maths vocabulary, non-routine word problems and explaining your thinking out loud. It meets on Sundays. See <a href="courses/mercury.html">Mercury</a>.</p>
+  </div>
+
+  <div class="qa" id="camp"><h3>Do you run a summer camp?</h3>
+    <p>Yes. Summer Camp 2027 runs from 7 June to 31 July 2027, Monday to Friday 08:00–17:00, for children in Grades 1 to 8 in three age groups, with 15 children at most per class. It costs 10,000,000 VND a week with lunch included; current HEC students and groups pay less. Pre-registering is free and does not commit you. See <a href="summer-camp.html">Summer Camp 2027</a>.</p>
+  </div>
+
+  <div class="qa" id="robotics"><h3>Do you teach robotics or STEAM?</h3>
+    <p>Yes. STEAM &amp; Robotics classes are taught in English by an engineer turned educator: children design, build, code and then present and defend their project in English. Classes take 12 children at most and open as soon as 12 seats fill. See <a href="robotics.html">STEAM &amp; Robotics</a>.</p>
+  </div>
+
+  <div class="qa" id="reading-club"><h3>What is the Saturday Reading Club?</h3>
+    <p>A free club for every age on Saturdays from 14:00 to 16:00. Children pick a book from our shelf or bring their own, with vocabulary games, discussion circles and short presentations. Drop-ins are welcome, and it is the easiest way to meet our teachers.</p>
+  </div>
+
+  <h2 id="visit">Location and contact</h2>
+
+  <div class="qa" id="where"><h3>Where is HEC?</h3>
+    <p>No. 25, Alley 242 Láng Street, Đống Đa Ward, Hanoi (formerly Thịnh Quang Ward, Đống Đa District). <a href="https://maps.app.goo.gl/SWCepNXPpitaHGkh9" target="_blank" rel="noopener">Open the map</a>.</p>
+  </div>
+
+  <div class="qa" id="contact"><h3>How can I contact you?</h3>
+    <p>Phone or Zalo 0975 679 889, Facebook at facebook.com/happyenglishclubhanoi, or the form on our <a href="./#contact">home page</a>.</p>
+  </div>
