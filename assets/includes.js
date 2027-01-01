@@ -2,7 +2,8 @@
  * includes.js — Runtime utilities for HEC
  *
  * Responsibilities:
- *  1. Bind the language toggle to HEC_I18N.toggle()
+ *  1. Bind the language toggle to HEC_I18N.toggle() (the menu itself is in the
+ *     page's HTML, written by tools/build-partials.mjs)
  *  2. Scroll-reveal observer for .reveal elements
  *  3. Navbar scroll shadow
  *  4. Countdown timer for the scarcity section
@@ -11,46 +12,17 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ── Load Partials ────────────────────────────────────────── */
-  const loadPartials = async () => {
-    const navPh = document.getElementById('nav-placeholder');
-    const footPh = document.getElementById('footer-placeholder');
-
-    if (navPh) {
-      if (!document.querySelector('link[href="assets/hec-nav.css"]')) {
-        const css = document.createElement('link');
-        css.rel = 'stylesheet'; css.href = 'assets/hec-nav.css';
-        document.head.appendChild(css);
+  /* ── Language toggle ──────────────────────────────────────── */
+  // The menu and footer are written into each page by tools/build-partials.mjs
+  // (they used to be fetched from assets/partials/ here, which hid their links
+  // from search engines that don't run JavaScript).
+  document.querySelectorAll('.lang-toggle').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      if (typeof HEC_I18N !== 'undefined') {
+        HEC_I18N.toggle();
       }
-      try {
-        const response = await fetch('assets/partials/navbar.html');
-        if (response.ok) navPh.innerHTML = await response.text();
-      } catch (err) { console.error('Error loading navbar', err); }
-    }
-
-    if (footPh) {
-      try {
-        const response = await fetch('assets/partials/footer.html');
-        if (response.ok) footPh.innerHTML = await response.text();
-      } catch (err) { console.error('Error loading footer', err); }
-    }
-  };
-
-  loadPartials().then(() => {
-    /* ── Language toggle ──────────────────────────────────────── */
-    document.querySelectorAll('.lang-toggle').forEach(btn => {
-      btn.addEventListener('click', e => {
-        e.preventDefault();
-        if (typeof HEC_I18N !== 'undefined') {
-          HEC_I18N.toggle();
-        }
-      });
     });
-
-    // Make sure dynamically loaded data-i18n tags get processed immediately
-    if (typeof HEC_I18N !== 'undefined') {
-      HEC_I18N.apply();
-    }
   });
 
   /* ── Scroll reveal ────────────────────────────────────────── */
