@@ -1,0 +1,76 @@
+<!--page {
+  "out": "fees.html",
+  "title": "Fees: English Classes for Kids in Đống Đa, Hanoi | HEC 2027",
+  "description": "Happy English Club fees: 210,000 VND per 90-minute lesson, 260,000 VND per 120-minute IELTS lesson, billed monthly for lessons held. No book fees. 5% sibling discount.",
+  "h1": "Fees: you pay for the lessons that are held",
+  "kicker": "Happy English Club · Fees",
+  "dek": "One price per lesson, a monthly bill that counts only the lessons held, nothing paid upfront and no book fees at the moment.",
+  "crumb": "Fees",
+  "schema": [
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://hanoienglish.com/fees.html#catalog",
+      "name": "Happy English Club fees",
+      "provider": { "@id": "https://hanoienglish.com/#organization" },
+      "itemListElement": [
+        { "@type": "Offer", "name": "ELA class lesson (90 minutes)", "price": "210000", "priceCurrency": "VND", "description": "Per 90-minute lesson, billed monthly for the lessons held. Mars, Venus, Neptune, Jupiter, SKY 1, Sanrio Grade 6 and Mercury.", "url": "https://hanoienglish.com/fees.html#lessons", "seller": { "@id": "https://hanoienglish.com/#organization" } },
+        { "@type": "Offer", "name": "Sun IELTS class lesson (120 minutes)", "price": "260000", "priceCurrency": "VND", "description": "Per 120-minute lesson, billed monthly for the lessons held.", "url": "https://hanoienglish.com/fees.html#lessons", "seller": { "@id": "https://hanoienglish.com/#organization" } },
+        { "@type": "Offer", "name": "Placement check and trial class", "price": "0", "priceCurrency": "VND", "url": "https://hanoienglish.com/how-to-join.html", "seller": { "@id": "https://hanoienglish.com/#organization" } },
+        { "@type": "Offer", "name": "Saturday Reading Club", "price": "0", "priceCurrency": "VND", "description": "Saturdays 14:00–16:00, every age, drop-ins welcome.", "seller": { "@id": "https://hanoienglish.com/#organization" } },
+        { "@type": "Offer", "name": "Summer Camp 2027 (per week)", "price": "10000000", "priceCurrency": "VND", "description": "Monday to Friday 08:00–17:00, lunch included. Current HEC students and groups pay less.", "url": "https://hanoienglish.com/summer-camp.html", "seller": { "@id": "https://hanoienglish.com/#organization" } }
+      ]
+    }
+  ]
+} -->
+<!-- TODO(Victor): STEAM & Robotics has no published per-lesson price yet; add it here when it is set.
+     TODO(Victor): "credit of up to 95%" for a referral: 95% of what (one month's bill?), and for how long? -->
+
+  <div class="box box-tldr">
+    <div class="box-title">In short</div>
+    <ul>
+      <li><strong>210,000 VND</strong> per 90-minute lesson; <strong>260,000 VND</strong> per 120-minute IELTS lesson.</li>
+      <li>The monthly bill counts only the lessons that were held. Nothing is paid upfront.</li>
+      <li>No hidden fees and no book fees at the moment. Placement, trial class and Reading Club are free.</li>
+      <li>5% off for a second child; credit of up to 95% when a family you refer enrols.</li>
+    </ul>
+  </div>
+
+  <h2 id="lessons">What a lesson costs</h2>
+  <p>Every term class is priced per lesson. Most classes meet twice a week, so a month has 8 or 9 lessons; the IELTS and Cambridge Maths classes meet once a week, so a month has 4 or 5.</p>
+  <div class="table-wrap">
+    <table class="blog-table compact">
+      <thead><tr><th scope="col">Class</th><th scope="col">Lesson</th><th scope="col">Price per lesson</th><th scope="col">About a month</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="courses/mars.html">Mars</a>, <a href="courses/venus.html">Venus</a>, <a href="courses/neptune.html">Neptune</a>, <a href="courses/jupiter.html">Jupiter</a>, <a href="courses/sky1.html">SKY 1</a></th><td>90 minutes, twice a week</td><td>210,000 VND</td><td>1,680,000–1,890,000 VND (8–9 lessons)</td></tr>
+        <tr><th scope="row"><a href="courses/sanrio.html">Sanrio Grade 6</a></th><td>twice a week</td><td>210,000 VND</td><td>billed per lesson held</td></tr>
+        <tr><th scope="row"><a href="courses/mercury.html">Mercury</a> (Cambridge Maths)</th><td>90 minutes, once a week</td><td>210,000 VND</td><td>840,000–1,050,000 VND (4–5 lessons)</td></tr>
+        <tr><th scope="row"><a href="courses/sun.html">Sun</a> (IELTS)</th><td>120 minutes, once a week</td><td>260,000 VND</td><td>1,040,000–1,300,000 VND (4–5 lessons); 3,120,000 VND for a 12-lesson cycle</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">Per teaching hour that is about 140,000 VND for a 90-minute class and 130,000 VND for the IELTS class. The class list on our <a href="./#programs">home page</a> shows each class's current days, times and free seats, and its fee calculator estimates a month from the timetable.</p>
+
+  <h2 id="included">What is included</h2>
+  <ul>
+    <li>Every lesson with a teacher holding a Washington, D.C. (USA) teaching licence and a teaching assistant, in a class of 12 at most.</li>
+    <li>Course books: no book fees at the moment.</li>
+    <li>A progress report every month, updates on Zalo, and the family portal with homework, attendance, points and progress.</li>
+    <li>An open door: you are welcome to visit the classroom.</li>
+    <li>The free placement check and trial class before you decide, and the free Saturday Reading Club (14:00–16:00).</li>
+  </ul>
+
+  <h2 id="paying">How paying works</h2>
+  <p>You pay monthly, never for a whole course in advance. Each month's bill counts only the lessons that were held, and carries a code for your family; you pay it by bank transfer with that code, so it is matched to your bill. You pay nothing until you decide to enrol after the free trial.</p>
+
+  <h2 id="discounts">Discounts</h2>
+  <ul>
+    <li><strong>Second child:</strong> 5% off.</li>
+    <li><strong>Referral:</strong> when a family you refer enrols, you earn credit of up to 95%.</li>
+    <li><strong>Summer Camp:</strong> current HEC students and families who register as a group pay less than the standard camp fee.</li>
+  </ul>
+
+  <h2 id="camp">Summer Camp 2027</h2>
+  <p>10,000,000 VND per week, lunch included, Monday to Friday 08:00–17:00, from 7 June to 31 July 2027, for Grades 1 to 8. Private transport can be arranged at extra cost. Pre-registering is free and does not commit you. See <a href="summer-camp.html">Summer Camp 2027</a>.</p>
+
+  <h2 id="compare">Comparing fees between centres</h2>
+  <p>Many centres do not publish their fees. To compare fairly, turn every offer into a price per teaching hour, add any book, exam or materials fees, and ask whether you pay the whole course upfront or monthly and what happens if you pause. Then put the price next to the class size. Our guide <a href="compare.html">How to choose an English centre in Đống Đa</a> goes through the questions to ask.</p>

@@ -19,7 +19,7 @@
  * in the browser). The script warns when the two disagree.
  */
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
@@ -168,6 +168,10 @@ export function buildVietnamese(indexHtml, translations) {
   // Links to bilingual pages (program cards, …) open their Vietnamese version
   html = html.replace(/(<a\b[^>]*?\shref=")(index|courses\/[\w-]+?)(\.html[^"]*")/g,
     (link, before, page, after) => page.endsWith('-vn') ? link : before + page + '-vn' + after);
+  // Information pages written once per language (faq.html / faq-vn.html, built by build-pages.mjs)
+  html = html.replace(/(<a\b[^>]*?\shref=")([\w-]+?)(\.html[^"]*")/g,
+    (link, before, page, after) => !page.endsWith('-vn') && page !== 'index' && existsSync(new URL(page + '-vn.html', ROOT))
+      ? before + page + '-vn' + after : link);
   html = html.replace(/(<a\b[^>]*?\shref=")(blog\/[\w-]+\.html)/g,
     (link, before, page) => before + (BLOG_TWINS[page] || page));
   // The language switch links back to the English homepage, as a plain link
