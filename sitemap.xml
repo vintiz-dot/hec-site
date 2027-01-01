@@ -17,6 +17,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/" />
   </url>
   <url>
+    <loc>https://hanoienglish.com/about-vn.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/about-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/about-vn.html" />
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/about.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/about-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/about-vn.html" />
+  </url>
+  <url>
     <loc>https://hanoienglish.com/faq-vn.html</loc>
     <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/faq-vn.html" />
@@ -59,12 +73,40 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/how-to-join-vn.html" />
   </url>
   <url>
+    <loc>https://hanoienglish.com/reviews-vn.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/reviews-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/reviews.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/reviews-vn.html" />
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/reviews.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/reviews-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/reviews.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/reviews-vn.html" />
+  </url>
+  <url>
     <loc>https://hanoienglish.com/robotics.html</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://hanoienglish.com/summer-camp.html</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/teachers-vn.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/teachers-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/teachers.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/teachers-vn.html" />
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/teachers.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/teachers-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/teachers.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/teachers-vn.html" />
   </url>
   <url>
     <loc>https://hanoienglish.com/blog/</loc>
@@ -227,6 +269,20 @@
   <url>
     <loc>https://hanoienglish.com/privacy/</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/teachers/victor-moronu-vn.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/teachers/victor-moronu-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/teachers/victor-moronu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/teachers/victor-moronu-vn.html" />
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/teachers/victor-moronu.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/teachers/victor-moronu-vn.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/teachers/victor-moronu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/teachers/victor-moronu-vn.html" />
   </url>
   <url>
     <loc>https://hanoienglish.com/terms/</loc>

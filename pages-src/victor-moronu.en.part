@@ -1,0 +1,122 @@
+<!--page {
+  "out": "teachers/victor-moronu.html",
+  "title": "Victor Moronu: Founder and Lead Teacher | Happy English Club Hanoi",
+  "description": "Victor Moronu founded Happy English Club in Hanoi: a licensed US secondary school educator (Moreland TEACH-NOW, Washington, D.C. licence), mechanical engineer, master's degree, TEFL.",
+  "h1": "Victor Moronu",
+  "kicker": "Founder and lead teacher",
+  "dek": "Licensed US secondary school educator, engineer turned teacher, and the founder of Happy English Club.",
+  "crumb": "Victor Moronu",
+  "parent": [
+    "Teachers",
+    "teachers.html"
+  ],
+  "schema": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://hanoienglish.com/teachers/victor-moronu.html#profile",
+      "url": "https://hanoienglish.com/teachers/victor-moronu.html",
+      "mainEntity": {
+        "@id": "https://hanoienglish.com/#victor-moronu"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hanoienglish.com/#victor-moronu",
+      "name": "Victor Moronu",
+      "alternateName": "Teacher Victor",
+      "jobTitle": "Founder and lead teacher",
+      "description": "Founder of Happy English Club; licensed US secondary school educator (teacher certification through Moreland University's TEACH-NOW programme; Washington, D.C. teaching licence); mechanical engineering degree from the University of Nigeria, a master's degree and a TEFL certificate; about 10 years of teaching experience, including maths and SAT preparation.",
+      "worksFor": {
+        "@id": "https://hanoienglish.com/#organization"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Nigeria"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Moreland University"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "license",
+          "name": "Teaching licence, Washington, D.C. (USA)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "Teacher certification, Moreland University TEACH-NOW"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Mechanical engineering degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Nigeria"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Master's degree"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "TEFL certificate"
+        }
+      ],
+      "knowsAbout": [
+        "English Language Arts (ELA)",
+        "Common Core ELA",
+        "IELTS",
+        "Mathematics",
+        "SAT preparation",
+        "STEAM and robotics",
+        "Mechanical engineering"
+      ],
+      "knowsLanguage": "en",
+      "sameAs": [
+        "https://www.youtube.com/@victormoronu"
+      ]
+    },
+    {
+      "@type": [
+        "EducationalOrganization",
+        "LocalBusiness"
+      ],
+      "@id": "https://hanoienglish.com/#organization",
+      "founder": {
+        "@id": "https://hanoienglish.com/#victor-moronu"
+      }
+    }
+  ]
+} -->
+<!-- Only facts Victor gave for this page (1 Jan 2027). No photo, at his request.
+     TODO(Victor): the subject and university of the master's degree; the year of the Washington, D.C. licence;
+     which subjects the licence covers; anything else you want here (why you teach, a short quote). -->
+
+  <div class="box box-tldr">
+    <div class="box-title">Qualifications</div>
+    <ul class="mb-0">
+      <li>Licensed US secondary school educator: teacher certification through Moreland University's TEACH-NOW programme; Washington, D.C. (USA) teaching licence.</li>
+      <li>Mechanical engineering degree, University of Nigeria.</li>
+      <li>Master's degree.</li>
+      <li>TEFL certificate.</li>
+      <li>About 10 years of teaching experience, including maths and SAT preparation.</li>
+    </ul>
+  </div>
+
+  <h2 id="role">At Happy English Club</h2>
+  <p>Victor founded Happy English Club and leads its classes, with foreign and Vietnamese teaching assistants. He teaches the advanced English Language Arts classes Jupiter (Grades 3–4) and SKY 1 (Grades 5–6) every session, marks Writing and Speaking against the IELTS band descriptors in the Sun class, and brings his engineering background to STEAM &amp; Robotics.</p>
+
+  <h2 id="approach">How he teaches</h2>
+  <p>Victor teaches English the way American schools do: children read real books and science texts, write paragraphs and essays marked with rubrics, and discuss, debate and present with reasons and evidence. As an engineer turned educator, he has children design, build and then explain their work in English. Parents can watch his unscripted lessons on <a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">YouTube</a>, such as a <a href="https://www.youtube.com/watch?v=m5CjfPfaZRQ" target="_blank" rel="noopener">Grade 4 class debating in English</a>.</p>
+
+  <h2 id="classes">Classes</h2>
+  <p><a href="courses/jupiter.html">Jupiter</a> · <a href="courses/sky1.html">SKY 1</a> · <a href="courses/sun.html">Sun (IELTS)</a> · <a href="robotics.html">STEAM &amp; Robotics</a> · <a href="programs.html">all classes</a></p>

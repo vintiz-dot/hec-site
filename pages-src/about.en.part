@@ -1,0 +1,58 @@
+<!--page {
+  "out": "about.html",
+  "title": "About Happy English Club (HEC): ELA English Centre in Đống Đa, Hanoi",
+  "description": "Who Happy English Club is: a licensed English Language Arts centre in Đống Đa, Hanoi, founded by a US-licensed teacher. How we teach, and why families choose us.",
+  "h1": "About Happy English Club",
+  "kicker": "Happy English Club · About",
+  "dek": "A small English centre in Đống Đa, Hanoi, that teaches English the way American schools do: children read real books, write with reasons and speak up in class.",
+  "crumb": "About"
+} -->
+<!-- TODO(Victor): the year HEC opened, and in a few sentences why you started it, for "Our story".
+     TODO(Victor): anything else about the centre parents should know (rooms, the Alley 242 Láng building, number of TAs). -->
+
+  <div class="box box-tldr">
+    <div class="box-title">HEC at a glance</div>
+    <ul>
+      <li>English Language Arts (ELA), aligned to the US Common Core, from age 4 to Grade 12, plus an IELTS class.</li>
+      <li>12 children at most in a class, with a teacher holding a Washington, D.C. (USA) teaching licence and foreign and Vietnamese teaching assistants.</li>
+      <li>210,000 VND per 90-minute lesson, billed monthly for the lessons held. Free placement check and trial class.</li>
+      <li>Licensed by the Hanoi Department of Education and Training. ★5.0 from 47 parent reviews on KiddiHub.</li>
+      <li>No. 25, Alley 242 Láng Street, Đống Đa Ward, Hanoi.</li>
+    </ul>
+  </div>
+
+  <h2 id="who">Who we are</h2>
+  <p>Happy English Club (HEC) is an English centre for children in Đống Đa, Hanoi, also known as Trung tâm Ngoại ngữ Hanoi Happy English, and licensed by the Hanoi Department of Education and Training. On Google it is listed as Hanoi Happy English Center. We teach English Language Arts: the English subject American students study from kindergarten to Grade 12, following the US Common Core, with Cambridge levels matched to CEFR.</p>
+  <p>HEC was founded by <a href="teachers/victor-moronu.html">Victor Moronu</a>, a licensed US secondary school educator and an engineer turned teacher, who leads the classes with foreign and Vietnamese teaching assistants. We are deliberately small: classes stay at 12 children at most, so when one fills, the next child waits for a seat.</p>
+
+  <h2 id="why-ela">Why we teach ELA, not only ESL</h2>
+  <p>Has your child learnt word lists and grammar for years, yet still goes quiet when asked to speak or write a paragraph? Most English classes teach children about English: word lists, grammar rules and set phrases. At HEC children use English to read, write and argue, so school English gets easier and an international school or study abroad stays open. Research backs the approach: academic English takes 5 to 7 years to build, against 1 to 2 for everyday conversation (Cummins), and a review of 38 studies with 7,434 students found that learning English through content beats regular lessons (Lee et al., 2023). <a href="blog/what-is-ela-vs-esl.html">Read what ELA is and how it differs from ESL</a>.</p>
+
+  <h2 id="how">How we teach</h2>
+  <ul>
+    <li><strong>Read:</strong> real stories and science texts, with National Geographic, Oxford Discover and Cambridge books, in place of model dialogues.</li>
+    <li><strong>Write:</strong> paragraphs and essays in every genre, marked with clear rubrics.</li>
+    <li><strong>Discuss, debate, present:</strong> students talk more than the teacher, giving reasons and evidence, with a teaching assistant supporting every group.</li>
+    <li><strong>See the progress:</strong> weekly goals, a monthly progress report, Zalo updates, a family portal with homework, attendance and points, and an open door to visit the classroom.</li>
+  </ul>
+  <p>You can watch it for yourself: our lessons are filmed without a script, such as a <a href="https://www.youtube.com/watch?v=m5CjfPfaZRQ" target="_blank" rel="noopener">Grade 4 class debating in English</a>, on our <a href="https://www.youtube.com/@victormoronu" target="_blank" rel="noopener">YouTube channel</a>.</p>
+
+  <h2 id="why-families">Why families choose HEC</h2>
+  <ul>
+    <li><strong>Small classes:</strong> 12 at most, so every child is heard and gets their writing and pronunciation corrected.</li>
+    <li><strong>Qualified teaching:</strong> a US-licensed teacher and trained teaching assistants; see <a href="teachers.html">our teachers</a>.</li>
+    <li><strong>Transparent fees:</strong> one price per lesson, billed for the lessons held, no hidden or book fees at the moment; see <a href="fees.html">fees</a>.</li>
+    <li><strong>Progress you can see:</strong> monthly reports, Zalo updates and the family portal.</li>
+    <li><strong>What parents say:</strong> ★5.0 from 47 reviews on KiddiHub; see <a href="reviews.html">reviews</a>.</li>
+  </ul>
+
+  <h2 id="programmes">What we offer</h2>
+  <ul>
+    <li><a href="programs.html">Term classes by age and goal</a>: from kindergarten (Mars) to advanced ELA (Jupiter, SKY 1), Grade 6 writing (Sanrio), Cambridge Maths in English (Mercury) and IELTS (Sun).</li>
+    <li><a href="summer-camp.html">Summer Camp 2027</a>: full days in English, 7 June to 31 July 2027.</li>
+    <li><a href="robotics.html">STEAM &amp; Robotics</a>: design, build, code and present in English.</li>
+    <li>The free Saturday Reading Club, 14:00–16:00, for every age.</li>
+  </ul>
+
+  <h2 id="more">Find out more</h2>
+  <p><a href="faq.html">Questions parents ask</a> · <a href="how-to-join.html">How to join</a> · <a href="compare.html">How to choose an English centre in Đống Đa</a> · <a href="blog/">Blog</a></p>
