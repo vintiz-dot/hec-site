@@ -222,7 +222,14 @@
   </url>
   <url>
     <loc>https://hanoienglish.com/blog/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/blog/ela-hay-ielts.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/blog/ela-hay-ielts.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/blog/ela-or-ielts.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/blog/ela-hay-ielts.html" />
   </url>
   <url>
     <loc>https://hanoienglish.com/blog/ela-la-gi.html</loc>
@@ -230,6 +237,13 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/blog/ela-la-gi.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/blog/what-is-ela-vs-esl.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/blog/ela-la-gi.html" />
+  </url>
+  <url>
+    <loc>https://hanoienglish.com/blog/ela-or-ielts.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hanoienglish.com/blog/ela-hay-ielts.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hanoienglish.com/blog/ela-or-ielts.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hanoienglish.com/blog/ela-hay-ielts.html" />
   </url>
   <url>
     <loc>https://hanoienglish.com/blog/english-classes-for-kids-dong-da-hanoi.html</loc>

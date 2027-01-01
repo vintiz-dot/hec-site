@@ -32,6 +32,7 @@ const BLOG_TWINS = {
   'blog/what-is-ela-vs-esl.html': 'blog/ela-la-gi.html',
   'blog/english-classes-for-kids-dong-da-hanoi.html': 'blog/trung-tam-tieng-anh-cho-tre-em-dong-da.html',
   'blog/ielts-classes-dong-da-hanoi.html': 'blog/hoc-ielts-o-dong-da-ha-noi.html',
+  'blog/ela-or-ielts.html': 'blog/ela-hay-ielts.html',
 };
 
 const BANNER = `<!-- GENERATED FILE, do not edit: index.html rendered in Vietnamese by
