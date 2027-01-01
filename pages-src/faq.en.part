@@ -10,7 +10,10 @@
 } -->
 <!-- Answers use only facts already published on hanoienglish.com or given by the owner.
      TODO(Victor): questions parents ask that the site has no answer for yet, so they are not on this page:
-       - Missed lessons: is a lesson your child misses (illness, travel) billed, and is there a make-up?
+       - Missed lessons: answered (owner, 1 Jan 2027): present / excused / unexcused; excused (medical, severe family emergency, act of God) not billed; make-ups usually at the free weekend classes.
+         Unexcused absence = billed as a normal lesson (owner, 1 Jan 2027), worded warmly.
+       - Recordings (owner, 1 Jan 2027): every class is recorded; students can get a transcript.
+         TODO(Victor): who can see the recordings and transcripts, and how long they are kept.
        - Parking: where can parents park a motorbike or car at Alley 242 Láng?
        - Safety: who hands children over at the end of class, and can someone else collect them?
        - Air quality: is there an air purifier or air conditioning in the classrooms?
@@ -54,6 +57,18 @@
 
   <div class="qa" id="extra-fees"><h3>Are there any other fees, such as books?</h3>
     <p>No hidden fees, and no book fees at the moment. The placement check, the trial class and the Saturday Reading Club are free.</p>
+  </div>
+
+  <div class="qa" id="missed-lessons"><h3>What happens if my child misses a lesson?</h3>
+    <p>Each lesson is recorded as present, excused absence or unexcused absence. An absence is excused when it is due to a medical emergency, a severe family emergency or an act of God, such as a natural disaster, and excused absences are not billed. For any other absence, your child's place and teacher are kept ready for them, so the lesson counts as usual. Either way, your child is always welcome at a free weekend class to catch up, where missed lessons typically have a make-up class. Every class is also recorded, so your child can get a transcript of what was said in the lesson they missed.</p>
+  </div>
+
+  <div class="qa" id="recordings"><h3>Are classes recorded?</h3>
+    <p>Yes. Every HEC class is recorded, so students can get a transcript of what was said in class, whether to review a lesson or to catch up on one they missed.</p>
+  </div>
+
+  <div class="qa" id="weekend-classes"><h3>Are there free weekend classes?</h3>
+    <p>Yes. From 2027, students enrolled in at least one HEC class can join free weekend classes. They are also where missed lessons are usually made up.</p>
   </div>
 
   <div class="qa" id="payment"><h3>How do I pay?</h3>

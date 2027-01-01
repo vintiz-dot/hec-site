@@ -102,6 +102,8 @@ const organisation = lang => ({
   name: 'Happy English Club (HEC)',
   alternateName: ['HEC', 'Hanoi Happy English', 'Trung tâm Ngoại ngữ Hanoi Happy English', 'Hanoi Happy English Center'],
   url: SITE,
+  foundingDate: '2023',
+  founder: { '@id': SITE + '#victor-moronu' },
   logo: SITE + 'assets/img/logo.png',
   image: SITE + 'assets/og-image.jpg',
   telephone: '+84975679889',
