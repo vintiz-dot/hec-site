@@ -1,8 +1,8 @@
 /**
  * signups.js — sends a form from this site to the HEC app's sign-up list.
  *
- * The site is static (GitHub Pages), so it writes straight to the app's database through Supabase's REST API with
- * the project's PUBLIC (anon) key. That key can do one thing with this table: add a new row. It cannot read any
+ * The site is static (GitHub Pages), so it writes straight to the app's database through the app's own address
+ * (user.hanoienglish.com/sb, HEC's server since 1 Jan 2027) with the PUBLIC (anon) key. That key can do one thing with this table: add a new row. It cannot read any
  * row back, change one or see staff fields (the rules are in the app repo,
  * supabase/migrations/20261207180000_website_signups.sql). Staff read sign-ups in the app under
  * Admin > People > Website sign-ups.
@@ -46,7 +46,7 @@ window.HEC_SIGNUPS = (function () {
     try { localStorage.setItem(SRC_KEY, JSON.stringify({ s: next.replace(/[^a-z0-9.:_-]/g, '').slice(0, 80), t: Date.now(), tagged: !!tagged })); } catch (e) { /* storage off */ }
   })();
 
-  var ENDPOINT = 'https://aswgmbefikhsnhogtryv.supabase.co/rest/v1/website_signups';
+  var ENDPOINT = 'https://user.hanoienglish.com/sb/rest/v1/website_signups';
   // Public by design (role "anon"), the same key the app ships to every browser.
   var KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFzd2dtYmVmaWtoc25ob2d0cnl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc3MzQwNTYsImV4cCI6MjA5MzMxMDA1Nn0.ELWucKWBlB-SSW5XfewHiNeHWpIkzHe2W_gQYlJc2Gw';
 
