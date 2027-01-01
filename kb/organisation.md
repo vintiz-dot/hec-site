@@ -11,7 +11,7 @@ Last checked: 1 Jan 2027.
 - **One-liner:** English the way American schools teach it, for children in Đống Đa, Hanoi.
 - **Licence:** licensed by the Hanoi Department of Education and Training (Sở GD&ĐT Hà Nội).
 - **Founder and lead teacher:** Victor Moronu (see Teachers).
-- TODO(Victor): year founded.
+- Founded in 2023 (owner, 1 Jan 2027).
 
 ## Contact
 - **Address:** No. 25, Alley 242 Láng Street, Đống Đa Ward, Hanoi (Số 25, ngõ 242 Láng, phường Đống Đa, Hà Nội); formerly Thịnh Quang Ward, Đống Đa District. Map: https://maps.app.goo.gl/SWCepNXPpitaHGkh9 (approx. 21.0216, 105.8).
@@ -36,7 +36,9 @@ Last checked: 1 Jan 2027.
 - Twice-weekly class: about 1,680,000–1,890,000 VND a month (8–9 lessons). Once-weekly Mercury: 840,000–1,050,000 VND. Sun: 1,040,000–1,300,000 VND a month; 3,120,000 VND per 12-lesson cycle.
 - Per teaching hour: about 140,000 VND (90-minute classes), 130,000 VND (IELTS).
 - Paid by bank transfer with the family's code on the monthly bill.
-- A lesson missed because of a medical emergency or another severe disaster is not billed (owner, 1 Jan 2027). TODO(Victor): are other missed lessons billed, and is there a make-up class?
+- Attendance is recorded as present, excused absence or unexcused absence (owner, 1 Jan 2027). Excused = medical emergency, severe family emergency or act of God (e.g. a natural disaster); excused absences are not billed. An unexcused absence is billed as a normal lesson: say it warmly (the child's place and teacher are kept ready for them, so the lesson counts as usual), never as a penalty.
+- Make-ups: from 2027, free weekend classes for students enrolled in at least one class; missed lessons typically have a make-up class there (owner, 1 Jan 2027).
+- Every class is recorded, so students can get a transcript of what was said in class (owner, 1 Jan 2027). TODO(Victor): who can see recordings and transcripts, and how long they are kept. Until then, don't say either.
 - 5% off for a second child. Credit of up to 95% when a referred family enrols (TODO(Victor): 95% of what?).
 
 ## Other offers
@@ -47,7 +49,7 @@ Last checked: 1 Jan 2027.
 ## Teachers
 - **Victor Moronu** (owner, 1 Jan 2027): founder of HEC; licensed US secondary school educator, teacher certification through Moreland University's TEACH-NOW programme; Washington, D.C. (USA) teaching licence (owner, 7 Dec 2026; an earlier copy wrongly said New Jersey); mechanical engineering degree, University of Nigeria; a master's degree; TEFL certificate; about 10 years of teaching experience including maths and SAT preparation. An engineer turned educator. No photo on the site (his request). Don't state his age, nationality or other employers.
 - Teaching assistants: foreign and Vietnamese, with degrees in English or education. No other teacher is named until Victor approves a profile.
-- Caution: some older pages say Victor was "educated in the USA, with a teaching degree". That is not among the facts above; don't repeat it (TODO(Victor): confirm or correct those pages).
+- Degrees (owner, 1 Jan 2027): master's in education technology, Moreland University (USA); bachelor's in mechanical engineering, University of Nigeria. Never write "educated in the USA, with a teaching degree" (the older pages were corrected on 1 Jan 2027).
 
 ## Proof
 - ★5.0 from 47 parent reviews on KiddiHub. Quoted reviews (translated from Vietnamese): Thu Nguyệt, Uyên, Thai Td (on the home page and reviews.html).
