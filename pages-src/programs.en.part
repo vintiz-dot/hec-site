@@ -1,0 +1,48 @@
+<!--page {
+  "out": "programs.html",
+  "title": "English Classes for Kids in Đống Đa, Hanoi, by Age and Goal | HEC",
+  "description": "Every Happy English Club class by age and goal: kindergarten English from age 4, ELA for primary and Grade 6, Cambridge and Grade 6 entrance prep, maths in English, IELTS, camp, robotics.",
+  "h1": "Classes by age and goal",
+  "kicker": "Happy English Club · Classes",
+  "dek": "One English Language Arts path from age 4 to Grade 12, plus IELTS, maths in English, Summer Camp and STEAM. Every class has 12 children at most and a free placement check.",
+  "crumb": "Classes"
+} -->
+
+  <h2 id="path">The ELA path, class by class</h2>
+  <p>Children are placed by level with a free placement check, not by age alone. The class list on our <a href="./#programs">home page</a> shows each class's current days, times and free seats.</p>
+  <div class="table-wrap">
+    <table class="blog-table compact">
+      <thead><tr><th scope="col">Class</th><th scope="col">Who it is for</th><th scope="col">Book</th><th scope="col">Lessons</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="courses/mars.html">Mars</a></th><td>Kindergarten, from age 4: letters, sounds, first sentences</td><td>National Geographic Look Starter</td><td>90 min, twice a week</td></tr>
+        <tr><th scope="row"><a href="courses/venus.html">Venus</a></th><td>After Mars: fluent reading and the first paragraph</td><td>National Geographic Look 1</td><td>90 min, twice a week</td></tr>
+        <tr><th scope="row"><a href="courses/neptune.html">Neptune</a></th><td>After Venus: informational reading, paragraphs with evidence</td><td>National Geographic Look 2</td><td>90 min, twice a week</td></tr>
+        <tr><th scope="row"><a href="courses/jupiter.html">Jupiter</a></th><td>Strong Grade 3–4 students who want a challenge; A2 Flyers, A2 Key</td><td>Reach Higher</td><td>90 min, twice a week</td></tr>
+        <tr><th scope="row"><a href="courses/sky1.html">SKY 1</a></th><td>Strong Grade 5–6 students; Grade 6 entrance tests, KET, PET</td><td>Oxford Discover</td><td>90 min, twice a week</td></tr>
+        <tr><th scope="row"><a href="courses/sanrio.html">Sanrio Grade 6</a></th><td>Grade 6 academic writing and grammar</td><td>Oxford Discover</td><td>twice a week</td></tr>
+        <tr><th scope="row"><a href="courses/mercury.html">Mercury</a></th><td>Cambridge Maths taught in English</td><td>Cambridge Maths</td><td>90 min, once a week</td></tr>
+        <tr><th scope="row"><a href="courses/sun.html">Sun</a></th><td>IELTS for high-school students, Grades 10–12</td><td>HEC IELTS course</td><td>120 min, once a week</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">210,000 VND per 90-minute lesson and 260,000 VND per 120-minute IELTS lesson, billed monthly for the lessons held. See <a href="fees.html">fees</a>.</p>
+
+  <h2 id="goals">Find a class by goal</h2>
+  <ul>
+    <li><a href="english-for-kids-age-4-6.html">English for children aged 4 to 6 in Đống Đa</a>: a first start in reading and speaking.</li>
+    <li><a href="ela-for-international-school.html">ELA for children heading to an international school or study abroad</a>.</li>
+    <li><a href="grade-6-entrance-english.html">English for the Grade 6 entrance tests at Hanoi's lower secondary schools</a>.</li>
+    <li><a href="ielts-for-high-school.html">IELTS for high-school students (Grades 10–12)</a>.</li>
+    <li><a href="english-for-international-families.html">English classes for children of international families in Hanoi</a>.</li>
+    <li><a href="summer-camp-for-working-parents.html">A full-day English summer camp for working parents</a>.</li>
+  </ul>
+
+  <h2 id="more">Beyond term classes</h2>
+  <ul>
+    <li><a href="summer-camp.html">Summer Camp 2027</a>: 7 June to 31 July 2027, Monday to Friday 08:00–17:00, Grades 1 to 8.</li>
+    <li><a href="robotics.html">STEAM &amp; Robotics</a>: design, build, code and present in English, 12 children at most.</li>
+    <li>Saturday Reading Club: free for every age, Saturdays 14:00–16:00, drop-ins welcome.</li>
+  </ul>
+
+  <h2 id="choose">Not sure which class?</h2>
+  <p>Book the free placement check and trial class and we will suggest the class that fits; see <a href="how-to-join.html">how to join</a>. Choosing between centres? Read <a href="compare.html">how to choose an English centre in Đống Đa</a>.</p>

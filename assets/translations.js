@@ -865,6 +865,7 @@ const HEC_TRANSLATIONS = {
   "nav.faq": { en: "FAQ", vi: "Hỏi đáp" },
   "nav.fees": { en: "Fees", vi: "Học phí" },
   "nav.join": { en: "How to join", vi: "Cách đăng ký" },
+  "h.prog.hub": { en: "Every class by age and goal", vi: "Tất cả các lớp theo độ tuổi và mục tiêu" },
   "h.faq.all": { en: "All the questions parents ask, with answers",
     vi: "Tất cả câu hỏi phụ huynh thường hỏi, kèm câu trả lời" },
   "h.q1": { en: "Is the first class really free?",
