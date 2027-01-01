@@ -1,0 +1,144 @@
+<!--page {
+  "out": "blog/ela-or-ielts.html",
+  "title": "ELA or IELTS: Which Does My Child Need? A Guide by Age (Hanoi, 2027)",
+  "description": "ELA or IELTS for your child? IELTS isn't recommended under 16; ELA builds the reading, writing and speaking IELTS scores. What to choose from age 4 to Grade 12 in Hanoi.",
+  "h1": "ELA or IELTS: which does my child need?",
+  "kicker": "Parent guide · ELA and IELTS",
+  "dek": "For most children under 16 the answer is ELA first, IELTS later. Here is why, what each one is, and what to choose at each age, with the 2026–2027 rules in Vietnam.",
+  "crumb": "ELA or IELTS",
+  "parent": ["Blog", "blog/"],
+  "ogType": "article",
+  "updated": "2027-01-01",
+  "updatedLabel": "1 January 2027",
+  "faq": true,
+  "schema": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://hanoienglish.com/blog/ela-or-ielts.html#article",
+      "mainEntityOfPage": "https://hanoienglish.com/blog/ela-or-ielts.html",
+      "headline": "ELA or IELTS: which does my child need?",
+      "description": "ELA or IELTS for your child? IELTS isn't recommended under 16; ELA builds the reading, writing and speaking IELTS scores. What to choose from age 4 to Grade 12 in Hanoi.",
+      "image": ["https://hanoienglish.com/assets/pictures/blog/og-hoc-ielts-dong-da.jpg"],
+      "datePublished": "2027-01-01T09:00:00+07:00",
+      "dateModified": "2027-01-01T09:00:00+07:00",
+      "inLanguage": "en",
+      "author": { "@id": "https://hanoienglish.com/#victor-moronu" },
+      "publisher": { "@id": "https://hanoienglish.com/#organization" },
+      "about": ["English Language Arts (ELA)", "IELTS", "English for children in Hanoi"]
+    }
+  ],
+  "image": "assets/pictures/blog/og-hoc-ielts-dong-da.jpg"
+} -->
+<!-- Pilot post for the hec-blog-post process (.claude/skills/hec-blog-post).
+     Target term: "ELA or IELTS" (Vietnamese twin: "nên học ELA hay IELTS"). Chosen by judgement, not data:
+     parents ask which to choose, HEC teaches both, and no existing page answers the choice directly.
+     TODO(Victor): a Google Search Console export would let the next post be chosen from data.
+
+     FACT SHEET (every fact in the post, with its source)
+      1. IELTS is not recommended for candidates under 16. IDP IELTS registration terms: https://ielts.idp.com/book/Candidate/Registration/TermsConditions
+      2. IELTS takes 2 h 45 min: Listening 30, Reading 60, Writing 60, Speaking 11–14 min. British Council: https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format
+      3. Academic Reading: three passages from academic texts, 40 questions. Same source.
+      4. Academic Writing: an academic-style report and a formal essay. Same source.
+      5. Speaking: introductions, a solo talk, and a discussion on a set topic. Same source.
+      6. IELTS fee in Vietnam: 4,664,000 VND (British Council fee table): https://www.britishcouncil.vn/thi/le-phi-thi-ielts-va-cac-dich-vu-khac
+      7. 2026 graduation exam: IELTS 4.0+ exempt from the foreign-language paper. VnExpress, 12 Mar 2026: https://vnexpress.net/danh-sach-22-chung-chi-ngoai-ngu-duoc-mien-thi-ngoai-ngu-tot-nghiep-thpt-2026-chi-tiet-nhat-5049310.html
+      8. 2026 admission rules: certificate bonus points capped at 1.5; total bonus ≤ 3/30. VnExpress, 15 Feb 2026: https://vnexpress.net/quy-che-tuyen-sinh-dai-hoc-nam-2026-cua-bo-giao-duc-va-dao-tao-bo-xet-rieng-hoc-ba-siet-diem-cong-ielts-5041477.html
+      9. A 2027 draft proposes removing bonus points for language certificates; not official. Giáo dục Việt Nam, 28 Sep 2026: https://giaoduc.net.vn/cung-mot-muc-ielts-nhung-moi-truong-cong-mot-kieu-kien-nghi-co-thang-diem-chung-post262945.gd
+     10. Hanoi 2026–2027 Grade 10 exam: foreign language is the third subject, multiple choice, 60 minutes. Nhân Dân, 29 Jan 2026: https://nhandan.vn/ha-noi-quyet-dinh-mon-thi-thu-ba-vao-lop-10-nam-hoc-2026-2027-la-ngoai-ngu-post939935.html
+     11. Decision 2371/QĐ-TTg: English compulsory from Grade 1 in every school, 2025–2030. Thư Viện Pháp Luật: https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/97380/quyet-dinh-2371-lo-trinh-dua-tieng-anh-thanh-ngon-ngu-thu-hai-trong-truong-hoc
+     12. ELA (Common Core) strands: reading, writing, speaking and listening, language. Common Core: https://www.thecorestandards.org/ELA-Literacy/
+     13. Academic language takes 5–7 years vs 1–2 for conversational (Cummins, BICS/CALP). University of Alberta summary: https://sites.ualberta.ca/~obilash/bics%20calp.html
+     14. 38 studies, 7,434 students: content-and-language learning beats regular lessons (Lee, Lee & Lo, 2023, SSLLT 13): https://pressto.amu.edu.pl/index.php/ssllt/article/view/38277
+     15. Children who read lots of stories made about twice the reading progress (Elley & Mangubhai, 1983, RRQ 19(1)): https://doi.org/10.2307/747337
+     16. Oral language interventions: about +6 months' progress (Education Endowment Foundation): https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/oral-language-interventions
+     17. Cambridge A2 Flyers, A2 Key (KET), B1 Preliminary (PET) are the levels Jupiter/SKY 1 aim at. HEC course pages jupiter.html, sky1.html.
+     18. HEC Sun class: Grades 10–12, once a week for 120 min, 12 max, 260,000 VND a lesson, band 5.5–7.0 target, 0.5-band in 12–16 weeks as a learning target, not a guarantee. courses/sun.html; kb/organisation.md.
+     19. HEC ELA classes: age 4 to Grade 12, 12 max, 210,000 VND per 90-minute lesson, billed per lesson held. kb/organisation.md.
+     20. Grade 6 entrance assessments at Hanoi's high-quality lower secondary schools include English (Cầu Giấy 2026–2027: Maths, Vietnamese, English). Tiền Phong: https://tienphong.vn/truong-thcs-cau-giay-cong-bo-diem-chuan-lop-6-post1851374.tpo
+     Facts 1 and 6–11, 13–16 and 20 were already published, with these sources, in HEC's IELTS and ELA posts; facts 2–5 were read on the British Council page on 1 Jan 2027. -->
+
+  <div class="blog-meta"><span class="author-name">Victor Moronu (Teacher Victor), founder of Happy English Club</span></div>
+
+  <div class="box box-disclosure">
+    <strong>Disclosure:</strong> this guide is written by Happy English Club (HEC), which teaches both ELA and IELTS in Đống Đa, Hanoi. Rules and research are sourced at the end.
+  </div>
+
+  <div class="box box-tldr">
+    <div class="box-title">The short answer</div>
+    <ul class="mb-0">
+      <li><strong>Under 16: ELA.</strong> IELTS is not recommended for candidates under 16, and its tasks (long academic reading, a formal essay, a discussion) are ELA skills at a higher level.</li>
+      <li><strong>Grades 10–12: IELTS, built on ELA.</strong> This is the stage for structured IELTS preparation, if your child needs the certificate.</li>
+      <li><strong>Grade 5–9 exam years:</strong> Grade 6 entrance and Cambridge KET/PET in Grades 5–6; the Grade 10 entrance exam in Grade 9. ELA covers the skills all of them score.</li>
+    </ul>
+  </div>
+
+  <h2 id="difference">What is the difference between ELA and IELTS?</h2>
+  <p>ELA is a way of learning English; IELTS is a test of it. ELA, English Language Arts, is the English subject American students study from kindergarten to Grade 12, in four strands set by the Common Core: reading, writing, speaking and listening, and language. IELTS is an English test, 2 hours 45 minutes long, that measures an older student's English on a band scale for study, work or migration.</p>
+  <p>An ELA class teaches children to use English to read real books, write paragraphs and essays, and discuss and present with evidence. An IELTS class prepares a student for the test's four papers and its marking criteria.</p>
+
+  <h2 id="under-16">Should a child under 16 take IELTS?</h2>
+  <p>No, in most cases. Under the IELTS registration terms, the test is not recommended for candidates under 16. Its content is written for older students: Academic Reading uses three passages from academic texts with 40 questions, Writing asks for an academic-style report and a formal essay, and Speaking ends with a discussion on a set topic. A ten-year-old can learn tricks for these papers, but not the academic English they test.</p>
+
+  <h2 id="why-ela-first">Why does ELA come first?</h2>
+  <p>Because IELTS scores ELA skills. The essay in Writing is an argument with reasons and evidence; Reading is long academic text; the Speaking discussion asks a student to explain and defend a view. Those are the things an ELA class practises every week, years before IELTS.</p>
+  <p>Those skills take time. Researchers distinguish everyday conversational English, which takes about 1 to 2 years to develop, from academic English, which takes 5 to 7 years (Cummins). Children who read lots of stories made about twice the reading progress of those who didn't (Elley and Mangubhai), and a review of 38 studies with 7,434 students found that learning through content beats regular English lessons (Lee, Lee and Lo, 2023). Starting IELTS drills early spends those years on test practice instead.</p>
+
+  <h2 id="by-age">What should my child do at each age?</h2>
+  <div class="table-wrap">
+    <table class="blog-table compact">
+      <thead><tr><th scope="col">Age or grade</th><th scope="col">Focus</th><th scope="col">Exams that may matter</th><th scope="col">At HEC</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Age 4 to Grade 2</th><td>Sounds and letters, reading aloud, speaking in sentences</td><td>None; English becomes compulsory from Grade 1 nationwide by 2030</td><td><a href="courses/mars.html">Mars</a>, <a href="courses/venus.html">Venus</a></td></tr>
+        <tr><th scope="row">Grades 3–4</th><td>Longer texts, paragraphs with reasons</td><td>Cambridge A2 Flyers, A2 Key (KET)</td><td><a href="courses/neptune.html">Neptune</a>, <a href="courses/jupiter.html">Jupiter</a></td></tr>
+        <tr><th scope="row">Grades 5–6</th><td>Academic texts, multi-paragraph writing, presentations</td><td>Grade 6 entrance assessments with English; KET, B1 Preliminary (PET)</td><td><a href="courses/sky1.html">SKY 1</a>, <a href="courses/sanrio.html">Sanrio Grade 6</a></td></tr>
+        <tr><th scope="row">Grades 7–9</th><td>Argument writing, evidence, discussion</td><td>Hanoi's Grade 10 entrance exam (English is the third subject for 2026–2027)</td><td>The ELA path by level</td></tr>
+        <tr><th scope="row">Grades 10–12</th><td>IELTS papers and band criteria, on an ELA base</td><td>IELTS; graduation-exam exemption</td><td><a href="courses/sun.html">Sun (IELTS)</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="rules">Does IELTS still help with exams in Vietnam?</h2>
+  <p>Yes, but less than it used to. In the 2026 high-school graduation exam, students with IELTS 4.0 or above were exempt from the foreign-language paper. Under the 2026 university admission rules, bonus points for language certificates are capped at 1.5, with total bonus points no higher than 3 out of 30. A draft for 2027 proposes removing bonus points for language certificates, but it is not yet official. The test itself costs 4,664,000 VND in Vietnam, according to the British Council's fee table. These are reasons to plan IELTS for Grades 10–12, when the certificate is usable, rather than earlier.</p>
+
+  <h2 id="when-ielts">When is IELTS the right choice?</h2>
+  <p>When your child is 16 or close to it, needs the certificate for graduation, admission or study abroad, and already reads and writes well in English. Then a focused IELTS class adds what ELA doesn't: the papers' formats, timing and band descriptors. HEC's <a href="courses/sun.html">Sun class</a> is built for that stage: Grades 10–12, once a week for 120 minutes, 12 students at most, Writing and Speaking marked against the band descriptors, 260,000 VND a lesson. It targets a 0.5-band gain in 12 to 16 weeks for students who follow the full programme, a learning target rather than a score guarantee.</p>
+
+  <h2 id="hec">How HEC handles both</h2>
+  <p>At Happy English Club, ELA runs from age 4 to Grade 12 and leads into IELTS. Children are placed by level with a free placement check, classes have 12 students at most, and lessons cost 210,000 VND per 90 minutes, billed for the lessons held. A student who is ready moves from the ELA classes (<a href="courses/jupiter.html">Jupiter</a>, <a href="courses/sky1.html">SKY 1</a>, <a href="courses/sanrio.html">Sanrio Grade 6</a>) into Sun. See <a href="programs.html">all classes by age and goal</a>, <a href="ielts-for-high-school.html">IELTS for high-school students</a> and <a href="fees.html">fees</a>.</p>
+
+  <h2 id="faq">Frequently asked questions</h2>
+
+  <div class="qa" id="q-age"><h3>At what age can a child take IELTS?</h3>
+    <p>IELTS is not recommended for candidates under 16, under the IELTS registration terms. Grades 10 to 12 are the usual stage for structured preparation and taking the test.</p>
+  </div>
+
+  <div class="qa" id="q-instead"><h3>Is ELA a replacement for IELTS?</h3>
+    <p>No. ELA is how a child learns to read, write and speak in English; IELTS is a test an older student takes when they need the certificate. ELA builds the skills IELTS measures, and a focused IELTS course adds the test's formats and marking criteria later.</p>
+  </div>
+
+  <div class="qa" id="q-younger-exams"><h3>Which exams suit younger children instead of IELTS?</h3>
+    <p>Cambridge English exams for young learners and teenagers, such as A2 Flyers, A2 Key (KET) and B1 Preliminary (PET), and, in Hanoi, the Grade 6 entrance assessments with an English paper. Reading long texts, writing organised paragraphs and speaking with reasons are what they score.</p>
+  </div>
+
+  <div class="qa" id="q-bonus"><h3>Does IELTS still give bonus points for university in Vietnam?</h3>
+    <p>Under the 2026 admission rules, bonus points for language certificates are capped at 1.5, and total bonus points at 3 out of 30. A 2027 draft proposes removing them, but it is not yet official.</p>
+  </div>
+
+  <div class="qa" id="q-hec"><h3>Where can my child study ELA and IELTS in Đống Đa?</h3>
+    <p>Happy English Club, No. 25, Alley 242 Láng Street, Đống Đa Ward, Hanoi, teaches ELA from age 4 to Grade 12 and IELTS for Grades 10–12, with 12 students at most per class. The placement check and trial class are free; message Zalo 0975 679 889.</p>
+  </div>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li>IDP IELTS, <a href="https://ielts.idp.com/book/Candidate/Registration/TermsConditions" target="_blank" rel="noopener">IELTS registration terms and conditions</a> (age recommendation).</li>
+    <li>British Council, <a href="https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format" target="_blank" rel="noopener">IELTS test format</a>, and <a href="https://www.britishcouncil.vn/thi/le-phi-thi-ielts-va-cac-dich-vu-khac" target="_blank" rel="noopener">IELTS fees in Vietnam</a>.</li>
+    <li>VnExpress, <a href="https://vnexpress.net/danh-sach-22-chung-chi-ngoai-ngu-duoc-mien-thi-ngoai-ngu-tot-nghiep-thpt-2026-chi-tiet-nhat-5049310.html" target="_blank" rel="noopener">certificates exempting students from the 2026 graduation-exam language paper</a> (12 Mar 2026) and <a href="https://vnexpress.net/quy-che-tuyen-sinh-dai-hoc-nam-2026-cua-bo-giao-duc-va-dao-tao-bo-xet-rieng-hoc-ba-siet-diem-cong-ielts-5041477.html" target="_blank" rel="noopener">2026 university admission rules</a> (15 Feb 2026), in Vietnamese.</li>
+    <li>Giáo dục Việt Nam, <a href="https://giaoduc.net.vn/cung-mot-muc-ielts-nhung-moi-truong-cong-mot-kieu-kien-nghi-co-thang-diem-chung-post262945.gd" target="_blank" rel="noopener">on the draft 2027 admission rules</a> (28 Sep 2026), in Vietnamese.</li>
+    <li>Nhân Dân, <a href="https://nhandan.vn/ha-noi-quyet-dinh-mon-thi-thu-ba-vao-lop-10-nam-hoc-2026-2027-la-ngoai-ngu-post939935.html" target="_blank" rel="noopener">Hanoi's third Grade 10 exam subject for 2026–2027</a> (29 Jan 2026), in Vietnamese.</li>
+    <li>Thư Viện Pháp Luật, <a href="https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/97380/quyet-dinh-2371-lo-trinh-dua-tieng-anh-thanh-ngon-ngu-thu-hai-trong-truong-hoc" target="_blank" rel="noopener">Decision 2371/QĐ-TTg</a>, in Vietnamese.</li>
+    <li>Tiền Phong, <a href="https://tienphong.vn/truong-thcs-cau-giay-cong-bo-diem-chuan-lop-6-post1851374.tpo" target="_blank" rel="noopener">Cầu Giấy Lower Secondary School Grade 6 cut-off scores</a>, in Vietnamese.</li>
+    <li>Common Core State Standards Initiative, <a href="https://www.thecorestandards.org/ELA-Literacy/" target="_blank" rel="noopener">English Language Arts Standards</a>.</li>
+    <li>Cummins, J., BICS and CALP, <a href="https://sites.ualberta.ca/~obilash/bics%20calp.html" target="_blank" rel="noopener">summary by the University of Alberta</a>.</li>
+    <li>Elley, W. B. and Mangubhai, F. (1983), <a href="https://doi.org/10.2307/747337" target="_blank" rel="noopener">The impact of reading on second language learning</a>, Reading Research Quarterly 19(1).</li>
+    <li>Lee, J. H., Lee, H. and Lo, Y. Y. (2023), <a href="https://pressto.amu.edu.pl/index.php/ssllt/article/view/38277" target="_blank" rel="noopener">Effects of EMI-CLIL on secondary-level students' English learning: a multilevel meta-analysis</a>, Studies in Second Language Learning and Teaching 13.</li>
+  </ul>

@@ -167,7 +167,7 @@ export function render({ meta, body: source }, lang, twin, planned) {
   <link rel="alternate" hreflang="vi" href="${vi}">
   <link rel="alternate" hreflang="en" href="${en}">
   <link rel="alternate" hreflang="x-default" href="${vi}">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="${meta.ogType || 'website'}">
   <meta property="og:locale" content="${w.locale}">
   <meta property="og:site_name" content="Happy English Club (HEC)">
   <meta property="og:title" content="${esc(meta.ogTitle || meta.title)}">
