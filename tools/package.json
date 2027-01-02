@@ -1,0 +1,11 @@
+{
+  "name": "hec-site-tools",
+  "private": true,
+  "description": "Libraries for tools/build-markdown.mjs. The website itself loads nothing from here.",
+  "type": "module",
+  "dependencies": {
+    "@mixmark-io/domino": "2.2.0",
+    "turndown": "7.2.5",
+    "turndown-plugin-gfm": "1.0.2"
+  }
+}

@@ -172,6 +172,8 @@ export function render({ meta, body: source }, lang, twin, planned) {
   <link rel="alternate" hreflang="vi" href="${vi}">
   <link rel="alternate" hreflang="en" href="${en}">
   <link rel="alternate" hreflang="x-default" href="${vi}">
+  <link rel="alternate" type="text/markdown" href="${url.replace(/\.html$/, '.md')}">
+  <link rel="describedby" href="${SITE}llms.txt">
   <meta property="og:type" content="${meta.ogType || 'website'}">
   <meta property="og:locale" content="${w.locale}">
   <meta property="og:site_name" content="Happy English Club (HEC)">

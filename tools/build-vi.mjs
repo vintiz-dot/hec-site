@@ -170,6 +170,8 @@ export function buildVietnamese(indexHtml, translations) {
                            `<link rel="canonical" href="${SITE}index-vn.html">`);
   html = replaceOnce(html, `<meta property="og:url" content="${SITE}">`,
                            `<meta property="og:url" content="${SITE}index-vn.html">`);
+  html = replaceOnce(html, `<link rel="alternate" type="text/markdown" href="${SITE}index.md">`,
+                           `<link rel="alternate" type="text/markdown" href="${SITE}index-vn.md">`);
   // Links to bilingual pages (program cards, …) open their Vietnamese version
   html = html.replace(/(<a\b[^>]*?\shref=")(index|courses\/[\w-]+?)(\.html[^"]*")/g,
     (link, before, page, after) => page.endsWith('-vn') ? link : before + page + '-vn' + after);

@@ -35,3 +35,7 @@ jobs:
         run: node tools/check-render.mjs
       - name: kb/site-structure.md lists every page
         run: node tools/build-kb-structure.mjs --check
+      - name: Fetch the Markdown libraries
+        run: npm ci --prefix tools --ignore-scripts --no-audit --no-fund
+      - name: Markdown copies match their pages, and llms.txt links to all of them
+        run: node tools/build-markdown.mjs --check
