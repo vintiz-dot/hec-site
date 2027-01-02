@@ -8,6 +8,8 @@ Plain HTML, CSS and JS on GitHub Pages. A merge to `main` publishes the site at 
   - `assets/partials/*.html` → `node tools/build-partials.mjs`
   - `index.html`, `assets/translations.js` → `node tools/build-vi.mjs`
   - then `node tools/build-sitemap.mjs` and `node tools/build-kb-structure.mjs`
+  - last, `node tools/build-markdown.mjs` (first time: `npm ci --prefix tools`), which writes the `.md` copy of every sitemap page
+- `llms.txt` is written by hand. A new page needs a line in it, and the two `<link>` tags for its copy in its `<head>`; the check says which are missing.
 - Before a pull request run every step of `.github/workflows/site-checks.yml`.
 - The forms and the class list talk to the HEC app at `https://user.hanoienglish.com/sb` (`assets/signups.js`, `assets/home.js`).
 

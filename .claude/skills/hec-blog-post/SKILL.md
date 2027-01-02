@@ -32,7 +32,7 @@ A post that (1) ranks for one search term parents actually use, (2) is dense eno
 
 ## Done when
 
-- `node tools/build-sitemap.mjs --check`, `node tools/check-render.mjs`, `node tools/build-pages.mjs --check`, `node tools/build-vi.mjs --check`, `node tools/build-kb-structure.mjs --check` and `node tools/check-camp27.mjs` all pass (run the builders first).
+- `node tools/build-sitemap.mjs --check`, `node tools/check-render.mjs`, `node tools/build-pages.mjs --check`, `node tools/build-vi.mjs --check`, `node tools/build-kb-structure.mjs --check`, `node tools/check-camp27.mjs` and `node tools/build-markdown.mjs --check` all pass (run the builders first; `llms.txt` needs a line for each new post).
 - Every fact in both versions has a source in the fact sheet; every HEC fact matches `kb/organisation.md`.
 - No other centre is named or linked; no child is named beyond a first name the family agreed to.
 - The PR description lists the target term, why it was chosen, the fact sheet, and any TODO(Victor) questions. Victor reads the wording before or after it goes live, as he has asked; each correction he makes becomes a line in `kb/content-guidelines.md`.

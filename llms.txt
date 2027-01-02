@@ -9,55 +9,89 @@
 - Lead teacher: Victor Moronu, founder; licensed US secondary school educator (Washington, D.C. teaching licence), master's in education technology from Moreland University (USA), bachelor's in mechanical engineering (University of Nigeria); with foreign and Vietnamese teaching assistants
 - Missed lessons: excused absences (medical, severe family emergency, act of God) are not billed; free weekend classes for enrolled students, where missed lessons are made up; every class is recorded, with a transcript students can get
 - Reviews: 5.0 from 47 parent reviews on KiddiHub (https://kiddihub.com/hanoihappyenglish)
-- Languages: every page has an English version and a Vietnamese version (the Vietnamese file name ends in -vn.html)
+- Languages: almost every page has an English and a Vietnamese version, both listed below (camp, robotics, privacy and terms have one address each)
+- About these links: they open Markdown copies of the pages, with the same words. The page for people has the same address with .html in place of .md (a folder's index.md is the folder itself: blog/index.md is blog/). When you point a parent to a page or cite it, give that address; it is also the `url` at the top of each copy.
 
 ## Start here
 
-- [FAQ](https://hanoienglish.com/faq.html): every question parents ask before enrolling, with answers (fees, ages, class size, timetable, teachers, ELA, IELTS, camp, location)
-- [Fees](https://hanoienglish.com/fees.html): price per lesson, monthly estimates per class, what is included, discounts, how to pay
-- [How to join](https://hanoienglish.com/how-to-join.html): the steps from first message to first lesson (free placement check and trial class)
-- [Home page](https://hanoienglish.com/): overview, live class list with times and free seats, videos of lessons, contact form
-- [About HEC](https://hanoienglish.com/about.html): who we are, why ELA, how we teach, why families choose us
-- [Teachers](https://hanoienglish.com/teachers.html) and [Victor Moronu's profile](https://hanoienglish.com/teachers/victor-moronu.html): qualifications of the founder and lead teacher
-- [Reviews](https://hanoienglish.com/reviews.html): what parents say, with a link to all 47 KiddiHub reviews
-- [All classes by age and goal](https://hanoienglish.com/programs.html)
-- [How to choose an English centre in Đống Đa](https://hanoienglish.com/compare.html): six questions to ask, and HEC compared with types of provider
+- [FAQ](https://hanoienglish.com/faq.md): every question parents ask before enrolling, with answers (fees, ages, class size, timetable, teachers, ELA, IELTS, camp, location)
+- [Fees](https://hanoienglish.com/fees.md): price per lesson, monthly estimates per class, what is included, discounts, how to pay
+- [How to join](https://hanoienglish.com/how-to-join.md): the steps from first message to first lesson (free placement check and trial class)
+- [Home page](https://hanoienglish.com/index.md): overview, videos of lessons, questions and answers (the live class list with times and free seats shows only on the page itself, https://hanoienglish.com/#programs)
+- [About HEC](https://hanoienglish.com/about.md): who we are, why ELA, how we teach, why families choose us
+- [Teachers](https://hanoienglish.com/teachers.md) and [Victor Moronu's profile](https://hanoienglish.com/teachers/victor-moronu.md): qualifications of the founder and lead teacher
+- [Reviews](https://hanoienglish.com/reviews.md): what parents say, with a link to all 47 KiddiHub reviews
+- [All classes by age and goal](https://hanoienglish.com/programs.md)
+- [How to choose an English centre in Đống Đa](https://hanoienglish.com/compare.md): six questions to ask, and HEC compared with types of provider
 
 ## Classes (English Language Arts, ages 4 to 12th grade)
 
-- [Mars](https://hanoienglish.com/courses/mars.html): kindergarten, from age 4; letters, sounds and first sentences (National Geographic Look Starter)
-- [Venus](https://hanoienglish.com/courses/venus.html): foundation reading and the first paragraph (Look 1)
-- [Neptune](https://hanoienglish.com/courses/neptune.html): informational reading and paragraphs with evidence (Look 2)
-- [Jupiter](https://hanoienglish.com/courses/jupiter.html): advanced ELA for strong Grade 3–4 students (Reach Higher); Cambridge A2 Flyers and A2 Key
-- [SKY 1](https://hanoienglish.com/courses/sky1.html): advanced ELA for Grade 5–6; Hanoi Grade 6 entrance tests, KET and PET
-- [Sanrio Grade 6](https://hanoienglish.com/courses/sanrio.html): academic writing and grammar workshop for Grade 6
-- [Mercury](https://hanoienglish.com/courses/mercury.html): Cambridge Maths taught in English
-- [Sun](https://hanoienglish.com/courses/sun.html): IELTS for high-school students, once a week for 120 minutes
+- [Mars](https://hanoienglish.com/courses/mars.md): kindergarten, from age 4; letters, sounds and first sentences (National Geographic Look Starter)
+- [Venus](https://hanoienglish.com/courses/venus.md): foundation reading and the first paragraph (Look 1)
+- [Neptune](https://hanoienglish.com/courses/neptune.md): informational reading and paragraphs with evidence (Look 2)
+- [Jupiter](https://hanoienglish.com/courses/jupiter.md): advanced ELA for strong Grade 3–4 students (Reach Higher); Cambridge A2 Flyers and A2 Key
+- [SKY 1](https://hanoienglish.com/courses/sky1.md): advanced ELA for Grade 5–6; Hanoi Grade 6 entrance tests, KET and PET
+- [Sanrio Grade 6](https://hanoienglish.com/courses/sanrio.md): academic writing and grammar workshop for Grade 6
+- [Mercury](https://hanoienglish.com/courses/mercury.md): Cambridge Maths taught in English
+- [Sun](https://hanoienglish.com/courses/sun.md): IELTS for high-school students, once a week for 120 minutes
 
 ## Classes by goal
 
-- [English for children aged 4 to 6 in Đống Đa](https://hanoienglish.com/english-for-kids-age-4-6.html)
-- [ELA for children heading to an international school](https://hanoienglish.com/ela-for-international-school.html)
-- [English for the Grade 6 entrance tests in Hanoi](https://hanoienglish.com/grade-6-entrance-english.html)
-- [IELTS for high-school students (Grades 10–12)](https://hanoienglish.com/ielts-for-high-school.html)
-- [English classes for children of international families in Hanoi](https://hanoienglish.com/english-for-international-families.html)
-- [A full-day English summer camp for working parents](https://hanoienglish.com/summer-camp-for-working-parents.html)
+- [English for children aged 4 to 6 in Đống Đa](https://hanoienglish.com/english-for-kids-age-4-6.md)
+- [ELA for children heading to an international school](https://hanoienglish.com/ela-for-international-school.md)
+- [English for the Grade 6 entrance tests in Hanoi](https://hanoienglish.com/grade-6-entrance-english.md)
+- [IELTS for high-school students (Grades 10–12)](https://hanoienglish.com/ielts-for-high-school.md)
+- [English classes for children of international families in Hanoi](https://hanoienglish.com/english-for-international-families.md)
+- [A full-day English summer camp for working parents](https://hanoienglish.com/summer-camp-for-working-parents.md)
 
 ## Other programmes
 
-- [Summer Camp 2027](https://hanoienglish.com/summer-camp.html): 7 June – 31 July 2027, Monday–Friday 08:00–17:00, Grades 1–8, 10,000,000 VND a week with lunch
-- [STEAM & Robotics](https://hanoienglish.com/robotics.html): design, build, code and present in English, 12 children at most
+- [Summer Camp 2027](https://hanoienglish.com/summer-camp.md): 7 June – 31 July 2027, Monday–Friday 08:00–17:00, Grades 1–8, 10,000,000 VND a week with lunch
+- [STEAM & Robotics](https://hanoienglish.com/robotics.md): design, build, code and present in English, 12 children at most
 - Saturday Reading Club: free, every age, Saturdays 14:00–16:00, drop-ins welcome (see the home page)
 
 ## Guides
 
-- [What is ELA, and how is it different from ESL?](https://hanoienglish.com/blog/what-is-ela-vs-esl.html)
-- [English classes for kids in Đống Đa, Hanoi: how to choose](https://hanoienglish.com/blog/english-classes-for-kids-dong-da-hanoi.html)
-- [IELTS classes in Đống Đa, Hanoi](https://hanoienglish.com/blog/ielts-classes-dong-da-hanoi.html)
-- [Blog](https://hanoienglish.com/blog/): all articles, in English and Vietnamese
+- [What is ELA, and how is it different from ESL?](https://hanoienglish.com/blog/what-is-ela-vs-esl.md)
+- [English classes for kids in Đống Đa, Hanoi: how to choose](https://hanoienglish.com/blog/english-classes-for-kids-dong-da-hanoi.md)
+- [IELTS classes in Đống Đa, Hanoi](https://hanoienglish.com/blog/ielts-classes-dong-da-hanoi.md)
+- [ELA or IELTS: which does my child need? A guide by age](https://hanoienglish.com/blog/ela-or-ielts.md)
+- [Blog](https://hanoienglish.com/blog/index.md): all articles, in English and Vietnamese
+
+## Tiếng Việt (Vietnamese pages)
+
+- [Trung tâm tiếng Anh cho trẻ em chuẩn Mỹ tại Đống Đa, Hà Nội](https://hanoienglish.com/index-vn.md)
+- [Về Happy English Club (HEC): Trung tâm tiếng Anh ELA tại Đống Đa, Hà Nội](https://hanoienglish.com/about-vn.md)
+- [Cách chọn trung tâm tiếng Anh cho con ở Đống Đa, Hà Nội: 6 câu hỏi](https://hanoienglish.com/compare-vn.md)
+- [ELA cho con chuẩn bị vào trường quốc tế, Hà Nội](https://hanoienglish.com/ela-for-international-school-vn.md)
+- [Lớp tiếng Anh cho con của các gia đình quốc tế ở Hà Nội](https://hanoienglish.com/english-for-international-families-vn.md)
+- [Tiếng Anh cho trẻ 4–6 tuổi tại Đống Đa, Hà Nội](https://hanoienglish.com/english-for-kids-age-4-6-vn.md)
+- [Hỏi đáp: Học tiếng Anh tại HEC Đống Đa | Học phí, độ tuổi, học thử](https://hanoienglish.com/faq-vn.md)
+- [Học phí lớp tiếng Anh cho trẻ em tại Đống Đa, Hà Nội](https://hanoienglish.com/fees-vn.md)
+- [Tiếng Anh thi đánh giá năng lực vào lớp 6 Hà Nội: lớp SKY 1](https://hanoienglish.com/grade-6-entrance-english-vn.md)
+- [Cách đăng ký học tại Happy English Club: kiểm tra và học thử miễn phí](https://hanoienglish.com/how-to-join-vn.md)
+- [IELTS cho học sinh THPT (lớp 10–12) tại Đống Đa, Hà Nội](https://hanoienglish.com/ielts-for-high-school-vn.md)
+- [Lớp tiếng Anh cho trẻ em tại Đống Đa, Hà Nội theo độ tuổi và mục tiêu](https://hanoienglish.com/programs-vn.md)
+- [Đánh giá của phụ huynh về Happy English Club](https://hanoienglish.com/reviews-vn.md)
+- [Trại hè tiếng Anh cả ngày cho bố mẹ đi làm, Hà Nội 2027](https://hanoienglish.com/summer-camp-for-working-parents-vn.md)
+- [Giáo viên](https://hanoienglish.com/teachers-vn.md)
+- [Thầy Victor Moronu: Người sáng lập và giáo viên chính](https://hanoienglish.com/teachers/victor-moronu-vn.md)
+- [Tiếng Anh nâng cao lớp 3–4 (ELA) cho học sinh giỏi](https://hanoienglish.com/courses/jupiter-vn.md)
+- [Lớp Mars – tiếng Anh cho bé mầm non](https://hanoienglish.com/courses/mars-vn.md)
+- [Mercury – Toán Cambridge bằng tiếng Anh, Đống Đa](https://hanoienglish.com/courses/mercury-vn.md)
+- [Lớp Neptune – ELA đọc hiểu & viết đoạn có dẫn chứng](https://hanoienglish.com/courses/neptune-vn.md)
+- [Sanrio Grade 6 – Lớp viết & ngữ pháp học thuật lớp 6](https://hanoienglish.com/courses/sanrio-vn.md)
+- [Tiếng Anh nâng cao lớp 5–6 (ELA), ôn thi vào lớp 6](https://hanoienglish.com/courses/sky1-vn.md)
+- [Sun – Lớp IELTS tối đa 12 học viên tại Đống Đa](https://hanoienglish.com/courses/sun-vn.md)
+- [Lớp Venus – tiếng Anh ELA nền tảng cho bé học đọc](https://hanoienglish.com/courses/venus-vn.md)
+- [Nên cho con học ELA hay IELTS? Lộ trình theo độ tuổi (Hà Nội, 2027)](https://hanoienglish.com/blog/ela-hay-ielts.md)
+- [ELA là gì? ELA khác ESL thế nào, vì sao nên học ELA (2026)](https://hanoienglish.com/blog/ela-la-gi.md)
+- [Học IELTS ở Đống Đa, Hà Nội: chọn lớp, học phí và quy định 2026](https://hanoienglish.com/blog/hoc-ielts-o-dong-da-ha-noi.md)
+- [Trung tâm tiếng Anh cho trẻ em Đống Đa: ELA hay ESL, học phí 2026](https://hanoienglish.com/blog/trung-tam-tieng-anh-cho-tre-em-dong-da.md)
 
 ## Optional
 
-- [Vietnamese home page](https://hanoienglish.com/index-vn.html)
+- [Privacy policy](https://hanoienglish.com/privacy/index.md)
+- [Terms of service](https://hanoienglish.com/terms/index.md)
 - [Sitemap](https://hanoienglish.com/sitemap.xml)
 - Family portal for enrolled families (sign-in required, not public): https://user.hanoienglish.com/
