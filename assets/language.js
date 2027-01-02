@@ -17,9 +17,13 @@
  * search engines index the Vietnamese pages as they are. index-vn.html is
  * generated from index.html by tools/build-vi.mjs.
  *
- * Pages that use [data-i18n] load this script AFTER translations.js so that
- * HEC_TRANSLATIONS is available. Course pages load it without translations.js,
- * for the toggle and the links only.
+ * No page loads the words up front (2 Jan 2027). The HTML already holds its own
+ * language, so the Vietnamese file (assets/translations.vi.js, made from
+ * translations.js by tools/build-vi.mjs) is fetched only when a page written in
+ * English has to be shown in Vietnamese. Going back to English puts back the
+ * words the HTML came with. If the file does not arrive, the page stays as it was.
+ * summer-camp.html also loads its own words (translations-camp27.js), which its
+ * form reads, before this script.
  */
 
 const HEC_I18N = (function () {
@@ -117,43 +121,84 @@ const HEC_I18N = (function () {
     });
   }
 
-  /* ── Apply translations ──────────────────────────────────── */
-  function applyTranslations(lang) {
-    lang = lang || currentLang();
-    localizeLinks(lang);
-    if (typeof HEC_TRANSLATIONS === 'undefined') return;
+  /* ── Words ───────────────────────────────────────────────── */
+  // The language the HTML was written in, and each translated element's words in it
+  const SOURCE = document.documentElement.lang.toLowerCase().startsWith('vi') ? 'vi' : 'en';
+  const HOOKS = '[data-i18n], [data-i18n-placeholder], [data-i18n-content]';
+  const original = new WeakMap();
+  let wanted = SOURCE;
+  let words = null;      // { key: Vietnamese } once the file is here
+  let loading = null;
 
-    // Text content
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      const entry = HEC_TRANSLATIONS[key];
-      if (entry && entry[lang]) {
+  function loadWords() {
+    if (!loading) {
+      loading = new Promise((done, fail) => {
+        const s = document.createElement('script');
+        s.src = new URL('assets/translations.vi.js', ROOT).href;
+        s.onload = () => { words = window.HEC_VI || {}; done(); };
+        s.onerror = () => { loading = null; s.remove(); fail(new Error('translations.vi.js did not load')); };
+        document.head.appendChild(s);
+      });
+    }
+    return loading;
+  }
+
+  function wordFor(key, lang) {
+    const own = typeof HEC_TRANSLATIONS !== 'undefined' && HEC_TRANSLATIONS[key];
+    if (own && own[lang]) return own[lang];
+    return lang === 'vi' && words ? words[key] : undefined;
+  }
+
+  // Keep the page's first words before anything replaces them
+  function keep(el) {
+    if (!original.has(el)) {
+      original.set(el, { html: el.innerHTML, placeholder: el.getAttribute('placeholder'), content: el.getAttribute('content') });
+    }
+    return original.get(el);
+  }
+
+  function setWords(lang) {
+    document.querySelectorAll(HOOKS).forEach(el => {
+      const text = wordFor(el.getAttribute('data-i18n'), lang);
+      const placeholder = wordFor(el.getAttribute('data-i18n-placeholder'), lang);
+      const content = wordFor(el.getAttribute('data-i18n-content'), lang);
+      const first = original.get(el);
+      if (lang === SOURCE && first && !text && !placeholder && !content) {
+        // Back to the page's own language. Elements never changed already say it.
+        if (el.hasAttribute('data-i18n')) el.innerHTML = first.html;
+        if (first.placeholder !== null) el.setAttribute('placeholder', first.placeholder);
+        if (first.content !== null) el.setAttribute('content', first.content);
+        return;
+      }
+      if (!text && !placeholder && !content) return;
+      keep(el);
+      if (text) {
         // Support newlines via \n → <br> only for specific elements
         if (el.tagName === 'H1' || el.tagName === 'H2' || el.tagName === 'P') {
-          el.innerHTML = entry[lang].replace(/\n/g, '<br>');
+          el.innerHTML = text.replace(/\n/g, '<br>');
         } else {
-          el.textContent = entry[lang];
+          el.textContent = text;
         }
       }
+      if (placeholder) el.placeholder = placeholder;
+      if (content) el.setAttribute('content', content);
     });
+  }
 
-    // Placeholders (inputs, textareas)
-    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-      const key = el.getAttribute('data-i18n-placeholder');
-      const entry = HEC_TRANSLATIONS[key];
-      if (entry && entry[lang]) {
-        el.placeholder = entry[lang];
-      }
-    });
+  /* ── Apply a language ────────────────────────────────────── */
+  function applyTranslations(lang) {
+    wanted = lang || currentLang();
+    show(wanted);
+    if (wanted === SOURCE || words || !document.querySelector(HOOKS)) return;
+    loadWords().then(
+      () => { if (wanted !== SOURCE) setWords(wanted); },
+      () => { if (wanted !== SOURCE) { wanted = SOURCE; show(SOURCE); } }
+    );
+  }
 
-    // Meta tags (description, og:title, …)
-    document.querySelectorAll('[data-i18n-content]').forEach(el => {
-      const key = el.getAttribute('data-i18n-content');
-      const entry = HEC_TRANSLATIONS[key];
-      if (entry && entry[lang]) {
-        el.setAttribute('content', entry[lang]);
-      }
-    });
+  function show(lang) {
+    localizeLinks(lang);
+    setWords(lang);
 
     // Update <html lang> for SEO / screen readers
     document.documentElement.lang = lang === 'vi' ? 'vi' : 'en';
@@ -186,8 +231,13 @@ const HEC_I18N = (function () {
   }
 
   /* ── Init ─────────────────────────────────────────────────── */
+  const firstLang = () => pageLang() || storedLang() || browserLang();
+
+  // Ask for the words while the rest of the page is still being read
+  if (firstLang() !== SOURCE && document.querySelector(HOOKS)) loadWords().catch(() => {});
+
   function init() {
-    const lang = pageLang() || storedLang() || browserLang();
+    const lang = firstLang();
     remember(lang);
     applyTranslations(lang);
   }
