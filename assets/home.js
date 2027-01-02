@@ -165,14 +165,13 @@
 
     // Sticky lesson story: the pinned photo follows the step in the middle of the screen
     var pin = document.querySelectorAll('#pin img'), lab = $('lab'), steps = document.querySelectorAll('.st');
-    var labels = Array.prototype.map.call(steps, function (s) { var h = s.querySelector('h3'); return h ? h.textContent : (lab ? lab.textContent : ''); });
     var so = new IntersectionObserver(function (es) {
       es.forEach(function (en) {
         if (!en.isIntersecting) return;
         var i = +en.target.dataset.i;
         steps.forEach(function (s) { s.classList.toggle('on', s === en.target); });
         pin.forEach(function (im, j) { im.classList.toggle('on', j === i); });
-        if (lab && i > 0) lab.textContent = labels[i];
+        var h = en.target.querySelector('h3'); if (lab && i > 0 && h) lab.textContent = h.textContent;
       });
     }, { rootMargin: '-45% 0px -45% 0px' });
     steps.forEach(function (s) { so.observe(s); });

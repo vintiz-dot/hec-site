@@ -43,7 +43,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { relink } from './build-partials.mjs';
+import { relink, block } from './build-partials.mjs';
 
 const SITE = 'https://hanoienglish.com/';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -112,6 +112,9 @@ const organisation = lang => ({
   sameAs: ['https://www.facebook.com/happyenglishclubhanoi', 'https://www.youtube.com/@victormoronu', 'https://kiddihub.com/hanoihappyenglish'],
 });
 
+// The shared <head> lines, as build-partials.mjs writes them. render() relinks the whole page, so link from the root here.
+const partialBlock = name => block(name, read(`assets/partials/${name}.html`), 'index.html');
+
 const exists = (path, planned) => {
   const file = path.replace(/#.*$/, '');
   const f = file === './' || file === '' ? 'index.html' : file.endsWith('/') ? file + 'index.html' : file;
@@ -177,13 +180,12 @@ export function render({ meta, body: source }, lang, twin, planned) {
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="${SITE}${meta.image || 'assets/og-image.jpg'}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+${partialBlock("fonts")}
+${partialBlock("head")}
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" referrerpolicy="no-referrer" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD" crossorigin="anonymous" referrerpolicy="no-referrer" rel="stylesheet">
   <link href="assets/styles.css" rel="stylesheet">
   <link href="assets/blog.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="assets/theme.css" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <script type="application/ld+json">
@@ -270,7 +272,7 @@ ${footItems}
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 <script src="assets/blog.js" defer></script>
 </body>
 </html>

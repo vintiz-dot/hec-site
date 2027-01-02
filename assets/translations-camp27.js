@@ -1,7 +1,7 @@
 /**
  * translations-camp27.js — the words of summer-camp.html (Summer Camp 2027 and its pre-registration form).
  *
- * Loaded after translations.js and before language.js; it adds its keys to HEC_TRANSLATIONS.
+ * Loaded before language.js. The form and language.js read these words from HEC_TRANSLATIONS.
  * The English in summer-camp.html must match `en` here (tools/check-camp27.mjs checks it), so crawlers
  * and visitors without JavaScript read the same page.
  *
@@ -13,7 +13,7 @@
  * given, so none are stated), last day 31 July, lunch included, private transport on request at extra cost.
  * Lines marked PENDING wait for the owner's answer; they say nothing that is not known yet.
  */
-Object.assign(HEC_TRANSLATIONS, {
+var HEC_TRANSLATIONS = Object.assign({}, {
 
   /* ─── Head ─────────────────────────────────────────────── */
   "sc.metaTitle": { draft: true,
